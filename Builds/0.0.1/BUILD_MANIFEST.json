@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "created_date": "2026-12-14",
+  "artifact_type": "Unity import prototype",
+  "unity_target": "Unity 6.7 LTS",
+  "unity_editor_line": "6000.7.x",
+  "exact_editor_patch": "Pending owner acceptance record",
+  "source_commit": "0cf05bfa19b413a38219a6869b6b288aeb1ab0d4",
+  "source_pull_request": "https://github.com/Hakler825/Type001/pull/5",
+  "status": "Prototype; Unity acceptance pending",
+  "notes": "Notes/Build_Notes.md",
+  "files": [
+    {
+      "path": "Images/SinMageStudios.png",
+      "bytes": 1207695,
+      "sha256": "eff885724044ee2249177e355868520a662718efffbffaea36f0ed87b82f7e7e",
+      "git_blob_sha": "827b29a0365fc4ee3249f9e81014333c5f5d94b9"
+    },
+    {
+      "path": "Prototypes/Type001_0.0.1_Unity6.7LTS.unitypackage",
+      "bytes": 1209891,
+      "sha256": "0650012dffe2ea75866e7d80ae7b20adadd4edef6b5133d56871bd7df28ee3d3",
+      "git_blob_sha": "a9450a84795f36a08df8b72995cb37fd044d875b"
+    }
+  ]
+}

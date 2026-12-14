@@ -5,7 +5,7 @@ The first authorized implementation is the startup sequence and menu. This is an
 ## Open it in Unity
 
 1. Create or open a Unity 6.7 LTS project. A standard 2D or 3D template is sufficient; this menu needs no specific render pipeline.
-2. Copy this directory's **Assets/Type001** folder into that project's **Assets** folder. Keep the accompanying `.meta` files. Alternatively, import the supplied `Type001_FrontEnd_v0.1.unitypackage` through **Assets > Import Package > Custom Package**.
+2. Copy this directory's **Assets/Type001** folder into that project's **Assets** folder. Keep the accompanying `.meta` files. Alternatively, import [Type001_0.0.1_Unity6.7LTS.unitypackage](../Builds/0.0.1/Prototypes/Type001_0.0.1_Unity6.7LTS.unitypackage) through **Assets > Import Package > Custom Package**.
 3. Wait for compilation. Choose **Type001 > Create or Open Startup Scene**, then press **Play** and focus the Game view.
 
 The setup command creates an empty startup scene, camera, single audio listener with output processing, and UI Document. It does not overwrite an existing startup scene or modify other project scenes. The scene and its Panel Settings are created under `Assets/Type001/FrontEnd/Generated`.

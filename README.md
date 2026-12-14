@@ -5,3 +5,6 @@ Start with [unified foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md), [deci
 
 ## Development completion
 [Master Development Index](MASTER_DEVELOPMENT_INDEX.md) · [Machine-readable metrics](DEVELOPMENT_METRICS.json) · [Progress log](DEVELOPMENT_PROGRESS_LOG.md). Separate from the roadmap.
+
+## Build snapshots
+[Builds](Builds/README.md) contains versioned artifacts and notes, beginning with [0.0.1](Builds/0.0.1/README.md): SinMage Studios design and the Unity 6.7 LTS startup/menu prototype.

@@ -1,7 +1,5 @@
-# Unity import packages
+# Prototype packages
 
-[Type001_FrontEnd_v0.1.unitypackage](Type001_FrontEnd_v0.1.unitypackage) contains the current `Unity/Assets/Type001` source and draft splash logo, with stable asset GUIDs. It is an import package, not a player executable or a complete Unity project.
+The current versioned archive is [Builds/0.0.1](../Builds/0.0.1/README.md). It contains the SinMage Studios design, the [0.0.1 Unity package](../Builds/0.0.1/Prototypes/Type001_0.0.1_Unity6.7LTS.unitypackage), space for build stems and per-version notes. Future snapshots belong under Builds.
 
-Open a Unity 6.7 LTS project, import through **Assets > Import Package > Custom Package**, then choose **Type001 > Create or Open Startup Scene** and press Play. See [setup and controls](../Unity/README.md) and the [validation record](../docs/implementation/FRONT_END_001_VALIDATION.md). Native Unity import/playback testing remains pending.
-
-Rebuild this archive after changing the source assets. Do not edit files inside it as an alternative source of truth.
+The earlier [Type001_FrontEnd_v0.1.unitypackage](Type001_FrontEnd_v0.1.unitypackage) is retained for existing links. Its bytes match the 0.0.1 snapshot; the filename predates the owner-requested version organization. See [setup and controls](../Unity/README.md) and [validation](../docs/implementation/FRONT_END_001_VALIDATION.md). Unity acceptance remains pending.

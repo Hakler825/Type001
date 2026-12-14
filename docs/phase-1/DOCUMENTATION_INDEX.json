@@ -37,5 +37,13 @@
     "name": "Unity 6.7 LTS",
     "version_line": "6000.7.x",
     "exact_installed_patch": "Pending acceptance record"
-  }
+  },
+  "build_snapshots": [
+    {
+      "version": "0.0.1",
+      "index": "Builds/0.0.1/README.md",
+      "manifest": "Builds/0.0.1/BUILD_MANIFEST.json",
+      "notes": "Builds/0.0.1/Notes/Build_Notes.md"
+    }
+  ]
 }
