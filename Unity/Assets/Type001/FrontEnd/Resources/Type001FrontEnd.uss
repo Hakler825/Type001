@@ -1,0 +1,50 @@
+.frontend {
+    flex-grow: 1;
+    background-color: rgb(10, 11, 18);
+    color: rgb(233, 232, 241);
+    padding: 30px 52px;
+    font-size: 22px;
+}
+.header { height: 44px; flex-shrink: 0; justify-content: center; }
+.studio-wordmark { font-size: 17px; letter-spacing: 4px; color: rgb(159, 157, 180); }
+.content { flex-grow: 1; justify-content: center; align-items: center; min-height: 0; }
+.page { width: 760px; max-width: 100%; max-height: 100%; align-items: center; padding: 24px; }
+.studio-logo { width: 640px; max-width: 100%; height: 426px; flex-shrink: 1; }
+.title { font-size: 112px; -unity-font-style: bold; margin-top: 16px; margin-bottom: 16px; }
+#title-rule { height: 3px; width: 80px; background-color: rgb(169, 132, 241); margin-bottom: 36px; }
+.screen-title { font-size: 46px; margin-bottom: 12px; -unity-font-style: bold; }
+.eyebrow { font-size: 15px; letter-spacing: 4px; color: rgb(170, 155, 198); margin-bottom: 28px; }
+.placeholder { font-size: 24px; color: rgb(166, 163, 184); margin-bottom: 32px; }
+.menu-page { align-items: stretch; width: 620px; }
+.menu-title { font-size: 84px; margin-bottom: 30px; -unity-font-style: bold; }
+Button {
+    background-color: rgb(26, 26, 40);
+    color: rgb(233, 232, 241);
+    border-color: rgb(68, 65, 87);
+    border-width: 1px;
+    border-radius: 4px;
+    padding: 16px 24px;
+    margin: 5px 0;
+    font-size: 24px;
+    min-height: 60px;
+}
+Button:hover { background-color: rgb(39, 35, 55); border-color: rgb(135, 112, 181); }
+Button:focus { border-color: rgb(188, 158, 250); border-width: 2px; background-color: rgb(45, 36, 65); }
+Button:active { background-color: rgb(66, 48, 95); }
+Button:disabled { color: rgb(102, 100, 119); background-color: rgb(19, 19, 29); border-color: rgb(43, 41, 57); }
+.menu-button { -unity-text-align: middle-left; min-height: 76px; }
+.enter-button { min-width: 280px; background-color: rgb(36, 29, 51); }
+.quiet-button { min-width: 220px; font-size: 20px; }
+.small-button { font-size: 20px; min-height: 52px; }
+.muted { color: rgb(153, 150, 173); font-size: 16px; white-space: normal; margin-top: 12px; margin-bottom: 16px; }
+.help { flex-shrink: 0; min-height: 30px; font-size: 16px; -unity-text-align: middle-center; color: rgb(161, 158, 182); white-space: normal; }
+.options-page { align-items: stretch; width: 760px; }
+.options-scroll { flex-shrink: 1; min-height: 0; padding-right: 12px; }
+.audio-row { margin-bottom: 20px; }
+.audio-heading { flex-direction: row; justify-content: space-between; margin-bottom: 5px; }
+.audio-label { font-size: 21px; }
+.audio-value { font-size: 19px; color: rgb(194, 169, 243); min-width: 100px; -unity-text-align: middle-right; }
+.audio-slider { min-height: 36px; margin-left: 0; margin-right: 0; padding: 6px; border-width: 1px; border-color: rgba(0, 0, 0, 0); border-radius: 4px; }
+.audio-slider:focus { border-color: rgb(188, 158, 250); background-color: rgb(28, 24, 40); }
+.audio-slider .unity-base-slider__tracker { background-color: rgb(64, 58, 83); height: 5px; }
+.audio-slider .unity-base-slider__dragger { background-color: rgb(191, 160, 249); border-width: 0; width: 18px; height: 18px; border-radius: 9px; }
