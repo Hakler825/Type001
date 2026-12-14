@@ -1,0 +1,25 @@
+# Unity-generated local state; source assets and their .meta files stay tracked.
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Mm]emoryCaptures/
+**/.vs/
+**/.idea/
+**/bin/
+**/TestResults/
+*.csproj
+!Tools/FrontEndChecks/FrontEndChecks.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.unityproj
+*.suo
+*.tmp
+.DS_Store
+Thumbs.db

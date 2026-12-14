@@ -6,3 +6,8 @@ B: V2-001 owner approves unified foundation as superseding active direction. V2-
 T: campaign 10–15h excluding composition; PC; eight genre families; original customization/pack counts, two battles/month and debt threshold subject to proof.
 P: 70/80 contenders, raw and transition subweights, musical opportunities/timing assistance, three gear categories, song reuse direction with revision rules open, major/secondary commitments, ordinary failure outcomes, room/faction models, pack protection, numeric gates.
 O: all items in unified foundation backlog. S: Godot-first, reduced legend thresholds, early public mixer release, unverified combination claims, retained-choice resets, final defeat as automatic retry. Historical v1 register retains full original IDs and rationale.
+
+## Owner update — Unity front end, 2026-12-14
+B: V2-005 selects Unity for all code and Unity 6.7 LTS as the initial target, superseding V2-002 engine evaluation. V2-006 authorizes only startup, menu and audio-options implementation in this increment. V2-007 names the main-menu standalone creator The Creation Command: normal content comes from career unlocks; a fully usable fully unlocked developer mode is needed for testing; grow one genre/sound at a time. V2-008 establishes WASD and mouse as primary controls. The creation button remains inactive in the first step. Legal text, intro cutscene, backtrack and final menu/UI art follow later. No change to the 99 ceiling, exact reset, final endings or sharing-last rule. Detailed [instruction and acceptance](../implementation/FRONT_END_001.md).
+
+V2-009 (B): owner clarified the target to **Unity 6.7 LTS (6000.7.x)**. Exact installed patch and runtime acceptance remain pending; this clarification does not pass a Unity validation gate.

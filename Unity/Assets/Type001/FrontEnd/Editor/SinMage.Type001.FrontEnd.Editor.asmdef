@@ -1,0 +1,7 @@
+{
+  "name": "SinMage.Type001.FrontEnd.Editor",
+  "rootNamespace": "SinMage.Type001.FrontEnd.Editor",
+  "references": ["SinMage.Type001.FrontEnd", "SinMage.Type001.FrontEnd.Core"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

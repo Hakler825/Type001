@@ -1,0 +1,7 @@
+{
+  "name": "SinMage.Type001.FrontEnd.Core",
+  "rootNamespace": "SinMage.Type001.FrontEnd",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
