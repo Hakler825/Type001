@@ -1,0 +1,4 @@
+# Previous ideas and thoughts — v1 archive
+Historical only; active authority is [v2](../../docs/foundation-v2/UNIFIED_FOUNDATION.md). Exact pre-v2 originals preserved under this directory (root README original at [archive root snapshot](ROOT_README_V1.md)); original working record and exports remain in docs/phase-1. Prior commit b2a979ab6d2d58c0a5f28157e5f60e0c841924d2. Claude review remains unchanged at repository root.
+
+Superseded or refined: Godot-first → Unity/Unreal evidence; fixed venue tags → dynamic genre-aware fit; 75/80 legends rejected in favor of 85 with contender bridge; early public mixer deferred; combination counts not marketing claims; final defeat exception to rollback; integer display/compare; layered editor and hybrid data; parallel design specifications. Older retained-choice and retained-song reset ideas remain superseded. Exact historical documents preserve all other proposals and rationale.

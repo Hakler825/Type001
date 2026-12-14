@@ -1,165 +1,30 @@
 {
-  "schema_version": 1,
-  "project": "Type001",
-  "foundation_version": "1.0",
-  "date": "2026-12-14",
-  "stage": "pre-production; documentation only",
-  "entrypoint": "README.md",
-  "contributor_policy": "AGENTS.md",
-  "canonical_decisions": "docs/phase-1/DECISION_REGISTER.md",
-  "read_order": [
-    "AGENTS.md",
+  "version": "2.0",
+  "status": "owner-approved foundation; implementation not authorized",
+  "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
+  "active": [
+    "README.md",
     "PROJECT.md",
     "DECISIONS.md",
     "ROADMAP.md",
     "REVIEW_GUIDE.md",
-    "docs/phase-1/DECISION_REGISTER.md",
+    "docs/phase-1/README.md",
+    "docs/phase-1/CONCEPT_BRIEF.md",
     "docs/phase-1/GAME_DESIGN_DOCUMENT.md",
-    "docs/phase-1/TECHNICAL_FEASIBILITY.md",
+    "docs/phase-1/DECISION_REGISTER.md",
     "docs/phase-1/PROJECT_SCOPE.md",
-    "docs/phase-1/DEVELOPMENT_ROADMAP.md"
+    "docs/phase-1/TECHNICAL_FEASIBILITY.md",
+    "docs/phase-1/DEVELOPMENT_ROADMAP.md",
+    "docs/phase-1/CHAT_HANDOFF.md",
+    "docs/phase-1/CHANGELOG.md",
+    "docs/phase-1/INDEPENDENT_REVIEW.md",
+    "CLAUDE_HANDOFF_V2.md"
   ],
-  "statuses": {
-    "B": "binding",
-    "T": "target",
-    "P": "proposal",
-    "O": "open",
-    "S": "superseded"
-  },
-  "latest_overrides": [
-    "Musical contribution is raw 50 + live effects 20 + transitions 10.",
-    "Chapter reset restores all campaign state including choices and songs.",
-    "Separate mixer collection is profile data; sharing is the last priority.",
-    "Only 99 wins the ordinary final boss."
+  "historical": [
+    "history/foundation-v1/README.md",
+    "docs/phase-1/history/",
+    "docs/phase-1/exports/",
+    "CLAUDE_REVIEW_2026-12-14.md"
   ],
-  "access": "private repository; each person or client requires its own authorization",
-  "files": [
-    {
-      "path": "AGENTS.md",
-      "role": "existing_contributor_policy",
-      "bytes": 1430,
-      "sha256": "9e92eb630dfa5763b479416480ffb68553816684516a44feade8916d86ebf8a8"
-    },
-    {
-      "path": "CLAUDE.md",
-      "role": "existing_contributor_policy",
-      "bytes": 406,
-      "sha256": "46856ffd565dd09dca705abd7a78284c39edbbc76e955818bfa4dda4df42d9c8"
-    },
-    {
-      "path": "DECISIONS.md",
-      "role": "navigation_and_review",
-      "bytes": 1912,
-      "sha256": "914836d4ca7de268f3b77be4e9327beb23771e5d89e83043b22ecbe9a8af82e1"
-    },
-    {
-      "path": "PROJECT.md",
-      "role": "navigation_and_review",
-      "bytes": 3584,
-      "sha256": "8b999a4893e30d64638f44a74176e28775de6fec39873343950f955d0231ab30"
-    },
-    {
-      "path": "README.md",
-      "role": "navigation_and_review",
-      "bytes": 2804,
-      "sha256": "9fd58530985347a06c150a7336f7786064516b344625e9cab910836482662961"
-    },
-    {
-      "path": "REVIEW_GUIDE.md",
-      "role": "navigation_and_review",
-      "bytes": 4061,
-      "sha256": "b8391d3f38aec8bf81ccbd0365020d361065dadcacb1d5ead1ab4ecb79be3d9e"
-    },
-    {
-      "path": "ROADMAP.md",
-      "role": "navigation_and_review",
-      "bytes": 1837,
-      "sha256": "b54480d75be82ac5645058beaba327d39c635bc2107081ff650afd869013554c"
-    },
-    {
-      "path": "docs/phase-1/CHANGELOG.md",
-      "role": "publication_history",
-      "bytes": 2134,
-      "sha256": "8dbadbe0d47a1ae62b8e18288b43fd9ba3de65b736963c9cba6ed0f5e1b3f52e"
-    },
-    {
-      "path": "docs/phase-1/CHAT_HANDOFF.md",
-      "role": "canonical_foundation",
-      "bytes": 4813,
-      "sha256": "a7b2587c91bdc962688250dd4ab4879227c1e88c5f3741f6c3109f7da8035549"
-    },
-    {
-      "path": "docs/phase-1/CONCEPT_BRIEF.md",
-      "role": "canonical_foundation",
-      "bytes": 4993,
-      "sha256": "42d1727df933690b63d10cacbe03f9561ca37260dabb56988e6b45a1b1eb6c21"
-    },
-    {
-      "path": "docs/phase-1/DECISION_REGISTER.md",
-      "role": "canonical_foundation",
-      "bytes": 12445,
-      "sha256": "0c22b4251f77dd570901d0f1dbbb5ca0e5d531b7d91e491ec6c4ee409c2adbd4"
-    },
-    {
-      "path": "docs/phase-1/DEVELOPMENT_ROADMAP.md",
-      "role": "canonical_foundation",
-      "bytes": 8452,
-      "sha256": "f88fbe78636176887e9d44f09156d861c55ca4c0597dd5c429f2dc6cf8117049"
-    },
-    {
-      "path": "docs/phase-1/GAME_DESIGN_DOCUMENT.md",
-      "role": "canonical_foundation",
-      "bytes": 23562,
-      "sha256": "21c1d1919f45bcbd1450fca3da796f56678952be0a66d0aa12238a4bac514bb8"
-    },
-    {
-      "path": "docs/phase-1/PROJECT_SCOPE.md",
-      "role": "canonical_foundation",
-      "bytes": 7562,
-      "sha256": "9c91247019db91ce6933dffa9742b98f1632de5e416c41cc5229ac51e888ef76"
-    },
-    {
-      "path": "docs/phase-1/README.md",
-      "role": "navigation_and_review",
-      "bytes": 3529,
-      "sha256": "7e83d9d3c7ee818a38af3a69381a30343693bb7f6e3b5f5ddaa82a082538f56b"
-    },
-    {
-      "path": "docs/phase-1/TECHNICAL_FEASIBILITY.md",
-      "role": "canonical_foundation",
-      "bytes": 16866,
-      "sha256": "bbbd2cc5dbf65b949a6c2b273fbb284dea41508c66689f6e86975ca9933cdb73"
-    },
-    {
-      "path": "docs/phase-1/exports/README.md",
-      "role": "original_snapshot",
-      "bytes": 1013,
-      "sha256": "5bd54e8cf640a046d2810d61d7b96f6c75f3c19674fcc3a6d89e388d61c13b92"
-    },
-    {
-      "path": "docs/phase-1/exports/Type001_Chat_Handoff.txt",
-      "role": "original_snapshot",
-      "bytes": 4813,
-      "sha256": "a7b2587c91bdc962688250dd4ab4879227c1e88c5f3741f6c3109f7da8035549"
-    },
-    {
-      "path": "docs/phase-1/exports/Type001_Phase1_Foundation_v1.md",
-      "role": "original_snapshot",
-      "bytes": 79743,
-      "sha256": "4e8a9c74f03d3fc6ccf85a4e6d177be94a0cc18ab2fed6356289d23ddb8e86e6"
-    },
-    {
-      "path": "docs/phase-1/exports/Type001_Phase1_Repository_Package_v1.zip",
-      "role": "original_snapshot",
-      "bytes": 37556,
-      "sha256": "31df9323bc30fad35eab25db19370cda4f66e48223e2c1ec8aa029d0dfb01f81"
-    },
-    {
-      "path": "docs/phase-1/history/Type001_Phase1_Working_Record.md",
-      "role": "historical_record",
-      "bytes": 49715,
-      "sha256": "ec71bbfea5da652ff9e6141eb261d0cfd12eee88a1f7443a8ff5e189945e71c0"
-    }
-  ],
-  "index_note": "This index lists and hashes every other published file; it excludes itself to avoid recursive hashing."
+  "checksums": "Git blob IDs are authoritative; no separate checksum manifest generated"
 }
