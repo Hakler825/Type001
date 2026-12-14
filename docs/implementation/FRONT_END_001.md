@@ -2,11 +2,11 @@
 
 ## Authority and scope
 
-Brandon explicitly requested Unity implementation of the startup and first main menu in this conversation, then confirmed **Target Unity 6**. This supersedes the prior Unity/Unreal evaluation direction and authorizes this bounded code increment. It does not authorize the entire campaign, a music editor, release or merging the pull request. The approved Foundation 2.0 mechanics remain binding.
+Brandon explicitly requested Unity implementation of the startup and first main menu in this conversation, initially confirmed Unity 6, then clarified **6.7 LTS** in the next message. The target is the **6000.7.x** Editor line; the exact installed patch is recorded at acceptance. This supersedes the prior Unity/Unreal evaluation direction and authorizes this bounded code increment. It does not authorize the entire campaign, a music editor, release or merging the pull request. The approved Foundation 2.0 mechanics remain binding.
 
 | ID | Owner direction |
 | --- | --- |
-| FE-001 | All game code is for Unity; Unity 6 is the initial target |
+| FE-001 | All game code is for Unity; Unity 6.7 LTS is the initial target |
 | FE-002 | Startup order: SinMage Studios logo, legal/use placeholder, cutscene placeholder, Type001 title with Press Enter, main menu |
 | FE-003 | Leave legal wording and cutscene content for later; both placeholders are skippable |
 | FE-004 | Main menu includes Options and The Creation Command; creation entry is visible and inactive for now |
@@ -32,7 +32,7 @@ The first implementation of creation must therefore separate three concerns: edi
 
 ## Acceptance checklist — Unity run still required
 
-- Import into Unity 6, with and without the optional Input System package; no compile or import errors. Record actual Editor version and Active Input Handling.
+- Import into Unity 6.7 LTS, with and without the optional Input System package; no compile or import errors. Record actual Editor version and Active Input Handling.
 - Generate/open the scene; observe the logo, both placeholders, title and main menu in order. Skip each placeholder using keyboard and mouse. No legal acceptance or unfinished video playback occurs.
 - At the title, Enter advances exactly once. In Options, W/S selects controls, A/D adjusts sliders, Enter activates buttons and Esc returns. Mouse drag/click/scroll works. Disabled creation never activates.
 - Test speaker output with headphones or stereo speakers: left → right → both. Listen to Master mute/unmute, bass/treble changes, balance extremes and smooth changes. Repeat while an optional backtrack plays.

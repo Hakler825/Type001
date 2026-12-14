@@ -1,16 +1,16 @@
-# Type001 — Unity 6 front end, increment 1
+# Type001 — Unity 6.7 LTS front end, increment 1
 
-The first authorized implementation is the startup sequence and menu. This is an importable source folder for an existing or new **Unity 6** project, not a finished game or a standalone executable. It uses built-in UI Toolkit and C#. It does not pin or install a different Editor patch.
+The first authorized implementation is the startup sequence and menu. This is an importable source folder for an existing or new **Unity 6.7 LTS** project, not a finished game or a standalone executable. It uses built-in UI Toolkit and C#. The target Editor line is **6000.7.x**. It does not pin or install a different patch; record your exact installed 6000.7 patch during acceptance.
 
 ## Open it in Unity
 
-1. Create or open a Unity 6 project. A standard 2D or 3D template is sufficient; this menu needs no specific render pipeline.
+1. Create or open a Unity 6.7 LTS project. A standard 2D or 3D template is sufficient; this menu needs no specific render pipeline.
 2. Copy this directory's **Assets/Type001** folder into that project's **Assets** folder. Keep the accompanying `.meta` files. Alternatively, import the supplied `Type001_FrontEnd_v0.1.unitypackage` through **Assets > Import Package > Custom Package**.
 3. Wait for compilation. Choose **Type001 > Create or Open Startup Scene**, then press **Play** and focus the Game view.
 
 The setup command creates an empty startup scene, camera, single audio listener with output processing, and UI Document. It does not overwrite an existing startup scene or modify other project scenes. The scene and its Panel Settings are created under `Assets/Type001/FrontEnd/Generated`.
 
-To build a desktop player, choose **Type001 > Add Startup Scene to Build List** and confirm that your active Unity 6 Build Profile uses that scene list. Use stereo output for the L/R speaker test. Record the exact installed Editor version when performing acceptance tests.
+To build a desktop player, choose **Type001 > Add Startup Scene to Build List** and confirm that your active Unity 6.7 LTS Build Profile uses that scene list. Use stereo output for the L/R speaker test. Record the exact installed Editor version when performing acceptance tests.
 
 ## Included behavior
 

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "owner-approved foundation; Unity 6 front-end increment authorized; wider implementation not authorized",
+  "status": "owner-approved foundation; Unity 6.7 LTS front-end increment authorized; wider implementation not authorized",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -32,5 +32,10 @@
     "docs/phase-1/exports/"
   ],
   "checksums": "Git blob IDs are authoritative; no separate checksum manifest generated",
-  "historical_claude_review_url": "https://github.com/Hakler825/Type001/blob/9f88138cca94fb82bb1c2a4a1222277194f44fbd/CLAUDE_REVIEW_2026-12-14.md"
+  "historical_claude_review_url": "https://github.com/Hakler825/Type001/blob/9f88138cca94fb82bb1c2a4a1222277194f44fbd/CLAUDE_REVIEW_2026-12-14.md",
+  "target_editor": {
+    "name": "Unity 6.7 LTS",
+    "version_line": "6000.7.x",
+    "exact_installed_patch": "Pending acceptance record"
+  }
 }
