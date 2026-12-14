@@ -120,3 +120,6 @@ The first concept combined a flexible studio, survival career, large content lib
 Round 2 narrowed randomization to musical content, selected 2.5D, introduced chapter retries, and established an 80/10/9 score budget. A staged performance with optional live intervention was proposed and welcomed. The final-boss ambiguity was directly resolved to 99.
 
 The final interview made live performance concrete through 50/20/10, replaced retained-choice restoration with an exact snapshot, introduced a separate cross-career mixer, placed sharing last, and clarified weekly jobs/crime. These changes override earlier ideas and form this handoff's current authority.
+
+## 8. Owner clarification — 2026-12-14
+D-022 (B): Reinforce D-009: teach the importance of clothing, equipment and live performance early in the relevant career year. The final legend requires flawless 99-point performance. Give a prominent red, explicit pre-battle warning that failure to achieve mastery means defeat. Victory and defeat each lead to an authored ending. Opponent identity, gender and number are undecided. Ending details and voluntary reload policy remain open. See [independent review](INDEPENDENT_REVIEW.md).
