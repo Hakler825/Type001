@@ -52,3 +52,6 @@ Do not report hypothetical tests as completed. Say whether review was documentat
 Repository access is private and separately authorized per person or client. This publication does not authorize installing integrations, adding collaborators, exposing credentials or changing visibility. Read/write access and automatic review capabilities must be verified for the client actually used.
 
 Use the branch/PR workflow in AGENTS.md. Keep findings and changes reviewable in the repository. If merely reviewing, return findings; do not alter approved decisions or begin production code without the owner's instruction.
+
+## Latest review
+Read [independent review and owner clarification](docs/phase-1/INDEPENDENT_REVIEW.md) alongside D-022. Claude introduction is pending; no external integration action is authorized.

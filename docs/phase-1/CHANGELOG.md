@@ -27,3 +27,6 @@ The creative director requested a final concept draft and subsequently authorize
 Documentation checks cover relative links, table structure, JSON/index integrity, source/export hashes and archive contents. A remote commit/tree readback verifies publication. These are documentation checks, not gameplay, audio, balance, art, engine or integration tests.
 
 The source version remains v1.0: this publication packages the agreed foundation and does not approve open implementation proposals. Git commit and pull-request history provide the publication revision and review trail.
+
+## 2026-12-14 — Independent review and final legend clarification
+Recorded independent review findings and binding D-022; no implementation or testing performed. Claude introduction pending.
