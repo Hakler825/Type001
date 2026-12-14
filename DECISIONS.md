@@ -27,3 +27,5 @@ The project owner's latest explicit instruction overrides an older decision. The
 Read [CHANGELOG.md](docs/phase-1/CHANGELOG.md) for the publication history. The [interview record](docs/phase-1/history/Type001_Phase1_Working_Record.md) preserves critical refinements and obsolete proposals. It is not the active specification.
 
 When changing a decision, record its ID, previous rule, new rule, owner authorization and affected design/test obligations. Keep related GDD, scope, roadmap and handoff text consistent. Do not reopen settled directions merely because a different client is reviewing the repository.
+
+- Latest clarification D-022: final legend requires 99, early teaching and prominent red pre-battle warning; both victory and defeat are endings. Opponent identity/gender/number open. See [independent review](docs/phase-1/INDEPENDENT_REVIEW.md).
