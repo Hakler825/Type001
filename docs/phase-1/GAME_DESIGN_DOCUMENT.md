@@ -268,3 +268,6 @@ Replay comes from different sound acquisitions, changed story choices, relations
 ## 16. Completion criteria for the foundation
 
 This document supplies an integrated concept and identifies consequential unknowns. Before production scope is locked, define the first playable month, score rubrics, calendar costs, first two-track learning sequence, initial economy, checkpoint schema, fantasy rules, core cast, and asset workflow. Technical proof gates and the release acceptance plan are specified in the companion reports.
+
+## Final legend clarification (D-022, binding)
+Teach the full performance requirements early in the relevant career year. The final legend represents the master of masters; only 99 wins. A prominent red pre-entry warning explicitly communicates the decisive stakes and that anything less fails. Both victory and defeat lead to authored endings. Opponent identity, gender and number remain undecided. Exact ending content and voluntary reload behavior are open. This final defeat is not automatically a chapter retry. See [independent review](INDEPENDENT_REVIEW.md) for nonbinding fairness recommendations.
