@@ -1,0 +1,82 @@
+# Master Development Index (MDI) — Revision 1.0
+Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 2.0; pre-production.
+
+| Metric | Baseline |
+|---|---:|
+| Total Project Completion | 0/100 |
+| Conceptual Foundation Maturity | 60/100 |
+| Certified complete systems | 0/26 |
+
+## Creative & Narrative Development — 20% overall weight
+
+| ID | Category | Completion |
+|---|---|---:|
+| MDI-1-1 | Narrative Development | 0/100 |
+| MDI-1-2 | Worldbuilding & Lore | 0/100 |
+| MDI-1-3 | Branching Narrative & Outcome Architecture | 0/100 |
+| MDI-1-4 | Game Design & Systems Architecture | 0/100 |
+
+## Musical Systems — 30% overall weight
+
+| ID | Category | Completion |
+|---|---|---:|
+| MDI-2-1 | Music Composition & Production Engine | 0/100 |
+| MDI-2-2 | Musical Performance Systems | 0/100 |
+| MDI-2-3 | Audience & Venue Intelligence | 0/100 |
+| MDI-2-4 | Competitive Encounters & Legend Systems | 0/100 |
+| MDI-2-5 | Original Soundtrack & Ambient Audio | 0/100 |
+| MDI-2-6 | Music Export & Sharing Systems | 0/100 |
+
+## RPG & Gameplay Systems — 20% overall weight
+
+| ID | Category | Completion |
+|---|---|---:|
+| MDI-3-1 | Role-Playing & Career Systems | 0/100 |
+| MDI-3-2 | Criminal Underworld & Consequence Systems | 0/100 |
+| MDI-3-3 | Itemization & Equipment Architecture | 0/100 |
+| MDI-3-4 | Economy & Financial Simulation | 0/100 |
+| MDI-3-5 | Progression & Unlock Architecture | 0/100 |
+| MDI-3-6 | Failure, Recovery & Checkpoint Systems | 0/100 |
+
+## Visual Production — 15% overall weight
+
+| ID | Category | Completion |
+|---|---|---:|
+| MDI-4-1 | Visual Art & Environmental Design | 0/100 |
+| MDI-4-2 | Character Creation & Customization | 0/100 |
+| MDI-4-3 | Animation & Visual Effects | 0/100 |
+| MDI-4-4 | User Interface & Experience | 0/100 |
+
+## Engineering & Quality — 15% overall weight
+
+| ID | Category | Completion |
+|---|---|---:|
+| MDI-5-1 | Technical Infrastructure | 0/100 |
+| MDI-5-2 | Data Persistence & Integrity | 0/100 |
+| MDI-5-3 | Quality Assurance & Validation | 0/100 |
+| MDI-5-4 | Performance & Optimization | 0/100 |
+| MDI-5-5 | Accessibility & Compatibility | 0/100 |
+| MDI-5-6 | Release & Distribution Readiness | 0/100 |
+
+## Scoring standard
+| Score | Classification | Evidence required |
+|---:|---|---|
+| 0 | Uninitiated | No implementation completed |
+| 10 | Initiated | Requirements established and implementation started |
+| 20 | Preliminary | Initial functional components exist |
+| 30 | Prototype | Basic functionality demonstrated |
+| 40 | Functional | Core functionality operational |
+| 50 | Alpha | Major intended functionality implemented |
+| 60 | Integrated | Connected to dependent systems |
+| 70 | Feature complete | All intended functionality present |
+| 80 | Beta | Substantial testing and refinement completed |
+| 90 | Release candidate | Validated, polished and nearly ready |
+| 95 | Final acceptance | Minor outstanding issues only |
+| 100 | Certified complete | All acceptance criteria met and owner approved |
+
+## Governance
+- Production and conceptual maturity are separate; 60 is the owner baseline, not measured implementation.
+- Overall = sum of department scores multiplied by approved department weights / 100. Department scores use approved category weights summing to 100 within each department. Individual weights remain pending; zero baseline is invariant, nonzero overall must wait for approval. No double counting of evidence or summary scores.
+- Scores may decrease when defects or scope changes arise. Every change records evidence, acceptance criteria, reviewer, date and reason in the log. Only owner certifies 100. For non-code categories, implementation means actual deliverables, not merely plans.
+- New categories require approved scope and weights; retain prior snapshots and disclose denominator changes. Intermediate scores require documented criteria; no fabricated tests. No production authorization implied.
+- Keep [machine-readable metrics](DEVELOPMENT_METRICS.json) and [progress log](DEVELOPMENT_PROGRESS_LOG.md) synchronized in the same PR. GPT and Claude review independently; owner resolves disagreements.
