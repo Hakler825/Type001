@@ -1,0 +1,2 @@
+# Claude project instructions
+Read AGENTS.md first; it governs all contributors. Read PROJECT.md, DECISIONS.md and ROADMAP.md before proposing or implementing changes. Independently challenge proposals and review evidence. Work on a separate task branch and submit a pull request; do not overwrite another contributor's work or merge without owner approval. No production coding until foundation approval.
