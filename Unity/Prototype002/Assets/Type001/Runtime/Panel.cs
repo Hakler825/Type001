@@ -60,10 +60,11 @@ namespace Type001
             Text(st.Match!=null?"A   /   Buff                                         ESC   /   Main menu":
                 "W S   /   Navigate           A D   /   Adjust           ENTER   /   Select           ESC   /   Back",0,666,17,grey,1280);
         }
-        internal static float MeterX(Battle match, double time)
+        internal static float MeterX(Stage st)
         {
-            if (match.Outcome != Result.Playing) return -1;
-            float until = (float)(match.Next - time);
+            var match = st.Match;
+            if (!st.Traversing && match.Outcome != Result.Playing) return -1;
+            float until = (float)(st.MeterTarget - st.MeterTime);
             return 640 - Mathf.Clamp(until * (float)match.rules.bpm / 60 * 125, -500, 500);
         }
         static void Fight(Stage st){
@@ -73,18 +74,18 @@ namespace Type001
             Text("PLAYER    /    PRISM",140,120,20,mint);Text("OPPONENT    /    ALLOY",902,120,20,pink);
             Text(m.Player+"%",140,153,58,white);Text(m.Rival+"%",905,153,58,white,225);
             Box(140,247,1000,24,pink);Box(140,247,1000*m.Player/r.maximum,24,mint);Box(638,239,4,40,white);
-            if(m.Outcome!=Result.Playing){
+            if(!st.Traversing && m.Outcome!=Result.Playing){
                 Text(m.Outcome.ToString(),0,298,66,m.Outcome==Result.Defeat?pink:mint,1280);Buttons(st,end);return;
             }
             float until=(float)(m.Next-t);bool open=m.Open(t);
-            Text(open?"PRESS  A":float.IsInfinity(until)?"FINAL BARS":$"NEXT DROP    /    {until:0.0} s",0,326,33,open?white:grey,1280);
+            if(m.Outcome==Result.Playing) Text(open?"PRESS  A":float.IsInfinity(until)?"FINAL BARS":$"NEXT DROP    /    {until:0.0} s",0,326,33,open?white:grey,1280);
             Box(140,405,1000,72,slate);
             for(int i=0;i<=8;i++)Box(140+125*i,424,2,34,grey);
             float width=(float)(125*r.window*r.bpm/60);
             Box(640-width/2,405,width,72,blue);
-            float pos=MeterX(m,t);
+            float pos=MeterX(st);
             Box(pos-4,395,8,92,white);
-            if(t-m.LastChange<1.45)Text(m.Hit?"HIT   +"+r.reward:"MISS   -"+r.penalty,0,505,38,m.Hit?mint:pink,1280);
+            if(st.MeterTime-m.LastChange<1.45)Text(m.Hit?"HIT   +"+r.reward:"MISS   -"+r.penalty,0,505,38,m.Hit?mint:pink,1280);
             else Text("Press A as the white line enters the blue zone",0,520,23,grey,1280);
         }
     }

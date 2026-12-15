@@ -9,7 +9,24 @@ namespace Type001
         public Battle Match {get;private set;}
         public Deck Audio {get;private set;}
         // Read-only test observation in virtual pixels. Negative when hidden.
-        public float MeterX => Match == null ? -1 : Panel.MeterX(Match, Audio.Time);
+        public float MeterX => Match == null ? -1 : Panel.MeterX(this);
+        int missedIndex = -1;
+        double visualTime, terminalAnchor;
+        internal bool Traversing => missedIndex >= 0 && Match.Index == missedIndex + 1;
+        internal double MeterTarget => Traversing ? rules.At(missedIndex) : Match.Next;
+        internal double MeterTime => Traversing ? visualTime : Audio.Time;
+        bool TerminalLock => Traversing && Match.Outcome != Result.Playing;
+
+        void AdvanceMiss()
+        {
+            if (!Traversing) return;
+            // Hold the clamped end for one frame before reset or defeat feedback.
+            if (MeterX >= 1140) { missedIndex = -1; return; }
+            // Fade clears Deck.Start. Only the terminal marker needs a local clock.
+            visualTime = TerminalLock
+                ? Match.LastChange + (Time.unscaledTimeAsDouble - terminalAnchor)
+                : Audio.Time;
+        }
         public bool OptionsOpen {get;private set;}
         public int Selection {get;private set;}
         public float Scale => Mathf.Min(Screen.width/1280f,Screen.height/720f);
@@ -41,7 +58,7 @@ namespace Type001
         }
         public void Confirm()
         {
-            if(destination!=null)return;
+            if(destination!=null || TerminalLock)return;
             if(IsBattle){
                 if(Match.Outcome!=Result.Playing)Navigate(Selection==0?"TestingBattle":"MainMenu");
             } else if(OptionsOpen){
@@ -66,10 +83,19 @@ namespace Type001
                 if(Audio.Silent){enabled=false;SceneManager.LoadScene(destination);}
                 return;
             }
+            AdvanceMiss();
+            if (TerminalLock) return;
             var k=Keyboard.current;
             if(k!=null&&k.escapeKey.wasPressedThisFrame){Back();return;}
             if(IsBattle&&Match.Outcome==Result.Playing){
+                int previous = Match.Index;
                 Match.Update(Audio.Time,k!=null&&(k.aKey.wasPressedThisFrame||k.aKey.isPressed));
+                if (Match.Index != previous && !Match.Hit)
+                {
+                    missedIndex = Match.Index - 1;
+                    visualTime = Match.LastChange;
+                    terminalAnchor = Time.unscaledTimeAsDouble;
+                }
                 if(Match.Outcome!=Result.Playing)Audio.Fade();
                 return;
             }

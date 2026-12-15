@@ -1,0 +1,2 @@
+Assets\\Type001\\Tests\\Play\\MissTraversalTests.cs(95,34): error CS0103: The name 'FormattableString' does not exist in the current context
+Assets\\Type001\\Tests\\Play\\MissTraversalTests.cs(138,23): error CS0103: The name 'FormattableString' does not exist in the current context"}
