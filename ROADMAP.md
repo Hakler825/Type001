@@ -1,2 +1,7 @@
 # Roadmap — v2
 See [full roadmap](docs/phase-1/DEVELOPMENT_ROADMAP.md). M0 approved; M1 parallel paper month and audio proof specification next. M2–M10 require evidence and separate implementation authorization. The owner separately authorized the [Unity 6.7 LTS startup/menu increment](docs/implementation/FRONT_END_001.md); no music proof milestone is passed. No deadline.
+
+## Latest owner clarification — 2026-12-14
+Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; existing front-end acceptance remains pending.
+
+Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.

@@ -9,7 +9,7 @@ Brandon approved the unified foundation on 2026-12-14. This is a record of his a
 | Audio toy parallel to paper month | No premature coding | Parallel specification; implementation separately authorized |
 | Public mixer demo | Risk wrong product identity | Internal prototype, controlled testing, connected RPG demo |
 | Recipe codes early | Sharing last | Versioned project data early; sharing late |
-| Unity-first | Unreal audio deserves proof | Unity-first evaluation, Unreal alternative, evidence selects |
+| Unity-first | Unreal audio deserves proof | Historical synthesis: Unity-first evaluation; current owner clarification below |
 | Song reuse/economy | Avoid calendar grind | Reuse direction, viable legal route, paper model |
 | Quality gates | Avoid arbitrary metrics | Human listening, reproducibility, exploit-specific checks, multiple valid 99s |
 | Content math | Quality not count | No unverified marketing promise |
@@ -20,3 +20,14 @@ Owner sign-off: “Flawless work, add this to github” (main chat, 2026-12-14).
 
 ## Current owner update — front end 001
 Unity 6.7 LTS is now selected; the owner authorized startup/menu/audio-options implementation only. See [scope](docs/implementation/FRONT_END_001.md), [Unity setup](Unity/README.md), and [validation](docs/implementation/FRONT_END_001_VALIDATION.md). The Creation Command remains inactive; later normal content follows career unlocks, while developer testing needs full content. Review the actual PR; no automatic synchronization or merge authorization. The original Claude review was deleted from main in f493f930; the historical link above preserves access without restoring the deleted file.
+
+## Current relay — owner response to full-project review, 2026-12-14
+Read [README](README.md), [lore](Lore/LORE_IDEAS.md), [expanded ideas](Lore/EXPANDED_IDEAS.md), [MDI](MASTER_DEVELOPMENT_INDEX.md), [build notes](Builds/0.0.1/Notes/Build_Notes.md), [manifest](Builds/0.0.1/BUILD_MANIFEST.json) and actual Unity source before reviewing. The earlier table is historical synthesis, not current Claude endorsement.
+
+Owner retains conceptual maturity 60/100, assigns Worldbuilding & Lore 2/100 only, and leaves all other categories at zero. Overall pending category weights. Day one: vague direction and plot holes remain; no finished story or canon implied.
+
+Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.
+
+Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; existing front-end acceptance remains pending.
+
+GPT reviewed the seven C# files and principal current documents; flagged native routing, repeated input, future controller growth, reproducible project configuration, lore causality, vocal rules, housing fairness and race/asset scope. Owner agreed to defer technical adjustments until needed and intends to test Unity shortly. Recorded portable tests 14/14 are historical evidence, not a new run or Unity acceptance. GPT did not inspect binary package/logo independently or rerun tests. Claude: independently challenge lore continuity, scope, economic assumptions, and technical evidence; distinguish proposals from approved decisions. No automatic Claude contact, new implementation or merge authorization.

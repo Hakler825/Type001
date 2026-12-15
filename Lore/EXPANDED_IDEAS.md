@@ -115,9 +115,11 @@ The meaning of buy remains open. ChatGPT proposed that an upfront payment could 
 
 ## 9. Housing debt and the no-downgrade direction
 
+**Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.**
+
 | Item | Source | Recorded idea | Status |
 | --- | --- | --- | --- |
-| Starting rent pool | Owner | Accumulate unpaid rent; eviction when it exceeds 1,000 | Example threshold; accounting, timing and recovery rules unbalanced |
+| Starting rent pool | Owner | Accumulate unpaid rent; eviction when it exceeds 1,000 | Random example only; threshold, accounting, timing and recovery open |
 | Higher-tier example | Owner | Boiler Pad costs 25,000 upfront and 5,000 per month | Illustrative numbers, not approved prices |
 | Higher-tier failure allowance | Owner | Around 20,000–25,000 debt before homelessness | Illustrative range; tier scaling unresolved |
 | No downgrade | Owner direction | After moving up a home tier, the player cannot move back down simply to avoid a chapter reset | Preserve the intended pressure; exact rules and world explanation need specification |
@@ -128,7 +130,7 @@ At 5,000 rent per month, 20,000–25,000 debt corresponds to roughly four to fiv
 
 Make irreversible contract consequences visible before commitment. A downgrade prohibition that appears without warning may feel arbitrary. Losing eligibility for a cheaper tenancy does not need to forbid visiting the old neighborhood.
 
-The debt pool, food, borrowing, fees, outstanding obligations and eviction timing need an explicit model. The new housing example may refine the earlier 1,000-unit general debt target; neither should silently override the other. A higher monthly charge cannot inherit the same small debt threshold without review.
+The debt pool, food, borrowing, fees, outstanding obligations and eviction timing need an explicit model. Neither the new examples nor the earlier 1,000 figure is an established target. A higher monthly charge cannot inherit the same small debt threshold without review.
 
 Binding checkpoint rule remains exact campaign restoration after the last legend, including housing state, money, choices, songs and flags. A no-downgrade flag must not persist across an exact rollback if that would import post-checkpoint housing progress. Severe eviction may cause the intended chapter reset; final defeat remains an authored ending exception. No time-travel lore is implied by a gameplay retry.
 
@@ -168,7 +170,7 @@ Owner direction: NPCs still need individual design; automatically filling the en
 - Current implemented work remains the Unity 6.7 LTS startup/menu prototype. The Creation Command entry is inactive; music/career systems are not implemented by these documents.
 - Preserve the 99-point ceiling, final victory/defeat endings, exact severe rollback, fixed critical progression and sharing-last direction.
 - Keep normal career-derived creation content separate from the later fully unlocked developer test mode.
-- No gameplay, audio, economy, asset or narrative-route test is claimed here. No MDI score changes or completion certification follow from recording ideas.
+- No gameplay, audio, economy, asset or narrative-route test is claimed here. The owner subsequently assigned 2/100 to Worldbuilding & Lore only; no completion certification.
 - Before dependent implementation, resolve vocal-content rules, creation-device access, legal work, housing accounting, no-downgrade semantics, chapter/checkpoint mapping, race scope and the meaning of the selector cap.
 - Review causal logic, player fairness, production cost and alternatives. Approval applies to the specific decision the owner selects.
 

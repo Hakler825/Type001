@@ -35,3 +35,8 @@ The owner selected Unity 6.7 LTS (6000.7.x) and authorized the startup/menu/audi
 ## History and access
 
 [Previous ideas and records](history/foundation-v1/README.md) are historical. The repository remains private; each external person or client needs separately authorized access. Instructions in this repository do not automatically connect, notify or synchronize Claude or another service.
+
+## Latest owner clarification — 2026-12-14
+Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; existing front-end acceptance remains pending.
+
+Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.
