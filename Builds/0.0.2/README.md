@@ -2,6 +2,12 @@
 
 Owner-authorized engineering prototype for Windows x64. Separate from the retired 0.0.1 archive. No MDI change or production scoring decision.
 
+## Review and Windows distribution
+
+Codex ran the prototype locally in Unity and launched the Windows player. GPT and Claude can review the source, [engineering report](Notes/Engineering.md), [test results](../../Tests/Code%20Tests/0.0.2) and [manifest](BUILD_MANIFEST.json) without running the game. Clean-checkout validation and human listening remain pending.
+
+The prepared WAVs, screenshots and Windows build remain local. The owner can manually upload `Type001-0.0.2-Windows-x64.zip` when ready. Share the complete ZIP so the player has its data, music and runtime libraries. Extract it before launching `Type001.exe`. The offline audio preparation below applies only to source checkouts.
+
 ## Reproduce from this branch
 
 1. Use Windows x64 with Unity **6000.7.0f1 (ea2b73bb28cf)** and Windows standalone Mono support. Close the checkout in Unity before preparing the WAV files. Do not import the retired package.
