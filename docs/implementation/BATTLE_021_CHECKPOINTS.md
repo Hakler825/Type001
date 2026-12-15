@@ -2,7 +2,7 @@
 Owner approval 2026-12-15 following Claude rulings R1–R13. Baseline 9db6171ab9bdeb42c6fb7168b9802909f6ce88ec. C1 ONLY authorized. Each checkpoint separate commit and test record; stop for owner physical C1 playtest before C2, then obtain authorization. C3 separately authorized; 0.0.3 only after owner accepts full patch and authorizes implementation. No S/reward code in patch.
 
 ## C1 — NC-13 only
-Reproduce defect before changing code; verify or reject hypothesis Battle.Resolve advances Index and Panel uses Next. Separate logical and visual lifecycles. Hit/miss resolves once; expired inputs cannot score; playhead passes target and reaches end before reset. Preserve immediate logical defeat, provide terminal visual feedback without accepting input. Preserve 50/50, +5/-10, ±150ms, 12 drops, 90s, audio and outcomes. No timing architecture, timer, asset or identity changes. Tests T021-01 once-only, 02 full traversal, 03 expired input, 04 terminal miss, 09 regression, 13 readable continuous capture. Include hit, ordinary miss, terminal miss, repeated input, expired attempt. 30/60 FPS required, 144 if supported. Stop and deliver owner-playable local build and evidence; no merge.
+Reproduce defect before changing code; verify or reject hypothesis Battle.Resolve advances Index and Panel uses Next. Separate logical and visual lifecycles. Hit/miss resolves once; expired inputs cannot score; playhead passes target and reaches end before reset. At terminal expiry register defeat and disable input immediately, finish existing traversal, then display defeat feedback. Preserve 50/50, +5/-10, ±150ms, 12 drops, 90s, audio and outcomes. No timing architecture, timer, asset or identity changes. Tests T021-01 once-only, 02 full traversal, 03 expired input, 04 terminal miss, 09 regression, 13 readable continuous capture. Include hit, ordinary miss, terminal miss, repeated input, expired attempt. 30/60 FPS required, 144 if supported. Stop and deliver owner-playable local build and evidence; no merge.
 
 ## C2 — pending authorization
 T021-05 measure event-clock to DSP relationship, judge event timestamps, explicit logged frame fallback; 06 integer latency offset ±200ms default 0 persisted, every telemetry row; 07 terminal timer freeze; 10 local telemetry. Session type physical/simulated/automated; per-event timing, input, opportunity, judgement, dominance, reward state, config, run/build IDs; summary inputs, hit rate, mean/spread offsets, later taps offered/hit. No personal data/network; commit evidence samples only. Keep 300ms window.
@@ -15,3 +15,14 @@ T021-01–13 and T003-01–09 owner-approved framework. No self-certified closur
 
 ## C1 independent review addition
 Mandatory automated PlayMode miss test: assert expiry, one penalty, visual playhead passes target and reaches far edge before reset, and expired input cannot score. Continuous readable capture T021-13 remains separately required. No C2 work.
+
+## Revision 2 — mandatory administrative acceptance amendments (2026-12-15)
+1. Red-green proof: run the new automated PlayMode miss regression against the unfixed baseline first; record failure attributable to NC-13, not infrastructure. Then run against the fix and record pass. If baseline passes, correct the test before proceeding.
+2. Before/after: capture identical miss scenario, input and configuration before and after; retain readable continuous evidence of traversal and reset. Small PNG frame strip or short GIF; a strip must preserve sequential coverage. No large clips or archives in ordinary Git history (NC-05).
+3. Terminal miss: at expiry register defeat and disable battle input immediately; finish the existing meter traversal, then display defeat feedback. Report exact implemented sequence for owner playtest. No late scoring or change to traversal speed/duration.
+4. Far edge means the existing end of the meter. A read-only panel accessor for playhead position/reset observation is permitted solely for testing, without behavior change; disclose in PR.
+5. If reproduction implicates a cause outside the Battle/Panel scoring-versus-visual lifecycle split (including audio clock), STOP and report; do not broaden scope.
+6. Run all nine existing tests and report actual results and totals separately (EditMode 6 plus new, PlayMode 3 plus new). Failures or blocked tests remain explicit; no acceptance claim without evidence.
+7. Record target frame rate and vsync configuration for 30/60 FPS and 144 if supported, plus achieved rate where measurable. Record SHA-256 of owner-playable build artifact and identify exact hashed file. Keep NC-13 fix in an identifiable commit separate from test-only commits; preserve red-green evidence.
+
+The [Revision 2 work order](ENG-021-C1.md) governs dispatch. No C2 authorization.

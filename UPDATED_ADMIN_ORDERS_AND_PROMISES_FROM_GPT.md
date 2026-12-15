@@ -1,5 +1,5 @@
 # Updated Admin Orders and Promises From GPT
-Type001 | SinMage Studios — permanent administrative record, revision 1.0, December 15, 2026.
+Type001 | SinMage Studios — permanent administrative record, revision 1.1, December 15, 2026.
 Baseline main: de88a90933f94613cdabb1282870636a790c9454 (PR #19 merged). Owner: Brandon. Administrator/advisor: Claude. Design and oversight: GPT. Engineering: Codex.
 
 ## 1. Authority and purpose
@@ -14,7 +14,7 @@ This is the durable record of administrative decisions and GPT accountability ar
 | ACPR-001 and response | Recommended proceed with conditions, separate visual correction, timestamp evidence, controlled S-lane experiment, reward alternatives, targeted reviews | Accepted conditions, retained owner 25-tap candidate, proposed stability patch and acceptance framework, distinguished self-assessment from independent review |
 | ACPR-001-R1 rulings | Defined R1–R13, C1/C2/C3 gates, telemetry, four reward configurations, owner acceptance, verification requirements; noted truncated report | Prepared continuation and owner decision record, PR #18, verification index, C1 assignment; corrected NC-19 reference and added NC-21 governance finding |
 | Targeted verification | Read GitHub evidence, recommended NC-04/07d closure, verified two Lore files only, held NC-01/07e, raised NC-22/23, required PlayMode visual miss regression and S input-context check | PR #19 recorded owner closures, renamed historical response preserving blob, fixed known references, added superseded marker, audited full active GDD and clarified lore terminology, updated C1 assignment and prepared ACPR-002 |
-| Latest owner disposition | Read-only advisory role remains | Owner confirms PR #19 merged and private restored; GPT independently verified main and private API setting at this baseline. No new closure or runtime claim |
+| Latest owner disposition | Read-only advisory role remains | Owner confirms PR #19 merged and private restored; GPT-reported main and private API setting at this baseline. No new closure or runtime claim |
 
 ## 3. Current binding administrative orders
 - C1 only authorized. C2 requires physical C1 acceptance and separate authorization; C3 separately authorized; 0.0.3 requires full patch acceptance and explicit implementation approval.
@@ -23,12 +23,12 @@ This is the durable record of administrative decisions and GPT accountability ar
 - C2 event timestamps mapped to measured DSP relationship, explicit frame fallback, ±200 ms integer calibration default 0 persisted, local telemetry with session type and summary, frozen terminal timer. No window change without physical evidence.
 - C3 missing audio handling, application identity, Console evidence. Retry clean import once during patch with fresh Hub sign-in or authorized separate OS profile; blocked remains blocked, no security weakening, external distribution and reproducibility claims prohibited while blocked.
 - 0.0.3 S-only, authored renderer-derived rhythm patterns, owner listens and approves, mutually exclusive menu/battle input contexts, same-build A/B. Test A-only, A+S no reward, owner 25 taps (cumulative default, consecutive configurable), phrase shield, B2 increased next-hit reward, one at a time. B1 wider window deferred. No stacking, no S miss dominance penalty, explicit consumption, retry reset, configurable values. Calculate maximum rewards from actual patterns before reward coding; flag owner candidate above about four per battle; compare telemetry.
-- Private repository; Claude read-only, prior write authorization revoked. Actual Claude credential permissions not independently verified. Do not reopen public access without owner direction.
+- Private repository; Claude read-only, prior write authorization revoked. Actual Claude credential permissions not independently verified. Markdown attachments default. Any public review window requires explicit owner authorization, stated purpose, closure afterward and private-status verification.
 
 ## 4. GPT commitments (standing obligations)
 | ID | Commitment | Current status / evidence |
 |---|---|---|
-| GPT-01 | Refresh main and read relevant sources before acting; use exact revision and scoped branch/PR; never claim inaccessible evidence reviewed | Standing; PR #18/#19 and latest baseline verified |
+| GPT-01 | Refresh main and read relevant sources before acting; use exact revision and scoped branch/PR; never claim inaccessible evidence reviewed | Standing; PR #18/#19 and baseline checks GPT-reported, not independently verified by Claude |
 | GPT-02 | Respond to every substantive Claude finding with correction, evidence, rationale or owner escalation; no silent dismissal | Standing; CAR and review index |
 | GPT-03 | Preserve owner creative authority, comprehensive GDD, explicit attribution and withdrawn history; do not invent canon or silently change Foundation | Targeted GDD audit delivered; wider NC-02 audit outstanding |
 | GPT-04 | Obtain owner-approved scope and acceptance criteria before engineering; stop at gates; no self-merge | C1 authorized, dispatch pending; C2/C3/0.0.3 locked |
@@ -44,10 +44,13 @@ This is the durable record of administrative decisions and GPT accountability ar
 These commitments govern work when invoked and authorized; they are not claims of unattended future execution.
 
 ## 5. Open obligations and handoff
-CAR: 27 findings, 2 owner-accepted closures (NC-04, NC-07d), 25 open. NC-01 fresh clone command output/exit codes pending; NC-02 wider GDD audit; NC-03 clean import blocked; NC-05 LFS filter/quota; NC-06 readable shared evidence; NC-07a/b physical speaker routing/loudness, c index audit, e historical package comparison; NC-08–11 independent GDD review and owner closure; NC-12 gear decision deferred; NC-13 C1 pending; NC-14–18 later checkpoints; NC-19 assessment labels review; NC-20/23 private now verified, closure not authorized; NC-21 execution evidence; NC-22 wider link audit. Owner read-only credential setting remains unverified. Claude's review of revised ENG-021-C1 before dispatch remains pending; Codex unavailable per owner. No Unity tests or runtime changes in this administrative cycle.
+CAR: 27 findings, 2 owner-accepted closures (NC-04, NC-07d), 25 open. NC-01 fresh clone command output/exit codes pending; NC-02 wider GDD audit; NC-03 clean import blocked; NC-05 LFS filter/quota; NC-06 readable shared evidence; NC-07a/b physical speaker routing/loudness, c index audit, e historical package comparison; NC-08–11 independent GDD review and owner closure; NC-12 gear decision deferred; NC-13 C1 pending; NC-14–18 later checkpoints; NC-19 assessment labels review; NC-20/23 private now verified, closure not authorized; NC-21 execution evidence; NC-22 wider link audit. Owner read-only credential setting remains unverified. Claude reviewed pasted Revision 1 text only; conditional clearance requires Revision 2 amendments and exact-file comparison; Codex unavailable per owner. No Unity tests or runtime changes in this administrative cycle.
 
 ## 6. Source and navigation
 [Historical Claude response](CLAUDE_RESPONSE_OLD.md), [CAR](CORRECTIVE_ACTION_REGISTER.md), [Claude instructions](CLAUDE.md), [verification index](docs/reviews/CAR_VERIFICATION_INDEX.md), [GDD audit](docs/reviews/GDD_LORE_AUDIT_2026-12-15.md), [retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md), [checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md), [C1 work order](docs/implementation/ENG-021-C1.md), [0.0.3 framework](docs/implementation/BATTLE_003_PROPOSAL.md), [MDI](MASTER_DEVELOPMENT_INDEX.md). ACPR-001, R1 continuation, Claude rulings/verification and ACPR-002 were exchanged as chat/Markdown handoffs; this record summarizes their substantive decisions, not a verbatim transcript.
 
 ## 7. Revision control
 Append dated changes with source, exact commit, responsible party, status and remaining evidence. Do not overwrite historical decisions without marking supersession. No new implementation authority or progress credit arises from this document.
+
+## 8. Revision 1.1 — administrative text review
+Baseline 99839aeff3d4b7b2b31926abd74c235573c7ed49. Claude could not inspect private repository, PR #19, GDD audit or renamed file. No independent verification inferred. Owner directs six required C1 amendments; GPT adopts three optional evidence improvements as mandatory. [Revision 2 work order](docs/implementation/ENG-021-C1.md) and checkpoint specification record exact requirements. Codex unavailable; dispatch pending exact-file check and availability. C2/C3/0.0.3 locked. No new closure or MDI change.
