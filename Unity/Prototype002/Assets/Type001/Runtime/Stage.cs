@@ -8,6 +8,8 @@ namespace Type001
         public Rules rules = new Rules();
         public Battle Match {get;private set;}
         public Deck Audio {get;private set;}
+        // Read-only test observation in virtual pixels. Negative when hidden.
+        public float MeterX => Match == null ? -1 : Panel.MeterX(Match, Audio.Time);
         public bool OptionsOpen {get;private set;}
         public int Selection {get;private set;}
         public float Scale => Mathf.Min(Screen.width/1280f,Screen.height/720f);
