@@ -13,7 +13,7 @@ Read this README and [AGENTS.md](AGENTS.md), then the current files and associat
 | [Lore ideas](Lore/LORE_IDEAS.md) | Owner's world-before-the-protagonist premise and clearly attributed proposed history, president and cultural conflict |
 | [Expanded ideas](Lore/EXPANDED_IDEAS.md) | Magic, mages, races, optional locations, housing/debt, five-chapter proposal, customization and production questions |
 | [Unified foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md) and [decision register](docs/phase-1/DECISION_REGISTER.md) | Existing approved foundation and decision status |
-| [Review guide](REVIEW_GUIDE.md), [Claude instructions](CLAUDE.md) and [Claude handoff](CLAUDE_HANDOFF_V2.md) | Required intake, critical review and collaboration |
+| [Review guide](REVIEW_GUIDE.md), [Claude instructions](CLAUDE.md) and [Claude advisory response](CLAUDE_RESPONSE_TO_HANDOFF_V2_2026-12-14.md) | Required intake, critical review and collaboration |
 | [Documentation index](docs/phase-1/DOCUMENTATION_INDEX.json) | Machine-readable discovery of current files, working ideas, builds and historical sources |
 
 Follow links and indexes to the current documents, source files and associated images, build notes, manifests and import packages relevant to the review. Inspect attachments in an appropriate format; report unavailable or uninspected material rather than guessing or claiming a complete review.
@@ -43,3 +43,6 @@ Owner clarification (2026-12-14): all housing and economic numbers were random i
 
 ## Test evidence
 [Tests](Tests/README.md) separates developer, AI and code test records. [Codex Unity MCP validation](Tests/AI%20Tests/CODEX_UNITY_MCP_2026-12-14.md) records isolated environment checks, not production acceptance.
+
+## Owner direction — 2026-12-15
+Claude leads administration and advises; GPT must address substantive findings with evidence and escalate unresolved decisions to the owner. Handoffs are temporary communication, not canonical records; remove after receipt while retaining lasting decisions in permanent documents. The [Corrective Action Register](CORRECTIVE_ACTION_REGISTER.md) is approved. Retain a comprehensive living GDD, consolidate duplicate material and resolve conflicts. Build 0.0.1 is discontinued, superseded and unvalidated; preserve historical evidence, not as an active baseline. Owner wants Codex to begin practical Unity work; replacement basic build scope and acceptance criteria must be defined before execution. Unity remains the initial engine, not irreversible. No new game mechanics or MDI credit authorized by this record.
