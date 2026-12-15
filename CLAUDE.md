@@ -33,3 +33,5 @@ Read the permanent [Corrective Action Register (CAR)](CORRECTIVE_ACTION_REGISTER
 
 ## Administrative rulings and owner authorization — 2026-12-15
 Routine reviews are exception-based: exact commit range, changed facts, evidence attribution, open findings and targeted links. Full intake applies to full reviews, milestones or material changes, not every routine report. Owner supersedes prior write authorization: Claude read-only, no branch/PR writes or merges; actual access settings require verification. [approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md). C1 only; no subsequent checkpoint without owner gate. Closure: evidence, independent review, recommendation, owner acceptance.
+
+For routine administrative review, consult [Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) for current rulings and GPT accountability. Private visibility verified at de88a90933f94613cdabb1282870636a790c9454; Claude read-only policy, credential permissions unverified. Read-only supersedes earlier branch-writing instructions for Claude.

@@ -86,3 +86,6 @@ PR #18 merged at 19e3630f3bdc46d73c828dcd11f4885d636bdce7. Claude independently 
 | NC-23 | Stale visibility statements | L | Owner directs private; API at intake returned public; temporary review window end requested, actual change unverified |
 
 NC-20 remains open until actual private setting verified. Owner revokes prior Claude write authorization; read-only only. NC-13 adds automated PlayMode visual miss regression alongside continuous capture. 27 findings, 2 owner-accepted closures, 25 open. No MDI credit.
+
+## Privacy verification and permanent administrative record — 2026-12-15
+Owner confirms PR #19 merged and private restored; GPT verified main de88a90933f94613cdabb1282870636a790c9454 and repository API private=true. NC-20/23 evidence updated, closure not authorized. Claude read-only policy; actual credential permissions unverified. 27 findings, 2 accepted closures, 25 open. [Permanent administrative record](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md).
