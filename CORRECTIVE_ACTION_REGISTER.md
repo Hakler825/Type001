@@ -30,3 +30,23 @@ PR #11 merge confirmed at b5aa16be673f2667605e0ca0a98c09e91f3303a2. GPT revised 
 
 ## Correction history — batch 3, 2026-12-15
 PR #12 merged at cb2cd85b1fdd6f9be86d59c095068917cce7de1f. GPT marked historical 0.0.1 source, package indexes, specification and validation as superseded/unvalidated; retained binary bytes and evidence. Consolidated repeated day-two policy into README reference, corrected stale handoff link and repaired four malformed CAR rows. NC-07e pending verification; NC-02 remains in progress pending wider consistency audit. No code or binary changes, no local tests, no MDI credit. Owner/Claude review pending.
+
+## Administrative checkpoint — 2026-12-15
+Permanent tracker; retain original findings and dated correction history. GPT recognizes Claude as project administrator and advisor. Owner retains final authority. PR #11 and #12 merged; PR #13 contains the retirement and consolidation changes and awaits owner merge. No finding is certified resolved solely by merging.
+
+| Finding | Correction delivered or proposed | Remaining verification / action |
+|---|---|---|
+| NC-01 | Scoped build ignore rules (PR #11) | Codex: local git check-ignore for archive and generated output |
+| NC-02 | GDD debt/engine/role corrections (#11); governance consolidation (#13) | GPT: wider duplicate/conflict audit; retain full GDD |
+| NC-05 | Forward-only LFS attributes (#11) | Codex: local LFS tracking, quota and pointer checks; no history rewrite |
+| NC-07c | Tests/Tools/CAR index updated (#11) | GPT/Claude: verify indexed paths |
+| NC-07d | Historical review link corrected (#11) | GPT/Claude: verify historical reference |
+| NC-07e | Duplicate packages marked superseded (#13) | Verify labels and preserved package identity after merge |
+| NC-08–11 | Lore tiers, withdrawn device locks/dates, scrap opening (#12) | Claude/owner: confirm attribution and premise accuracy |
+| NC-03 | Not implemented | Owner approves replacement scope; Codex creates reproducible Unity project and verifies clean import |
+| NC-04 | Not implemented | Codex validates test assembly configuration and actual Unity tests |
+| NC-06 | Not implemented | Codex supplies readable screenshots/logs and execution provenance; GPT/Claude review |
+| NC-07a/b | Deferred | Reassess speaker cues and test tone level when replacement audio scope is approved |
+| NC-12 | Decision pending | Owner/GPT compare gear architecture; Claude advises |
+
+At this checkpoint, including proposed #13: nine findings pending verification, one in progress, two deferred, four outstanding (including one decision pending); zero certified resolved. Record actual verifier, date, evidence and resolution when closing. New findings receive unique IDs; reopen rather than erase. Handoffs remain temporary and may be removed after receipt; durable decisions and evidence belong in canonical records. No MDI change.
