@@ -22,7 +22,7 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 ## Current implementation
 
-The owner selected Unity 6.7 LTS (6000.7.x) and authorized the startup/menu/audio-options increment only. See [Unity setup](Unity/README.md), [scope and acceptance](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md). Unity playback, UI and device acceptance remain pending. The Creation Command entry is inactive; wider music/career implementation is not authorized by that increment.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. Replacement scope pending; no active playable baseline.
 
 ## Development completion
 
@@ -30,14 +30,14 @@ The owner selected Unity 6.7 LTS (6000.7.x) and authorized the startup/menu/audi
 
 ## Build snapshots
 
-[Builds](Builds/README.md) contains versioned artifacts and notes, beginning with [0.0.1](Builds/0.0.1/README.md): SinMage Studios design and the Unity 6.7 LTS startup/menu prototype. Review its [notes](Builds/0.0.1/Notes/Build_Notes.md) and [manifest](Builds/0.0.1/BUILD_MANIFEST.json) alongside associated assets when assessing that snapshot.
+[Builds](Builds/README.md) contains versioned artifacts and notes, beginning with [0.0.1](Builds/0.0.1/README.md): SinMage Studios design and the Unity 6.7 LTS startup/menu prototype. This snapshot is superseded and unvalidated. Review its [notes](Builds/0.0.1/Notes/Build_Notes.md) and [manifest](Builds/0.0.1/BUILD_MANIFEST.json) alongside associated assets when assessing that snapshot.
 
 ## History and access
 
 [Previous ideas and records](history/foundation-v1/README.md) are historical. The repository remains private; each external person or client needs separately authorized access. Instructions in this repository do not automatically connect, notify or synchronize Claude or another service.
 
 ## Latest owner clarification — 2026-12-14
-Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; existing front-end acceptance remains pending.
+Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; 0.0.1 acceptance was never completed.
 
 Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.
 

@@ -1,5 +1,8 @@
 # Front end 001 — owner instruction, 2026-12-14
 
+**Historical — superseded and unvalidated (owner direction 2026-12-15).** Retained for traceability; not the active development baseline. No further acceptance of 0.0.1 is planned unless the owner reopens it.
+
+
 ## Authority and scope
 
 Brandon explicitly requested Unity implementation of the startup and first main menu in this conversation, initially confirmed Unity 6, then clarified **6.7 LTS** in the next message. The target is the **6000.7.x** Editor line; the exact installed patch is recorded at acceptance. This supersedes the prior Unity/Unreal evaluation direction and authorizes this bounded code increment. It does not authorize the entire campaign, a music editor, release or merging the pull request. The approved Foundation 2.0 mechanics remain binding.

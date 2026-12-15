@@ -1,5 +1,8 @@
 # Type001 — 0.0.1
 
+**Historical — superseded and unvalidated (owner direction 2026-12-15).** Retained for traceability; not the active development baseline. No further acceptance of 0.0.1 is planned unless the owner reopens it.
+
+
 Created 2026-12-14. Target: **Unity 6.7 LTS (6000.7.x)**. This is the first startup/menu prototype snapshot, supplied as a Unity import package. Unity Editor and desktop-player acceptance remain pending.
 
 | Folder | Contents |
