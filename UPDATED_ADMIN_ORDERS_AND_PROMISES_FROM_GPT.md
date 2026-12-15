@@ -54,3 +54,7 @@ Append dated changes with source, exact commit, responsible party, status and re
 
 ## 8. Revision 1.1 — administrative text review
 Baseline 99839aeff3d4b7b2b31926abd74c235573c7ed49. Claude could not inspect private repository, PR #19, GDD audit or renamed file. No independent verification inferred. Owner directs six required C1 amendments; GPT adopts three optional evidence improvements as mandatory. [Revision 2 work order](docs/implementation/ENG-021-C1.md) and checkpoint specification record exact requirements. Codex unavailable; dispatch pending exact-file check and availability. C2/C3/0.0.3 locked. No new closure or MDI change.
+
+## Dispatch clearance — 2026-12-15
+Claude reported exact-file comparison of merged PR #21 work order blob 4b42d34 and cleared Revision 2 for dispatch (document review only; no runtime validation). Owner directs two non-blocking corrections without further administrative review. Read-only accessor and regression test must be committed before the fix, on otherwise unfixed code; record the red run before implementing the correction. Codex availability pending.
+No new closure, runtime test, scope or MDI change.

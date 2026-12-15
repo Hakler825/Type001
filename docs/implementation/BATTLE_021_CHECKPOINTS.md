@@ -26,3 +26,6 @@ Mandatory automated PlayMode miss test: assert expiry, one penalty, visual playh
 7. Record target frame rate and vsync configuration for 30/60 FPS and 144 if supported, plus achieved rate where measurable. Record SHA-256 of owner-playable build artifact and identify exact hashed file. Keep NC-13 fix in an identifiable commit separate from test-only commits; preserve red-green evidence.
 
 The [Revision 2 work order](ENG-021-C1.md) governs dispatch. No C2 authorization.
+
+## Dispatch clarification
+Claude reported exact-file comparison of merged PR #21 work order blob 4b42d34 and cleared Revision 2 for dispatch (document review only; no runtime validation). Owner directs two non-blocking corrections without further administrative review. Read-only accessor and regression test must be committed before the fix, on otherwise unfixed code; record the red run before implementing the correction. Codex availability pending.
