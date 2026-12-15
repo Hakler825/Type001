@@ -26,3 +26,6 @@ Owner manually updated the MDI table and confirmed in chat: MDI-1-1 Narrative De
 
 ## Build 0.0.2 checkpoint — 2026-12-15
 [Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
+
+## 2026-12-15 — Owner MDI update
+Owner manually edited MDI on main (f3be41540eda36732a2b9dcab8393e15c656cf47) and confirmed overall 0.2/100, narrative 2, lore 1, competitive encounters 2 and technical infrastructure 1 in chat. The same manual edit also records game design 1/100; preserved rather than silently reverted. MDI-1-4 0→1, MDI-2-4 0→2, MDI-5-1 0→1. Evidence: [foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md), [0.0.2 retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md), [engineering](Builds/0.0.2/Notes/Engineering.md). Reviewer GPT; scores below Initiated, no certification. Owner-reported overall completion: 0.2/100 (0.2%); not a calculated weighted aggregate. Category weights remain pending. Concept 60; remaining 21 categories zero; no weights, runtime or milestone changes.

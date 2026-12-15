@@ -26,6 +26,18 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 
 ## Development completion
 
+**Overall project completion: 0.2% (0.2/100)** · Conceptual maturity: 60/100 · Certified systems: 0/26. Owner-reported completion; weighted calculation pending.
+
+| Category | Completion |
+|---|---:|
+| Narrative Development | 2/100 |
+| Worldbuilding & Lore | 1/100 |
+| Game Design & Systems Architecture | 1/100 |
+| Competitive Encounters & Legend Systems | 2/100 |
+| Technical Infrastructure | 1/100 |
+
+All other 21 categories remain at zero. Updated 2026-12-15.
+
 [Master Development Index](MASTER_DEVELOPMENT_INDEX.md) · [Machine-readable metrics](DEVELOPMENT_METRICS.json) · [Progress log](DEVELOPMENT_PROGRESS_LOG.md). Completion tracking is separate from the roadmap; recording ideas does not certify a completed system.
 
 ## Build snapshots

@@ -1,11 +1,11 @@
 {
-  "version": "1.2",
-  "date": "2026-12-14",
+  "version": "1.3",
+  "date": "2026-12-15",
   "foundation": "2.0",
-  "overall": null,
+  "overall": 0.2,
   "conceptual_maturity": 60,
   "conceptual_maturity_basis": "Owner baseline; separate from production",
-  "category_weights_status": "Pending owner approval; no nonzero aggregate until approved",
+  "category_weights_status": "Pending owner approval; calculated aggregate unavailable",
   "groups": [
     {
       "name": "Creative & Narrative Development",
@@ -48,17 +48,20 @@
         {
           "id": "MDI-1-4",
           "name": "Game Design & Systems Architecture",
-          "score": 0,
+          "score": 1,
           "weight": null,
-          "evidence": [],
-          "owner_certified": false
+          "evidence": [
+            "docs/foundation-v2/UNIFIED_FOUNDATION.md"
+          ],
+          "owner_certified": false,
+          "score_basis": "Owner manual MDI edit; documented design foundation"
         }
       ]
     },
     {
       "name": "Musical Systems",
       "weight": 30,
-      "score": 0,
+      "score": null,
       "categories": [
         {
           "id": "MDI-2-1",
@@ -87,10 +90,14 @@
         {
           "id": "MDI-2-4",
           "name": "Competitive Encounters & Legend Systems",
-          "score": 0,
+          "score": 2,
           "weight": null,
-          "evidence": [],
-          "owner_certified": false
+          "evidence": [
+            "Builds/0.0.2/Notes/RETROSPECTIVE.md",
+            "Tests/Dev Tests/BUILD_002_OWNER.md"
+          ],
+          "owner_certified": false,
+          "score_basis": "Owner-approved early battle prototype progress; acceptance pending"
         },
         {
           "id": "MDI-2-5",
@@ -207,15 +214,19 @@
     {
       "name": "Engineering & Quality",
       "weight": 15,
-      "score": 0,
+      "score": null,
       "categories": [
         {
           "id": "MDI-5-1",
           "name": "Technical Infrastructure",
-          "score": 0,
+          "score": 1,
           "weight": null,
-          "evidence": [],
-          "owner_certified": false
+          "evidence": [
+            "Builds/0.0.2/Notes/Engineering.md",
+            "Tests/AI Tests/BUILD_002.md"
+          ],
+          "owner_certified": false,
+          "score_basis": "Owner-approved early technical infrastructure progress; clean import pending"
         },
         {
           "id": "MDI-5-2",
@@ -321,5 +332,7 @@
       "classification": "Certified complete",
       "criteria": "All acceptance criteria met and owner approved"
     }
-  ]
+  ],
+  "overall_basis": "Owner-reported estimate, not weighted calculation",
+  "calculated_overall": null
 }
