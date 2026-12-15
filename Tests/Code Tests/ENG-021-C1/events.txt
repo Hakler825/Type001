@@ -1,0 +1,4 @@
+SIMULATED-INPUT miss-before t=7.430 index=0 next=7.5 player=50 hit=False
+SIMULATED-INPUT miss-after t=7.793 index=1 next=15 player=40 hit=False
+SIMULATED-INPUT hit-before t=14.897 index=1 next=15 player=40 hit=False
+SIMULATED-INPUT hit-after t=15.089 index=2 next=22.5 player=45 hit=True

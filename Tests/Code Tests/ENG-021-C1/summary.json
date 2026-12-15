@@ -1,0 +1,450 @@
+{
+  "EditCleanup": {
+    "xml": {
+      "edit-639329631983459094.xml": {
+        "total": 6,
+        "seconds": 0.6684258,
+        "sha256": "b27a445b5f0c64f4e069836e819b6235f5fdd2005349ce2c96ef17f5cdab1468",
+        "counts": {
+          "Passed": 6,
+          "Failed": 0,
+          "Skipped": 0,
+          "Inconclusive": 0
+        },
+        "cases": [
+          {
+            "name": "EarlyHoldAndMiss",
+            "result": "Passed",
+            "seconds": 0.002625,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Edges",
+            "result": "Passed",
+            "seconds": 0.000617,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Settings",
+            "result": "Passed",
+            "seconds": 0.00314,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Timeline(30,12,Victory,100)",
+            "result": "Passed",
+            "seconds": 0.010656,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Timeline(60,8,Draw,50)",
+            "result": "Passed",
+            "seconds": 0.033169,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Timeline(144,7,Defeat,35)",
+            "result": "Passed",
+            "seconds": 0.03024,
+            "reason": null,
+            "observations": []
+          }
+        ]
+      }
+    },
+    "traces": {}
+  },
+  "Green": {
+    "xml": {
+      "edit-639329632292578001.xml": {
+        "total": 6,
+        "seconds": 0.0413363,
+        "sha256": "f7a93bf38cd245f97b6ef00cc4104a0d9786a7e670cd4aac9c6d8e96db5c5a28",
+        "counts": {
+          "Passed": 6,
+          "Failed": 0,
+          "Skipped": 0,
+          "Inconclusive": 0
+        },
+        "cases": [
+          {
+            "name": "EarlyHoldAndMiss",
+            "result": "Passed",
+            "seconds": 0.000121,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Edges",
+            "result": "Passed",
+            "seconds": 9.5e-05,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Settings",
+            "result": "Passed",
+            "seconds": 0.000431,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Timeline(30,12,Victory,100)",
+            "result": "Passed",
+            "seconds": 0.010435,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Timeline(60,8,Draw,50)",
+            "result": "Passed",
+            "seconds": 0.004824,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Timeline(144,7,Defeat,35)",
+            "result": "Passed",
+            "seconds": 0.016016,
+            "reason": null,
+            "observations": []
+          }
+        ]
+      },
+      "full-639329630107179036.xml": {
+        "total": 7,
+        "seconds": 185.8127446,
+        "sha256": "21da0c0b5975af9c748fc4cfb447755bf8d8c6e75b038bc39b64b91866247a5f",
+        "counts": {
+          "Passed": 7,
+          "Failed": 0,
+          "Skipped": 0,
+          "Inconclusive": 0
+        },
+        "cases": [
+          {
+            "name": "Miss144",
+            "result": "Passed",
+            "seconds": 10.467992,
+            "reason": null,
+            "observations": [
+              "SIMULATED-INPUT Miss144 target=144 configured=144 vsync=0 achieved=98.18 expired=True lateKey=True past=True edge=1.898 reset=1.905 jump=False captures=0"
+            ]
+          },
+          {
+            "name": "Miss30",
+            "result": "Passed",
+            "seconds": 10.448599,
+            "reason": null,
+            "observations": [
+              "SIMULATED-INPUT Miss30 target=30 configured=30 vsync=0 achieved=28.67 expired=True lateKey=True past=True edge=1.898 reset=1.931 jump=False captures=75"
+            ]
+          },
+          {
+            "name": "Miss60",
+            "result": "Passed",
+            "seconds": 10.422394,
+            "reason": null,
+            "observations": [
+              "SIMULATED-INPUT Miss60 target=60 configured=60 vsync=0 achieved=59.92 expired=True lateKey=True past=True edge=1.888 reset=1.905 jump=False captures=0"
+            ]
+          },
+          {
+            "name": "TerminalMiss",
+            "result": "Passed",
+            "seconds": 40.420539,
+            "reason": null,
+            "observations": [
+              "SIMULATED-INPUT Terminal target=60 configured=60 vsync=0 achieved=58.84 expired=True lateKey=True past=True edge=1.884 reset=1.901 jump=True captures=157"
+            ]
+          },
+          {
+            "name": "FullTimeline",
+            "result": "Passed",
+            "seconds": 90.303214,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "Walkthrough",
+            "result": "Passed",
+            "seconds": 21.923939,
+            "reason": null,
+            "observations": []
+          },
+          {
+            "name": "ScheduledPairAndReset",
+            "result": "Passed",
+            "seconds": 1.775188,
+            "reason": null,
+            "observations": []
+          }
+        ]
+      }
+    },
+    "traces": {
+      "Miss144": {
+        "expiry": {
+          "frame": "942",
+          "elapsed": "0.17343",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "683.911",
+          "key": "False"
+        },
+        "edge": {
+          "frame": "1186",
+          "elapsed": "1.89834",
+          "deck": "9.39267",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "1140.000",
+          "key": "False"
+        },
+        "reset": {
+          "frame": "1187",
+          "elapsed": "1.90516",
+          "deck": "9.39267",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "count": 0,
+        "gaps": null
+      },
+      "Miss30": {
+        "expiry": {
+          "frame": "1525",
+          "elapsed": "0.17245",
+          "deck": "7.68600",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "689.600",
+          "key": "False"
+        },
+        "edge": {
+          "frame": "1575",
+          "elapsed": "1.89769",
+          "deck": "9.41400",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "1140.000",
+          "key": "False"
+        },
+        "reset": {
+          "frame": "1576",
+          "elapsed": "1.93114",
+          "deck": "9.43533",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "count": 75,
+        "gaps": 0
+      },
+      "Miss60": {
+        "expiry": {
+          "frame": "2074",
+          "elapsed": "0.15294",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "683.911",
+          "key": "False"
+        },
+        "edge": {
+          "frame": "2178",
+          "elapsed": "1.88784",
+          "deck": "9.39267",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "1140.000",
+          "key": "False"
+        },
+        "reset": {
+          "frame": "2179",
+          "elapsed": "1.90455",
+          "deck": "9.41400",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "count": 0,
+        "gaps": null
+      },
+      "Terminal": {
+        "expiry": {
+          "frame": "4494",
+          "elapsed": "0.15692",
+          "deck": "37.65933",
+          "index": "5",
+          "player": "0",
+          "outcome": "Defeat",
+          "x": "682.489",
+          "key": "False"
+        },
+        "edge": {
+          "frame": "4595",
+          "elapsed": "1.88426",
+          "deck": "681.76000",
+          "index": "5",
+          "player": "0",
+          "outcome": "Defeat",
+          "x": "1140.000",
+          "key": "False"
+        },
+        "reset": {
+          "frame": "4596",
+          "elapsed": "1.90112",
+          "deck": "681.78133",
+          "index": "5",
+          "player": "0",
+          "outcome": "Defeat",
+          "x": "-1.000",
+          "key": "False"
+        },
+        "count": 157,
+        "gaps": 0
+      }
+    }
+  },
+  "Red": {
+    "xml": {
+      "miss-639329629171657680.xml": {
+        "total": 3,
+        "seconds": 31.5159438,
+        "sha256": "8b7b478c503afaab43eee4950a522a2eada3fac892de8511ff682303f8c8c9b8",
+        "counts": {
+          "Passed": 0,
+          "Failed": 3,
+          "Skipped": 0,
+          "Inconclusive": 0
+        },
+        "cases": [
+          {
+            "name": "Miss144",
+            "result": "Failed",
+            "seconds": 10.506276,
+            "reason": "  NC-13: missed marker reset before completing the right-hand traversal\n  Expected: True\n  But was:  False\n",
+            "observations": [
+              "SIMULATED-INPUT Miss144 target=144 configured=144 vsync=0 achieved=124.21 expired=True lateKey=True past=False edge=-1.000 reset=0.135 jump=False captures=0"
+            ]
+          },
+          {
+            "name": "Miss30",
+            "result": "Failed",
+            "seconds": 10.466681,
+            "reason": "  NC-13: missed marker reset before completing the right-hand traversal\n  Expected: True\n  But was:  False\n",
+            "observations": [
+              "SIMULATED-INPUT Miss30 target=30 configured=30 vsync=0 achieved=29.85 expired=True lateKey=True past=False edge=-1.000 reset=0.169 jump=False captures=80"
+            ]
+          },
+          {
+            "name": "Miss60",
+            "result": "Failed",
+            "seconds": 10.481357,
+            "reason": "  NC-13: missed marker reset before completing the right-hand traversal\n  Expected: True\n  But was:  False\n",
+            "observations": [
+              "SIMULATED-INPUT Miss60 target=60 configured=60 vsync=0 achieved=59.93 expired=True lateKey=True past=False edge=-1.000 reset=0.169 jump=False captures=0"
+            ]
+          }
+        ]
+      }
+    },
+    "traces": {
+      "Miss144": {
+        "expiry": {
+          "frame": "751",
+          "elapsed": "0.13508",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "edge": null,
+        "reset": {
+          "frame": "751",
+          "elapsed": "0.13508",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "count": 0,
+        "gaps": null
+      },
+      "Miss30": {
+        "expiry": {
+          "frame": "1318",
+          "elapsed": "0.16857",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "edge": null,
+        "reset": {
+          "frame": "1318",
+          "elapsed": "0.16857",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "count": 80,
+        "gaps": 0
+      },
+      "Miss60": {
+        "expiry": {
+          "frame": "1864",
+          "elapsed": "0.16860",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "edge": null,
+        "reset": {
+          "frame": "1864",
+          "elapsed": "0.16860",
+          "deck": "7.66467",
+          "index": "1",
+          "player": "40",
+          "outcome": "Playing",
+          "x": "140.000",
+          "key": "False"
+        },
+        "count": 0,
+        "gaps": null
+      }
+    }
+  }
+}

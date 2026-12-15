@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:32Z" duration="31.5159438">
+  <test-suite type="TestSuite" id="1017" name="My project" fullname="My project" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:32Z" duration="31.515944" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1028" name="Type001.Play.dll" fullname="Unity/Prototype002/Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:32Z" duration="31.498021" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25864" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1029" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:32Z" duration="31.493494" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1030" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:32Z" duration="31.488438" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1018" name="MissTraversalTests" fullname="Type001.Tests.MissTraversalTests" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:32Z" duration="31.483378" total="3" passed="0" failed="3" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1021" name="Miss144" fullname="Type001.Tests.MissTraversalTests.Miss144" methodname="Miss144" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="255912643" result="Failed" start-time="2026-12-15 20:22:00Z" end-time="2026-12-15 20:22:11Z" duration="10.506276" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  NC-13: missed marker reset before completing the right-hand traversal
+  Expected: True
+  But was:  False
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.MissTraversalTests+<Observe>d__13.MoveNext () [0x00733] in Unity\Prototype002\Assets\Type001\Tests\Play\MissTraversalTests.cs:141
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[SIMULATED-INPUT Miss144 target=144 configured=144 vsync=0 achieved=124.21 expired=True lateKey=True past=False edge=-1.000 reset=0.135 jump=False captures=0
+]]></output>
+            </test-case>
+            <test-case id="1019" name="Miss30" fullname="Type001.Tests.MissTraversalTests.Miss30" methodname="Miss30" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="2071059898" result="Failed" start-time="2026-12-15 20:22:11Z" end-time="2026-12-15 20:22:21Z" duration="10.466681" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  NC-13: missed marker reset before completing the right-hand traversal
+  Expected: True
+  But was:  False
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.MissTraversalTests+<Observe>d__13.MoveNext () [0x00733] in Unity\Prototype002\Assets\Type001\Tests\Play\MissTraversalTests.cs:141
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[SIMULATED-INPUT Miss30 target=30 configured=30 vsync=0 achieved=29.85 expired=True lateKey=True past=False edge=-1.000 reset=0.169 jump=False captures=80
+]]></output>
+            </test-case>
+            <test-case id="1020" name="Miss60" fullname="Type001.Tests.MissTraversalTests.Miss60" methodname="Miss60" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="848577727" result="Failed" start-time="2026-12-15 20:22:21Z" end-time="2026-12-15 20:22:32Z" duration="10.481357" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  NC-13: missed marker reset before completing the right-hand traversal
+  Expected: True
+  But was:  False
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.MissTraversalTests+<Observe>d__13.MoveNext () [0x00733] in Unity\Prototype002\Assets\Type001\Tests\Play\MissTraversalTests.cs:141
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[SIMULATED-INPUT Miss60 target=60 configured=60 vsync=0 achieved=59.93 expired=True lateKey=True past=False edge=-1.000 reset=0.169 jump=False captures=0
+Saving results to: Unity\Prototype002\TestResults\C1\miss-639329629171657680.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
