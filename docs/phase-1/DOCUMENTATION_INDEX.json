@@ -41,7 +41,8 @@
     "docs/implementation/BATTLE_021_CHECKPOINTS.md",
     "docs/reviews/CAR_VERIFICATION_INDEX.md",
     "docs/reviews/GDD_LORE_AUDIT_2026-12-15.md",
-    "docs/implementation/ENG-021-C1.md"
+    "docs/implementation/ENG-021-C1.md",
+    "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -85,7 +86,8 @@
     "REVIEW_GUIDE.md",
     "CORRECTIVE_ACTION_REGISTER.md",
     "Builds/0.0.2/Notes/RETROSPECTIVE.md",
-    "docs/implementation/BATTLE_003_PROPOSAL.md"
+    "docs/implementation/BATTLE_003_PROPOSAL.md",
+    "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md"
   ],
   "working_ideas": {
     "narrative": "Lore/LORE_IDEAS.md",

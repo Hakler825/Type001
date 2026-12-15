@@ -15,3 +15,6 @@ Claude leads administration and advises; GPT must address substantive findings w
 
 ## 0.0.2 checkpoint — 2026-12-15
 [Retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) and [owner playtest](Tests/Dev%20Tests/BUILD_002_OWNER.md) record actual prototype progress and limitations. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) is not execution authorization. Production foundation and MDI unchanged.
+
+## Permanent administrative accountability
+Read [Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) for current administrative gates and commitments. C1 only authorized; Claude read-only; owner merges. This does not expand engineering scope.
