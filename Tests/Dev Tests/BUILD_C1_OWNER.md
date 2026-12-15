@@ -1,6 +1,6 @@
 # C1 fix-only owner physical acceptance
 
-**Status: PHYSICAL PLAYTEST PERFORMED — partial evidence received; formal acceptance and G0 pending.** 2026-12-15. Supersedes initial NOT RUN status in history.
+**Status: PHYSICAL PLAYTEST PERFORMED — partial evidence received; functional correction accepted; G0 pending.** 2026-12-15. Supersedes initial NOT RUN status in history.
 
 Expected artifact: Type001-C1-FixOnly-Windows-x64.zip, Codex-reported SHA256 ef035ccfd13d4b01817db0ae96603b9ad261ee4928d858c1fbf90e6c09cb19da. Tested executable/Editor identity and actual artifact hash not established; screen label 0.0.2 alone is insufficient. Original LFS archive is not interchangeable.
 
@@ -18,13 +18,17 @@ Owner supplied local gameplay recording and Claude's sampled review, followed by
 | In-game audio | Owner-reported working; recording not suitable for listening assessment |
 | Audio quality/levels/balance | NOT VERIFIED |
 | Normal Escape | Owner reports works |
-| Terminal Escape | NOT CONFIRMED; preference pending |
+| Terminal Escape | NOT CONFIRMED in previous playtest; owner now requires enabled during terminal traversal |
 | Late/held/repeated A | NOT TRIED physically; automated evidence separate |
 | Game FPS | NOT MEASURED |
 | Standalone launch / artifact identity | NOT ESTABLISHED |
 | Timer | 00:00 during terminal traversal observed; NC-15 reserved for C2 |
 
 ## Decisions
-GPT and Claude recommend NC-13 functional acceptance and recorded test-only repair variance; owner has not explicitly granted either, or G0. No closure or metric change. Keep original video private including final Explorer frames. No new engineering authorization.
+Owner accepts NC-13 functional correction and recorded test-only repair variance. G0 and artifact identity still pending; no blanket CAR closure or metric change. Keep original video private including final Explorer frames. No new engineering authorization.
 
 [Code evidence](../Code%20Tests/ENG-021-C1/README.md) | [GPT review](../../docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md) | [Next test proposal](../../docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md)
+
+## Binding owner decision — 2026-12-15 (latest)
+Owner decisions (2026-12-15): procedural variance ACCEPTED; NC-13 functional correction ACCEPTED; T021-14–17 presentation acceptance tests APPROVED; terminal Escape ENABLED (return to menu during terminal traversal); C3 separation PENDING. These supersede earlier pending decisions, not the historical evidence. G0 and exact tested artifact identity remain unconfirmed; no blanket closure of NC-13/NC-21 or other CAR findings inferred. Presentation scope requires Claude exact-file review and separate owner dispatch. C2/C3/ENG-003 remain held; MDI unchanged.
+[Next Codex work order — prepared, not dispatched](../../docs/implementation/ENG-021-C1-PRESENTATION.md).

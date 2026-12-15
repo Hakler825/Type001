@@ -22,7 +22,7 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only source is merged; physical playtest evidence now received, formal acceptance pending. No 0.0.3 build.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only source merged; functional correction accepted by owner; G0 and artifact identity pending. No 0.0.3 build.
 
 ## Latest engineering progress — 2026-12-15
 
@@ -31,10 +31,10 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | 0.0.2 original | Functional baseline |
 | C1 miss-meter correction | Implemented, merged; observed in owner gameplay |
 | Automated tests | 13/13 distinct passes (9 existing + 4 new) |
-| Physical playtest | Completed, partial evidence; formal G0 pending |
+| Physical playtest | Completed; NC-13 functional acceptance granted; G0 pending |
 | Audio | Owner confirms game sound worked; recording not suitable for listening assessment |
-| Procedural variance | GPT/Claude recommend acceptance; owner decision pending |
-| Presentation / Stage P | Proposed next work, held |
+| Procedural variance | Owner accepted |
+| Presentation / Stage P | T021-14–17 approved; presentation dispatch held for review; Stage P held |
 | C2 / C3 / S lane | Not authorized |
 | 0.0.3 | Not reached |
 
@@ -92,3 +92,7 @@ PRs 28–30 merged at 8dcf6332c425b0aa049cab2353e3a575a474aa8a; fix-only enginee
 
 ## Owner playtest update — 2026-12-15
 Owner physical gameplay completed; sampled recording supports ordinary miss full traversal, terminal edge before defeat feedback, observed scoring, draw, retry and options. Owner confirms in-game audio worked; the shared recording did not capture sound for listening assessment. Do not infer an audio defect or subjective audio/channel quality from it. Normal Escape reported working; terminal Escape, late/held/repeated physical input, isolated hit traversal, actual game FPS and exact executable/Editor identity remain unconfirmed. GPT and Claude recommend functional NC-13 and variance acceptance; owner formal decisions/G0 pending. Video remains private. [Owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md). [Next test plan — proposed](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md). No presentation/C2/C3/ENG-003 GO or MDI change.
+
+## Binding owner decision — 2026-12-15 (latest)
+Owner decisions (2026-12-15): procedural variance ACCEPTED; NC-13 functional correction ACCEPTED; T021-14–17 presentation acceptance tests APPROVED; terminal Escape ENABLED (return to menu during terminal traversal); C3 separation PENDING. These supersede earlier pending decisions, not the historical evidence. G0 and exact tested artifact identity remain unconfirmed; no blanket closure of NC-13/NC-21 or other CAR findings inferred. Presentation scope requires Claude exact-file review and separate owner dispatch. C2/C3/ENG-003 remain held; MDI unchanged.
+[Next Codex work order — prepared, not dispatched](docs/implementation/ENG-021-C1-PRESENTATION.md).
