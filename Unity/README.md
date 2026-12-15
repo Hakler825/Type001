@@ -1,5 +1,8 @@
 # Type001 — Unity 6.7 LTS front end, increment 1
 
+**Historical — superseded and unvalidated (owner direction 2026-12-15).** Retained for traceability; not the active development baseline. No further acceptance of 0.0.1 is planned unless the owner reopens it.
+
+
 The first authorized implementation is the startup sequence and menu. This is an importable source folder for an existing or new **Unity 6.7 LTS** project, not a finished game or a standalone executable. It uses built-in UI Toolkit and C#. The target Editor line is **6000.7.x**. It does not pin or install a different patch; record your exact installed 6000.7 patch during acceptance.
 
 ## Open it in Unity

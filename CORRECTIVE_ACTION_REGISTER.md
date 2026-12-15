@@ -13,11 +13,11 @@ Approved by owner 2026-12-15. Source: [Claude advisory response](CLAUDE_RESPONSE
 | NC-07b | Quiet test tones | L | Codex | Deferred; reassess replacement scope |
 | NC-07c | Index omits Tests/Tools | L | GPT | Pending Verification; index updated |
 | NC-07d | Stale archive reference | L | GPT | Pending Verification; historical reference corrected |
-| NC-07e | Duplicate packages | L | GPT | Open; mark superseded, preserve history |
-| NC-08 | Lore attribution | H | GPT || Pending Verification; owner-dictated/approved/proposed tiers |
-| NC-09 | Invented device restrictions | H | GPT || Pending Verification; remove from active canon |
-| NC-10 | Unapproved timeline | M | GPT || Pending Verification; mark proposals or remove |
-| NC-11 | Scrap terminology | L | GPT || Pending Verification; correct active text |
+| NC-07e | Duplicate packages | L | GPT | Pending Verification; both package locations marked superseded; bytes retained |
+| NC-08 | Lore attribution | H | GPT | Pending Verification; owner-dictated/approved/proposed tiers |
+| NC-09 | Invented device restrictions | H | GPT | Pending Verification; remove from active canon |
+| NC-10 | Unapproved timeline | M | GPT | Pending Verification; mark proposals or remove |
+| NC-11 | Scrap terminology | L | GPT | Pending Verification; correct active text |
 | NC-12 | Gear scoring | M | Owner + GPT | Decision pending; compare options |
 
 Closure requires actual evidence, date, verifier and owner acceptance where scope or binding decisions change. Do not close an item merely because a proposal exists. No MDI change. Build 0.0.1 discontinued by owner; no claim of failure or runtime acceptance.
@@ -27,3 +27,6 @@ GPT prepared NC-01, NC-02, NC-05, NC-07c and NC-07d changes in the first correct
 
 ## Correction history — batch 2, 2026-12-15
 PR #11 merge confirmed at b5aa16be673f2667605e0ca0a98c09e91f3303a2. GPT revised both lore files against Claude's owner-correction record: explicit tiers, withdrawn device-lock assumptions and dates, scrap opening, equipment direction, no voices, selected-zone use and president/villain distinction. NC-08–11 pending owner/Claude verification; no new canon or MDI credit. Prior brainstorm preserved at the pre-change commit. NC-12 remains open. No local tests needed for prose; no claim of broader repository consistency audit.
+
+## Correction history — batch 3, 2026-12-15
+PR #12 merged at cb2cd85b1fdd6f9be86d59c095068917cce7de1f. GPT marked historical 0.0.1 source, package indexes, specification and validation as superseded/unvalidated; retained binary bytes and evidence. Consolidated repeated day-two policy into README reference, corrected stale handoff link and repaired four malformed CAR rows. NC-07e pending verification; NC-02 remains in progress pending wider consistency audit. No code or binary changes, no local tests, no MDI credit. Owner/Claude review pending.

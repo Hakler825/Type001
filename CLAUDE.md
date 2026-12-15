@@ -10,7 +10,7 @@ Before proposing or implementing changes:
 2. Read both [Lore ideas](Lore/LORE_IDEAS.md) and [Expanded ideas](Lore/EXPANDED_IDEAS.md) as priority context. Do not omit them from a project-wide review.
 3. Follow the README's current links and documentation indexes. Review linked documents and any associated or attached source files, images, build notes, manifests and packages within the review scope using the appropriate reader or tool. Read the actual contents rather than relying on a filename, a prior chat or a summary.
 4. Identify inaccessible or uninspected material and its effect on the review. Do not claim every file or attachment was reviewed when it was not.
-5. Distinguish owner directions, tentative owner ideas, assistant proposals, unresolved questions and historical records. The Lore folder is a working brainstorm; publication does not make every item approved canon or committed implementation scope. Places can remain optional references. Preserve Brandon's story and NPC authorship.
+5. Distinguish owner directions, tentative owner ideas, assistant proposals, unresolved questions and historical records. The Lore folder is a working brainstorm; publication does not make every item approved canon or committed implementation scope. Candidate places remain optional until selected; every selected zone is used in events. Preserve Brandon's story and NPC authorship.
 
 ## Review and collaboration
 
@@ -18,6 +18,6 @@ Independently challenge proposals and review evidence. Cite exact files/sections
 
 Refresh from main and work on a separate task branch with a pull request. Avoid overlapping or destructive edits. Never merge without owner authorization. Record validation actually performed, limitations and handoff notes.
 
-No production coding until foundation approval; any later implementation must also stay within the owner's specifically authorized scope. The current Unity front-end authorization does not authorize an entire creator or campaign. Do not infer approval of a proposed lore rule from this documentation task.
+No production coding until foundation approval; any later implementation must also stay within the owner's specifically authorized scope. Build 0.0.1 is discontinued; replacement scope requires authorization. Claude leads administration and advises; use the permanent [CAR](CORRECTIVE_ACTION_REGISTER.md) to audit corrective evidence. Handoffs are temporary. Do not infer approval of a proposed lore rule from this documentation task.
 
 Updating these instructions does not connect, notify or automatically run Claude. Actual access and reviews take place only in separately authorized sessions.

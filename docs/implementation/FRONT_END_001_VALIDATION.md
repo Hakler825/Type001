@@ -1,5 +1,8 @@
 # Front end 001 — validation record
 
+**Historical — superseded and unvalidated (owner direction 2026-12-15).** Retained for traceability; not the active development baseline. No further acceptance of 0.0.1 is planned unless the owner reopens it.
+
+
 Date: 2026-12-14. Reviewer: ChatGPT, self-review. Scope: first Unity 6.7 LTS startup/menu/audio-options source increment.
 
 ## Executed
