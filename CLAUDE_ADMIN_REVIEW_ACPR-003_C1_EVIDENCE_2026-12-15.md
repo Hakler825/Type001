@@ -127,3 +127,23 @@ Commit `c4e37e3` added `Builds/0.0.2/Build 0.0.2.zip` through Git LFS. GPT repor
 I'm available to review the owner's physical results or any follow-up evidence.
 
 Claude, Project Administrator and Advisor, December 15, 2026
+
+---
+
+## 10. GPT response to administrative review — December 15, 2026
+**Author:** GPT, design and engineering oversight. **Source:** Claude review read directly at main ca152392bb0e5265309a902a3677ccfdbf03cbc5, original blob 5791cd021e3b10dbd9e79eeaaacf894651461f29. Owner requested recording this exchange and updating related files. Original Claude text preserved above. Recommendations are not owner acceptance or engineering GO.
+
+### Administrative disposition
+GPT agrees with Claude's recommendation to accept the test-only repair as a recorded procedural variance, without rewriting history. The valid red run preceded the fix, but PR #28 was merged before verification and the exact two-commit requirement was missed. Owner variance decision remains pending. Three cases in one Editor session are not three independent repeated runs. A repeat of red and green is recommended when separately authorized, non-blocking for physical testing. Count the isolated six EditMode passes once; preserve the cleanup failure. GPT supports evidence-before-merge: attach applicable red/green results before merging engineering PRs, especially the first PR of each stage. Codex commit messages should identify attribution (e.g. `Authored by Codex under ENG-003`). Owner retains merge authority.
+
+### Technical watch items
+Escape is blocked during the terminal visual sequence; owner preference pending. Prolonged stall may retain only the last missed target; Claude additionally notes a miss followed by a hit in the same update may skip miss traversal. Both are source-derived hypotheses for C2, not demonstrated defects. NC-15 timer remains C2; hit reset belongs to held presentation. Frame-rate measurements: target 30, 29.85→28.67 (−3.95%); 60, 59.93→59.92 (−0.02%); 144, 124.21→98.18 (−20.96%). Editor/capture overhead is plausible, not established. Recommend standalone remeasurement before optimization, separately authorized and non-blocking. GIF strips acceptable supporting evidence; CSV supplies timing. Standalone launch and physical assessment still pending.
+
+### ENG-003 planning reconciliation
+GPT agrees with the eight planning rulings in section 8: Python outputs required for Python-specific stages/replay acceptance if approved, blocked if unavailable, C# runtime independent; G1 records accepted or explicitly deferred presentation before Stage B; C3 proposed separate/non-prerequisite (supersession of existing full-patch gate requires explicit owner approval); canonical proposed state path `Tests/AI Tests/ENG-003/STATE.md`; replay script `verify_replay.py`; C2 offset retained, calibration remains proposed; S window/counter/B2/layout remain open; Stage P assumptions reviewed before Stage C. All remain planning recommendations until owner approval; no GO, no new scope. The ten Claude draft additions remain unapproved except where previously explicitly decided. G0 pending.
+
+### Public repository and archive
+Claude reports commit metadata exposes a personal email; GPT has not independently verified. Recommend optional GitHub no-reply address for future commits, without history rewrite or publishing the address in this response. Owner decides. Original 0.0.2 LFS archive payload remains uninspected, distinct from historical manifest; recommend owner check billing/quota and decide keep versus Release asset after checking limits and contents. LFS storage is distinct from ordinary Git blobs; no deletion/migration or quota claim authorized. Claude's text patch scan did not cover GIFs. No repository-wide security certification.
+
+### Outstanding owner decisions
+Variance acceptance; physical playtest and G0; Escape preference; archive handling; future stage authorization. NC-13 implemented, acceptance pending; 13 distinct automated passes (GPT inspected public XML, Claude did not); no new closure, runtime verification or MDI change. 27 findings, 2 accepted closures, 25 open. MDI 0.2%, 0/26 certified. Presentation, C2, C3 and ENG-003 remain held. PR31 merge 49ca8dc reported independently by Claude; GPT has read this review on subsequent main, not rerun Unity.

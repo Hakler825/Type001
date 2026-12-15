@@ -41,3 +41,6 @@ Review committed material directly from the public repository. Attachments remai
 
 ## C1 checkpoint — 2026-12-15
 Merged fix-only implementation; 13 distinct automated passes in public XML, first-commit compilation variance pending review. Owner physical playtest and G0 pending; standalone launch not verified. No 0.0.3, presentation, C2/C3 or ENG-003 authorization. [C1 review](docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md); [C1 evidence](Tests/Code%20Tests/ENG-021-C1/README.md). MDI 0.2% unchanged.
+
+## ACPR-003 administrative reconciliation — 2026-12-15
+[ACPR-003 Claude review and GPT response](CLAUDE_ADMIN_REVIEW_ACPR-003_C1_EVIDENCE_2026-12-15.md). Claude recommends accepting the test-only repair variance; GPT agrees, owner decision pending. No history rewrite. Physical acceptance and G0 pending. Three red cases are not three independent runs; optional repeat and standalone frame-rate remeasurement require separate authorization and do not block physical testing. No closure or MDI change; no new engineering GO.
