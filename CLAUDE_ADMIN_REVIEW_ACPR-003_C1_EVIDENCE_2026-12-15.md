@@ -153,3 +153,7 @@ Variance acceptance; physical playtest and G0; Escape preference; archive handli
 
 ## Subsequent owner playtest — 2026-12-15
 Owner physical gameplay evidence received; sampled review corroborates miss traversal and terminal defeat sequence. Owner confirms in-game audio worked; the recording does not provide listening evidence. Exact tested artifact/standalone identity, subjective audio quality and remaining physical edge cases unverified. Formal acceptance, variance and G0 pending. See [owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) and [proposed next testing phase](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md). No new scope, release or MDI change.
+
+## Binding owner decision — 2026-12-15 (latest)
+Owner decisions (2026-12-15): procedural variance ACCEPTED; NC-13 functional correction ACCEPTED; T021-14–17 presentation acceptance tests APPROVED; terminal Escape ENABLED (return to menu during terminal traversal); C3 separation PENDING. These supersede earlier pending decisions, not the historical evidence. G0 and exact tested artifact identity remain unconfirmed; no blanket closure of NC-13/NC-21 or other CAR findings inferred. Presentation scope requires Claude exact-file review and separate owner dispatch. C2/C3/ENG-003 remain held; MDI unchanged.
+[Next Codex work order — prepared, not dispatched](docs/implementation/ENG-021-C1-PRESENTATION.md).
