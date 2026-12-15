@@ -1,0 +1,185 @@
+{
+    "version":  "0.0.2",
+    "studio":  "SinMage Studios",
+    "engine":  "6000.7.0f1 (ea2b73bb28cf)",
+    "branch":  "prototype/build-0.0.2",
+    "base":  "36767f5162950943850372d810f2d0dd102960c4",
+    "runtimeRevision":  "7d1cb58e6eb5bf54d0406cbdf354e37a2422d58a",
+    "project":  "Unity/Prototype002",
+    "dependencies":  "Unity/Prototype002/Packages/packages-lock.json",
+    "host":  "Windows x64, My project",
+    "exe":  "Build/Windows/Type001.exe",
+    "exeSHA256":  "7F9C820919EC26686C2EB043E2C920A0C045C5FE78350DF93638F22F1B745F54",
+    "distribution":  "Type001-0.0.2-Windows-x64.zip",
+    "distributionSHA256":  "FC4E6D3ABDCC95BAE164D96BC686DFCE2E69DD851186AA4E064BA104B95F9E37",
+    "windowsFilesVerified":  215,
+    "binaryLocation":  "Local only. Render WAVs before opening Unity. See README.",
+    "checksums":  "SHA-256 local evidence bytes prior to Git newline normalization",
+    "artifacts":  [
+                      {
+                          "file":  "Builds/0.0.2/Images/AfterRestart.jpg",
+                          "bytes":  80909,
+                          "sha256":  "803A840E3C02946ECF07CD2AB83CAB30F6AF173B3A63DFF8767A5E9FB109EA0A"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/BeforeRestart.jpg",
+                          "bytes":  80909,
+                          "sha256":  "A8D4B21E220BA20A486A21B5EC70798FF09F1F5A9346709FC3F9C80C38C51F07"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Defeat.png",
+                          "bytes":  23038,
+                          "sha256":  "7BA994F58138FFD63A493B963601F8CF0AC9F9D0D4EA796E28A3B1582C26BB22"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Equal.png",
+                          "bytes":  24272,
+                          "sha256":  "3A9DF86A4A869C7E08838452197DED78A2680A98B0EBD8D567A6CE77FC43117A"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Hit.png",
+                          "bytes":  21197,
+                          "sha256":  "BD763AE4D922E110385BC1087C203536E7C5670CE8EB5E80A8DFE5EC6E600780"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Left.png",
+                          "bytes":  26508,
+                          "sha256":  "72140B13B38AC690CF5490D9B136C6A86CAF111289F3484AE5CA8BF2808276F2"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Menu.png",
+                          "bytes":  22720,
+                          "sha256":  "9FB041904435664A1722622D17D56D3840E60BBB9720B4E2BDA7D4FE685CD994"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Miss.png",
+                          "bytes":  21827,
+                          "sha256":  "C4A44251A625F107594F524A4A89081F617FBDEE99809D5507D27DD4B6A7A109"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Options.png",
+                          "bytes":  29102,
+                          "sha256":  "100C77384D27216B19F049BD05767A6942F7E57FF3F68E185D295CAC5369C9DA"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Right.png",
+                          "bytes":  26489,
+                          "sha256":  "046821985F995051284F0EA7AAE1792B967CA939A10EB55D08DD44D7C49438C9"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Stereo.png",
+                          "bytes":  26485,
+                          "sha256":  "52EAD7FFBAA923EA10203B85E482B34E5ECD8B87C6977BE0BE0437B042EDBDAA"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Victory.png",
+                          "bytes":  23059,
+                          "sha256":  "313DD9B5A9E7FA864C81DEBACE765F1B03291F3511870193225BCC0E723357BB"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/Window.png",
+                          "bytes":  23128,
+                          "sha256":  "030D4751A9FEFC63A7EB9C399E7A2CE8167D249B7D45172054544E3F7DE9D0DC"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/Images/WindowsLaunch.jpg",
+                          "bytes":  87147,
+                          "sha256":  "BAD5906B31F1F999E2DD5D1CF28C228FE81D87F33BB6A15664E4B410E966F852"
+                      },
+                      {
+                          "file":  "Unity/Prototype002/Assets/Type001/Resources/Alloy.wav",
+                          "bytes":  17280044,
+                          "sha256":  "22CC2978E064FCAE1389DB90F44A6E32736123310A46B8BB14EE3681BC9123E6"
+                      },
+                      {
+                          "file":  "Unity/Prototype002/Assets/Type001/Resources/Prism.wav",
+                          "bytes":  17280044,
+                          "sha256":  "BAB4085211B3E5C4F127EFC805AB3BBF361C9DB121041B6885E6282EF1128ABD"
+                      },
+                      {
+                          "file":  "Unity/Prototype002/Assets/Type001/Resources/Probe.wav",
+                          "bytes":  864044,
+                          "sha256":  "E8637A7E304F21D57369376643C48191ACDD2D9772FE303162F44A2B56F1A99D"
+                      },
+                      {
+                          "file":  "Unity/Prototype002/Packages/manifest.json",
+                          "bytes":  3995,
+                          "sha256":  "F42F1D7EB5A65BAE7E65B05ECE3D3F5D14A2602BA3E58D07C34A655B594072FE"
+                      },
+                      {
+                          "file":  "Unity/Prototype002/Packages/packages-lock.json",
+                          "bytes":  55405,
+                          "sha256":  "EB7327BA284F1DAA98EB83A37B0EEEE00612CBFDF634831839BDE301814A689C"
+                      },
+                      {
+                          "file":  "Builds/0.0.2/BuildStems/Render002.cs",
+                          "bytes":  3737,
+                          "sha256":  "4EB2B5A9D0A5C6F2584C18CE0C8790D6F8DD41208E56F12745AE96A24F841C64"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Background.xml",
+                          "bytes":  7795,
+                          "sha256":  "55B3555283589584E92B42BBD3C446D6643760CA45138B206648630DAA73AC11"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/DeviceState.xml",
+                          "bytes":  9149,
+                          "sha256":  "A4E2DA54923FB3F674D89670F5246CE981C7D3000CFE9C85288E8FD9B3E6287E"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Edit.xml",
+                          "bytes":  6208,
+                          "sha256":  "29BB1701A68B0B93565A4796935E6D93C0D0E4EF5730DCBA8C09E529EAC4D086"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Editor-extract.txt",
+                          "bytes":  2639,
+                          "sha256":  "01C94EA8C1DA344CBEEC29E478E73987B5F1F1265974FAB1ED1BAD94CA608341"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/FocusLoss.xml",
+                          "bytes":  8798,
+                          "sha256":  "C2FBE80898C4C158738B71EDCA2C62E40B3E599AED04C6530185599ADA073C35"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/FocusRetest.xml",
+                          "bytes":  8805,
+                          "sha256":  "192BE2B3668CBE8A1836B833F4EEDEB208898FF8CDB51D20D27E9F53237881E4"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Import-extract.txt",
+                          "bytes":  312,
+                          "sha256":  "3ACF581452547FE6E98AD4E75599E8D3043CBF4A3D8D666159CD89AB29AFC3FF"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/InitialPlay.xml",
+                          "bytes":  4504,
+                          "sha256":  "5E99625DC10324C2D92C93E257F8E84FC78FB4B17AD27FF4683F4678234C2713"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Play.xml",
+                          "bytes":  8372,
+                          "sha256":  "28A0E5AF96EFFEDCA8CF44BB522F9087655F60797199C5EEA5945CA3482365D6"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/PreloadPlay.xml",
+                          "bytes":  7268,
+                          "sha256":  "8846396369FFB93C5E29027763CBA2627547FEEC7745119991B1840BE195BB6C"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Retest.xml",
+                          "bytes":  7627,
+                          "sha256":  "0416F7157B31117CE4DDAA00398950967A4AACB51B7D9C56E849829CCA631806"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/Teardown.xml",
+                          "bytes":  11024,
+                          "sha256":  "1CE848800D5C87C1C817395E5341C615D2A49CC0E0A9918B5581B64B5D782AB0"
+                      },
+                      {
+                          "file":  "Tests/Code Tests/0.0.2/TeardownRetest.xml",
+                          "bytes":  11022,
+                          "sha256":  "5A08E3F68F7F934F23C0DF7AF5C6B88C19C10164A50840CFA691351088089EF0"
+                      }
+                  ]
+}

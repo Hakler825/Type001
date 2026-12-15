@@ -1,0 +1,70 @@
+B002 scenes ready
+B002 Succeeded PROJECT\Build\Windows\Type001.exe errors=0
+B002 tests False
+B002 results 6 passed 0 failed
+B002 tests True
+Probe 0 L=0.2818939 R=0
+Probe 1 L=0 R=0.2815639
+Probe 2 L=0.2822667 R=0.2822667
+Sync 0.49666666666667 samples 13312/13312
+Sync 15.302 samples 723968/723968
+DSP 0.603333333333325 samples 17408/17408
+B002 results 2 passed 0 failed
+B002 Succeeded PROJECT\Build\Windows\Type001.exe errors=0
+B002 tests False
+B002 results 6 passed 0 failed
+B002 tests True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Sync 0.47533333333331 samples 22816/22816
+DSP 0.603333333333296 samples 28960/28960
+B002 results 2 passed 1 failed
+B002 tests True
+Full battle Victory player=80 maxSampleSkew=1024 conservativePeak=0.29089
+DSP 0.539333333333332 samples 25888/25888
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Victory player=80 maxSampleSkew=1024 conservativePeak=0.29089
+DSP 0.581999999999994 samples 27936/27936
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Defeat player=0 maxSampleSkew=1024 conservativePeak=0.2835447
+DSP 0.581999999999994 samples 27936/27936
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Defeat player=0 maxSampleSkew=1024 conservativePeak=0.2848797
+DSP 0.581999999999994 samples 27936/27936
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Victory player=65 maxSampleSkew=1024 conservativePeak=0.2895382
+DSP 0.560666666666634 samples 26912/26912
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Sync 0.47533333333331 samples 22816/22816
+Sync 15.3019999999999 samples 734496/734496
+DSP 0.560666666666521 samples 26912/26912
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Sync 0.453999999999951 samples 21792/21792
+Sync 15.3019999999999 samples 734496/734496
+DSP 0.58199999999988 samples 27936/27936
+B002 results 1 passed 2 failed
+B002 tests True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Sync 0.518000000000029 samples 24864/24864
+Sync 15.3020000000001 samples 734496/734496
+DSP 0.582000000000107 samples 27936/27936
+B002 results 3 passed 0 failed

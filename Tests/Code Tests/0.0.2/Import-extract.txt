@@ -1,0 +1,4 @@
+[Licensing::Module] Error: Licensing initialization failed after 74.84s
+ ---> System.UnauthorizedAccessException: Access to the path is denied.
+Unable to connect to the Unity Licensing Client; aborting.
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 199

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:31Z" duration="114.3161832">
+  <test-suite type="TestSuite" id="1012" name="My project" fullname="My project" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:31Z" duration="114.316183" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1018" name="Type001.Play.dll" fullname="PROJECT/Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:31Z" duration="114.302758" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20356" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1019" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:31Z" duration="114.299437" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1020" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:31Z" duration="114.296591" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1013" name="PlaybackTests" fullname="Type001.Tests.PlaybackTests" classname="Type001.Tests.PlaybackTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:29Z" duration="112.439702" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1014" name="FullTimeline" fullname="Type001.Tests.PlaybackTests.FullTimeline" methodname="FullTimeline" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="1927183148" result="Passed" start-time="2026-12-15 15:12:37Z" end-time="2026-12-15 15:14:07Z" duration="90.393438" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="155000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Clock 1.0087 A=48416 B=48416 Hz=48000 delta=0.0000 dominance=50 peaks=0.12275/0.11951
+Simulate A focus=False enabled=True time=7.4513
+Received A=True current=True
+Clock 11.0140 A=528672 B=528672 Hz=48000 delta=0.0000 dominance=55 peaks=0.03837/0.03031
+Simulate A focus=False enabled=True time=14.9393
+Received A=True current=True
+Clock 21.0193 A=1008928 B=1008928 Hz=48000 delta=0.0000 dominance=60 peaks=0.05077/0.03972
+Simulate A focus=False enabled=True time=22.4487
+Received A=True current=True
+Simulate A focus=False enabled=True time=29.9367
+Received A=True current=True
+Clock 31.0033 A=1488160 B=1488160 Hz=48000 delta=0.0000 dominance=70 peaks=0.16044/0.06815
+Simulate A focus=False enabled=True time=37.4460
+Received A=True current=True
+Clock 41.0087 A=1968416 B=1968416 Hz=48000 delta=0.0000 dominance=75 peaks=0.05550/0.01718
+Simulate A focus=False enabled=True time=44.9553
+Received A=True current=True
+Clock 51.0140 A=2448672 B=2448672 Hz=48000 delta=0.0000 dominance=80 peaks=0.10776/0.02516
+Simulate A focus=False enabled=True time=52.4433
+Received A=True current=True
+Simulate A focus=False enabled=True time=59.9527
+Received A=True current=True
+Clock 61.0193 A=2928928 B=2928928 Hz=48000 delta=0.0000 dominance=90 peaks=0.21052/0.02121
+Simulate A focus=False enabled=True time=67.4407
+Received A=True current=True
+Clock 71.0033 A=3408160 B=3408160 Hz=48000 delta=0.0000 dominance=95 peaks=0.07275/0.00392
+Simulate A focus=False enabled=True time=74.9500
+Received A=True current=True
+Clock 81.0087 A=3888416 B=3888416 Hz=48000 delta=0.0000 dominance=100 peaks=0.12272/0.00000
+Simulate A focus=False enabled=True time=82.4380
+Received A=True current=True
+Simulate A focus=False enabled=True time=86.1927
+Received A=True current=True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+]]></output>
+            </test-case>
+            <test-case id="1015" name="Walkthrough" fullname="Type001.Tests.PlaybackTests.Walkthrough" methodname="Walkthrough" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="937125551" result="Passed" start-time="2026-12-15 15:14:07Z" end-time="2026-12-15 15:14:29Z" duration="22.022880" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="90000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Simulate S focus=False enabled=True time=1498.8480
+Received S=True current=True
+Simulate Enter focus=False enabled=True time=1498.8693
+Received Enter=True current=True
+Simulate S focus=False enabled=True time=1498.9120
+Received S=True current=True
+Simulate S focus=False enabled=True time=1498.9120
+Received S=True current=True
+Simulate S focus=False enabled=True time=1498.9120
+Received S=True current=True
+Simulate S focus=False enabled=True time=1498.9333
+Received S=True current=True
+Simulate Enter focus=False enabled=True time=1498.9547
+Received Enter=True current=True
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Simulate Escape focus=False enabled=True time=3.5687
+Received Escape=True current=True
+Simulate W focus=False enabled=True time=3.5687
+Received W=True current=True
+Simulate Enter focus=False enabled=True time=3.5687
+Received Enter=True current=True
+Sync 0.518000000000029 samples 24864/24864
+Walkthrough input DSP=7.4940 current=True focus=False
+Simulate A focus=False enabled=True time=7.4940
+Received A=True current=True
+After input DSP=7.4940 current=True player=55
+Sync 15.3020000000001 samples 734496/734496
+Simulate Enter focus=False enabled=True time=15.3233
+Received Enter=True current=True
+Simulate S focus=False enabled=True time=0.5180
+Received S=True current=True
+Simulate Enter focus=False enabled=True time=0.5393
+Received Enter=True current=True
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1016" name="SceneTests" fullname="Type001.Tests.SceneTests" classname="Type001.Tests.SceneTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-15 15:14:29Z" end-time="2026-12-15 15:14:31Z" duration="1.853014" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1017" name="ScheduledPairAndReset" fullname="Type001.Tests.SceneTests.ScheduledPairAndReset" methodname="ScheduledPairAndReset" classname="Type001.Tests.SceneTests" runstate="Runnable" seed="1603334463" result="Passed" start-time="2026-12-15 15:14:29Z" end-time="2026-12-15 15:14:31Z" duration="1.847187" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[DSP 0.582000000000107 samples 27936/27936
+Saving results to: PROJECT\TestResults\Play.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
