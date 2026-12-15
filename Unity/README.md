@@ -1,5 +1,7 @@
 # Type001 — Unity 6.7 LTS front end, increment 1
 
+Current project: [0.0.2](../Builds/0.0.2/README.md). The historical section below applies only to 0.0.1.
+
 **Historical — superseded and unvalidated (owner direction 2026-12-15).** Retained for traceability; not the active development baseline. No further acceptance of 0.0.1 is planned unless the owner reopens it.
 
 
@@ -56,3 +58,6 @@ Import an exported WAV or OGG as an AudioClip. Open the generated scene, select 
 See [the front-end specification](../docs/implementation/FRONT_END_001.md) for authorization, creator ownership, acceptance checks and outstanding work. Runtime UI is C#, `Resources/Type001FrontEnd.uss` is the provisional style, and the splash PNG is a generated draft logo. Final menu/UI artwork and soundtrack follow owner review.
 
 Open **Window > General > Test Runner > EditMode** to run `SinMage.Type001.FrontEnd.Tests` when Unity Test Framework is available. If it is not installed, add **Test Framework** through Package Manager. The test assembly is gated by `UNITY_INCLUDE_TESTS` so production runtime assemblies do not depend on NUnit. See [validation](../docs/implementation/FRONT_END_001_VALIDATION.md) for what actually ran outside Unity and what remains unverified.
+
+## 0.0.2 checkpoint — 2026-12-15
+[Retrospective](../Builds/0.0.2/Notes/RETROSPECTIVE.md) and [owner playtest](../Tests/Dev%20Tests/BUILD_002_OWNER.md) record actual prototype progress and limitations. [0.0.3 proposal](../docs/implementation/BATTLE_003_PROPOSAL.md) is not execution authorization. Production foundation and MDI unchanged.

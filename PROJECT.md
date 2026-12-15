@@ -1,5 +1,5 @@
 # Project overview — v2
-Canonical design: [Unified Foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md). Owner approved 2026-12-14. PC-first 2.5D music-career RPG, hybrid studio, living audiences, 99-point mastery, four-week months, exact severe-failure checkpoint restoration with final defeat ending exception, separate mixer, sharing last. Unity 6.7 LTS selected by owner. Brandon owns story. The historical [front-end increment](docs/implementation/FRONT_END_001.md) is discontinued; replacement scope pending.
+Canonical design: [Unified Foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md). Owner approved 2026-12-14. PC-first 2.5D music-career RPG, hybrid studio, living audiences, 99-point mastery, four-week months, exact severe-failure checkpoint restoration with final defeat ending exception, separate mixer, sharing last. Unity 6.7 LTS selected by owner. Brandon owns story. The historical [front-end increment](docs/implementation/FRONT_END_001.md) is discontinued; 0.0.2 delivered; acceptance pending.
 
 ## Working lore and expanded ideas
 
@@ -12,3 +12,6 @@ Owner clarification (2026-12-14): all housing and economic numbers were random i
 
 ## Owner direction — 2026-12-15
 See [current owner direction and collaboration policy](README.md#owner-direction--2026-12-15) and the [CAR](CORRECTIVE_ACTION_REGISTER.md).
+
+## Build 0.0.2 checkpoint — 2026-12-15
+[Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "Owner-approved foundation; 0.0.1 superseded and unvalidated; replacement scope pending",
+  "status": "0.0.2 functional prototype; acceptance pending; 0.0.3 proposal",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -34,7 +34,11 @@
     "Tests/AI Tests/CODEX_UNITY_MCP_2026-12-14.md",
     "Tests/Dev Tests/README.md",
     "Tests/Code Tests/README.md",
-    "Tools/FrontEndChecks/README.md"
+    "Tools/FrontEndChecks/README.md",
+    "Builds/0.0.2/Notes/RETROSPECTIVE.md",
+    "docs/implementation/BATTLE_003_PROPOSAL.md",
+    "Tests/Dev Tests/BUILD_002_OWNER.md",
+    "Tests/AI Tests/BUILD_002.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -55,6 +59,13 @@
       "manifest": "Builds/0.0.1/BUILD_MANIFEST.json",
       "notes": "Builds/0.0.1/Notes/Build_Notes.md",
       "status": "superseded, unvalidated"
+    },
+    {
+      "version": "0.0.2",
+      "index": "Builds/0.0.2/README.md",
+      "manifest": "Builds/0.0.2/BUILD_MANIFEST.json",
+      "notes": "Builds/0.0.2/Notes/RETROSPECTIVE.md",
+      "status": "functional prototype; acceptance pending"
     }
   ],
   "review_entrypoint": "README.md",
@@ -68,7 +79,9 @@
     "Lore/EXPANDED_IDEAS.md",
     "CLAUDE.md",
     "REVIEW_GUIDE.md",
-    "CORRECTIVE_ACTION_REGISTER.md"
+    "CORRECTIVE_ACTION_REGISTER.md",
+    "Builds/0.0.2/Notes/RETROSPECTIVE.md",
+    "docs/implementation/BATTLE_003_PROPOSAL.md"
   ],
   "working_ideas": {
     "narrative": "Lore/LORE_IDEAS.md",
