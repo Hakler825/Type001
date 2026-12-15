@@ -24,7 +24,11 @@
     "DEVELOPMENT_PROGRESS_LOG.md",
     "Unity/README.md",
     "docs/implementation/FRONT_END_001.md",
-    "docs/implementation/FRONT_END_001_VALIDATION.md"
+    "docs/implementation/FRONT_END_001_VALIDATION.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "Lore/LORE_IDEAS.md",
+    "Lore/EXPANDED_IDEAS.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -45,5 +49,23 @@
       "manifest": "Builds/0.0.1/BUILD_MANIFEST.json",
       "notes": "Builds/0.0.1/Notes/Build_Notes.md"
     }
-  ]
+  ],
+  "review_entrypoint": "README.md",
+  "priority_review": [
+    "README.md",
+    "AGENTS.md",
+    "PROJECT.md",
+    "DECISIONS.md",
+    "ROADMAP.md",
+    "Lore/LORE_IDEAS.md",
+    "Lore/EXPANDED_IDEAS.md",
+    "CLAUDE.md",
+    "REVIEW_GUIDE.md"
+  ],
+  "working_ideas": {
+    "narrative": "Lore/LORE_IDEAS.md",
+    "expanded_general": "Lore/EXPANDED_IDEAS.md",
+    "status": "Working brainstorm with source/status attribution; not blanket canon or implementation approval",
+    "associated_materials": "Follow README links and indexes; inspect linked attachments within review scope and report limitations"
+  }
 }

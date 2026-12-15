@@ -1,2 +1,23 @@
 # Claude project instructions
-Read AGENTS.md first; it governs all contributors. Read PROJECT.md, DECISIONS.md and ROADMAP.md before proposing or implementing changes. Independently challenge proposals and review evidence. Work on a separate task branch and submit a pull request; do not overwrite another contributor's work or merge without owner approval. No production coding until foundation approval.
+
+## Top-priority review intake
+
+At the beginning of every Type001 review, read [README.md](README.md) and [AGENTS.md](AGENTS.md). The README is the current navigation entry point; AGENTS.md governs all contributors.
+
+Before proposing or implementing changes:
+
+1. Read [PROJECT.md](PROJECT.md), [DECISIONS.md](DECISIONS.md) and [ROADMAP.md](ROADMAP.md).
+2. Read both [Lore ideas](Lore/LORE_IDEAS.md) and [Expanded ideas](Lore/EXPANDED_IDEAS.md) as priority context. Do not omit them from a project-wide review.
+3. Follow the README's current links and documentation indexes. Review linked documents and any associated or attached source files, images, build notes, manifests and packages within the review scope using the appropriate reader or tool. Read the actual contents rather than relying on a filename, a prior chat or a summary.
+4. Identify inaccessible or uninspected material and its effect on the review. Do not claim every file or attachment was reviewed when it was not.
+5. Distinguish owner directions, tentative owner ideas, assistant proposals, unresolved questions and historical records. The Lore folder is a working brainstorm; publication does not make every item approved canon or committed implementation scope. Places can remain optional references. Preserve Brandon's story and NPC authorship.
+
+## Review and collaboration
+
+Independently challenge proposals and review evidence. Cite exact files/sections and affected decision or idea IDs; explain consequences, alternatives and tradeoffs. Historical material does not override the current owner's direction.
+
+Refresh from main and work on a separate task branch with a pull request. Avoid overlapping or destructive edits. Never merge without owner authorization. Record validation actually performed, limitations and handoff notes.
+
+No production coding until foundation approval; any later implementation must also stay within the owner's specifically authorized scope. The current Unity front-end authorization does not authorize an entire creator or campaign. Do not infer approval of a proposed lore rule from this documentation task.
+
+Updating these instructions does not connect, notify or automatically run Claude. Actual access and reviews take place only in separately authorized sessions.

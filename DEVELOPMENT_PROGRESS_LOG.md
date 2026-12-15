@@ -9,3 +9,9 @@ Owner explicitly authorized Unity 6.7 LTS startup/menu/audio options. Added sour
 2026-12-14 clarification: owner confirmed Unity 6.7 LTS (6000.7.x). Updated target/setup/handoff and repackaged the same menu code with its target readme. MDI scores unchanged; Unity acceptance pending.
 
 2026-12-14 organization: added [Builds/0.0.1](Builds/0.0.1/README.md), with Images, BuildStems, Prototypes and Notes. Archived the existing logo and Unity package without byte changes; added manifest and reusable notes template. No runtime change, new Unity validation, MDI score change or merge authorization.
+
+## Lore and expanded-ideas documentation
+
+At the owner's request after the 0.0.1 build merge, added [Lore ideas](Lore/LORE_IDEAS.md) for the narrative/world-history brainstorm and [Expanded ideas](Lore/EXPANDED_IDEAS.md) for magic, races, optional places, housing, economic pressure, five chapters and customization. Updated the main README and CLAUDE.md to prioritize this reading and associated materials during reviews, plus project/review navigation and the documentation index.
+
+This is a documentation-only organization of the conversation. Owner directions and assistant proposals remain attributed; no blanket canon approval, new code, completed story/NPC roster, test result, MDI score change or automatic Claude review is claimed. The owner will review and merge the pull request.
