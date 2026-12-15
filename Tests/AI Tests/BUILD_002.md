@@ -1,0 +1,15 @@
+# Execution record • Build 0.0.2
+
+15 December 2026, Codex desktop, Windows, Unity 6000.7.0f1. The owner selected the open My project. Type001_MCP_Test and old repository sources remained untouched. Reviewed repository direction, design and lore context, CAR findings, previous Codex test record and open PR search. No PR was open at intake. Scope came from the owner's new 0.0.2 assignment, superseding the prior replacement-scope placeholder only. No claim of exhaustive historical attachment inspection.
+
+The native unityMCP provider listed the correct project. Live Editor reads and refresh attempts returned no_unity_session, including the Console attempt. Fallback used project files, Unity's own asset importer, Editor scene and build APIs, Unity Test Runner and desktop automation. The transient local runner scheduled Prepare, Build and test runs and recorded XML. Reproduction uses the included Type001 menu and Test Runner. No runtime dependency on that helper. The isolated clean initialization attempt failed at licensing before it could validate the source. No licensing or OS security change.
+
+The GitHub connector established the remote branch, created trees and commits and verified diffs. Local Git authentication and filter process spawning failed in the sandbox. Local Git verification used a separate staging repository and direct git-lfs clean with the three WAVs. Git 2.56.1.windows.2 and git-lfs 3.8.1. The standard filter operation and quota remain unverified. Offline compiler-generated PCM, screenshots and Windows binaries stay local. Remote source and metadata include the deterministic renderer. The open project includes the MCP package, template tutorial and cloud identity. These host details are excluded from the portable source.
+
+## Reading the test history
+
+- InitialPlay.xml shows the initial clock discrepancy. PreloadPlay.xml verifies PCM scheduling over a full victory and records a failed walkthrough.
+- Retest.xml and FocusLoss.xml show incomplete keyboard delivery. At 82.438 seconds the simulated keyboard was disabled after focus loss. Background.xml and DeviceState.xml record unsuccessful background keyboard experiments. FocusRetest.xml shows further missed keys on focus loss. Those runs are diagnostic failures, including an actual no-input defeat.
+- Teardown.xml and TeardownRetest.xml failed after successful gameplay assertions. The package destroys displaced transient settings. The final fixture saves and restores individual runtime routing values on the same settings object and checks restoration. Screen captures of terminal outcomes in the walkthrough use a fast-forwarded model. FullTimeline is 90 seconds of real DSP playback. Test input was simulated. No human acceptance record was created.
+- The Windows application launched twice. Desktop automation exercised mouse clicks, quit, volume change, restart and restore defaults. The application was closed after validation.
+- The branch introduces no edits to production scoring or MDI. Review the versioned notes before deciding CAR disposition.

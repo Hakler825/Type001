@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="1" failed="2" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:55Z" duration="114.3893114">
+  <test-suite type="TestSuite" id="1012" name="My project" fullname="My project" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:55Z" duration="114.389311" total="3" passed="1" failed="2" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1018" name="Type001.Play.dll" fullname="PROJECT/Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:55Z" duration="114.377252" total="3" passed="1" failed="2" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20356" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1019" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:55Z" duration="114.373660" total="3" passed="1" failed="2" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1020" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:55Z" duration="114.371539" total="3" passed="1" failed="2" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1013" name="PlaybackTests" fullname="Type001.Tests.PlaybackTests" classname="Type001.Tests.PlaybackTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:53Z" duration="112.477922" total="2" passed="0" failed="2" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1014" name="FullTimeline" fullname="Type001.Tests.PlaybackTests.FullTimeline" methodname="FullTimeline" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="879845678" result="Failed" label="Error" start-time="2026-12-15 15:10:01Z" end-time="2026-12-15 15:11:31Z" duration="90.382317" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="155000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[TearDown : System.ArgumentNullException : Value cannot be null.
+Parameter name: value]]></message>
+                <stack-trace><![CDATA[--TearDown
+  at UnityEngine.InputSystem.InputSystem.set_settings (UnityEngine.InputSystem.InputSettings value) [0x00032] in .\Library\PackageCache\com.unity.inputsystem@c9ac0c56aede\InputSystem\Runtime\InputSystem.cs:2887 
+  at Type001.Tests.PlaybackTests.Finish () [0x0000b] in PROJECT\Assets\Type001\Tests\Play\PlaybackTests.cs:42 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <907203a8dfa44737a08c44fb7b2dcc13>:0 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Clock 1.0087 A=48416 B=48416 Hz=48000 delta=0.0000 dominance=50 peaks=0.12275/0.11951
+Simulate A focus=True enabled=True time=7.4513
+Received A=True current=True
+Clock 11.0140 A=528672 B=528672 Hz=48000 delta=0.0000 dominance=55 peaks=0.03837/0.03031
+Simulate A focus=True enabled=True time=14.9393
+Received A=True current=True
+Clock 21.0193 A=1008928 B=1008928 Hz=48000 delta=0.0000 dominance=60 peaks=0.05077/0.03972
+Simulate A focus=True enabled=True time=22.4487
+Received A=True current=True
+Simulate A focus=True enabled=True time=29.9367
+Received A=True current=True
+Clock 31.0033 A=1488160 B=1488160 Hz=48000 delta=0.0000 dominance=70 peaks=0.16044/0.06815
+Simulate A focus=True enabled=True time=37.4460
+Received A=True current=True
+Clock 41.0087 A=1968416 B=1968416 Hz=48000 delta=0.0000 dominance=75 peaks=0.05550/0.01718
+Simulate A focus=True enabled=True time=44.9553
+Received A=True current=True
+Clock 51.0140 A=2448672 B=2448672 Hz=48000 delta=0.0000 dominance=80 peaks=0.10776/0.02516
+Simulate A focus=True enabled=True time=52.4433
+Received A=True current=True
+Simulate A focus=True enabled=True time=59.9527
+Received A=True current=True
+Clock 61.0193 A=2928928 B=2928928 Hz=48000 delta=0.0000 dominance=90 peaks=0.21052/0.02121
+Simulate A focus=True enabled=True time=67.4407
+Received A=True current=True
+Clock 71.0033 A=3408160 B=3408160 Hz=48000 delta=0.0000 dominance=95 peaks=0.07275/0.00392
+Simulate A focus=True enabled=True time=74.9500
+Received A=True current=True
+Clock 81.0087 A=3888416 B=3888416 Hz=48000 delta=0.0000 dominance=100 peaks=0.12272/0.00000
+Simulate A focus=True enabled=True time=82.4380
+Received A=True current=True
+Simulate A focus=True enabled=True time=86.1927
+Received A=True current=True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+]]></output>
+            </test-case>
+            <test-case id="1015" name="Walkthrough" fullname="Type001.Tests.PlaybackTests.Walkthrough" methodname="Walkthrough" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="945049062" result="Failed" label="Error" start-time="2026-12-15 15:11:31Z" end-time="2026-12-15 15:11:53Z" duration="22.071051" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="90000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[TearDown : System.ArgumentNullException : Value cannot be null.
+Parameter name: value]]></message>
+                <stack-trace><![CDATA[--TearDown
+  at UnityEngine.InputSystem.InputSystem.set_settings (UnityEngine.InputSystem.InputSettings value) [0x00032] in .\Library\PackageCache\com.unity.inputsystem@c9ac0c56aede\InputSystem\Runtime\InputSystem.cs:2887 
+  at Type001.Tests.PlaybackTests.Finish () [0x0000b] in PROJECT\Assets\Type001\Tests\Play\PlaybackTests.cs:42 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <907203a8dfa44737a08c44fb7b2dcc13>:0 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Simulate S focus=True enabled=True time=1343.1573
+Received S=True current=True
+Simulate Enter focus=True enabled=True time=1343.1787
+Received Enter=True current=True
+Simulate S focus=True enabled=True time=1343.2213
+Received S=True current=True
+Simulate S focus=True enabled=True time=1343.2427
+Received S=True current=True
+Simulate S focus=True enabled=True time=1343.2427
+Received S=True current=True
+Simulate S focus=True enabled=True time=1343.2640
+Received S=True current=True
+Simulate Enter focus=True enabled=True time=1343.2853
+Received Enter=True current=True
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Simulate Escape focus=True enabled=True time=3.5687
+Received Escape=True current=True
+Simulate W focus=True enabled=True time=3.5900
+Received W=True current=True
+Simulate Enter focus=True enabled=True time=3.6113
+Received Enter=True current=True
+Sync 0.453999999999951 samples 21792/21792
+Walkthrough input DSP=7.4940 current=True focus=True
+Simulate A focus=True enabled=True time=7.4940
+Received A=True current=True
+After input DSP=7.4940 current=True player=55
+Sync 15.3019999999999 samples 734496/734496
+Simulate Enter focus=True enabled=True time=15.3233
+Received Enter=True current=True
+Simulate S focus=True enabled=True time=0.4967
+Received S=True current=True
+Simulate Enter focus=True enabled=True time=0.5180
+Received Enter=True current=True
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1016" name="SceneTests" fullname="Type001.Tests.SceneTests" classname="Type001.Tests.SceneTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-15 15:11:53Z" end-time="2026-12-15 15:11:55Z" duration="1.885862" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1017" name="ScheduledPairAndReset" fullname="Type001.Tests.SceneTests.ScheduledPairAndReset" methodname="ScheduledPairAndReset" classname="Type001.Tests.SceneTests" runstate="Runnable" seed="729048856" result="Passed" start-time="2026-12-15 15:11:53Z" end-time="2026-12-15 15:11:55Z" duration="1.881566" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[DSP 0.58199999999988 samples 27936/27936
+Saving results to: PROJECT\TestResults\Play.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

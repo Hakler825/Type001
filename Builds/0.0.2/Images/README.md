@@ -1,0 +1,3 @@
+# Local evidence
+
+Menu, Options, Left, Right, Stereo, Equal, Window, Hit, Miss, Victory and Defeat are Unity Test Runner Game view captures. Victory and Defeat illustrate model-driven terminal states. FullTimeline measures a separate real-time round. WindowsLaunch, BeforeRestart and AfterRestart are Windows player screen captures. Images remain in the owner's local Builds/0.0.2/Images directory, with hashes in the manifest. Run PlaybackTests.Walkthrough for fresh images. The XML and log extracts are under Tests/Code Tests/0.0.2.

@@ -1,0 +1,30 @@
+# TYPE001 • 0.0.2 musical battle
+
+Owner-authorized engineering prototype for Windows x64. Separate from the retired 0.0.1 archive. No MDI change or production scoring decision.
+
+## Reproduce from this branch
+
+1. Use Windows x64 with Unity **6000.7.0f1 (ea2b73bb28cf)** and Windows standalone Mono support. Close the checkout in Unity before preparing the WAV files. Do not import the retired package.
+2. From the repository root run these commands in Windows PowerShell. The offline C# renderer uses the installed .NET Framework compiler. It checks SHA-256 and refuses to replace differing files.
+
+```powershell
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /optimize+ "/out:$env:TEMP\Type001Render002.exe" Builds\0.0.2\BuildStems\Render002.cs
+& "$env:TEMP\Type001Render002.exe" Unity\Prototype002\Assets\Type001\Resources
+```
+
+3. Require the message `Verified all WAV files.` before opening **Unity/Prototype002** from Hub. WAVs are local prepared assets. Their importer metadata is versioned. The renderer is outside Assets and never runs in the game. LFS quota was unavailable, so don't stage the rendered WAVs for upload until reviewed.
+4. Let Package Manager resolve Packages/manifest.json and packages-lock.json. This Universal 2D project uses URP 17.7.0, Input System 6.7.0 and Test Framework 1.9.0. The checkout omits the host Editor's MCP integration, cloud identity and unused scene template. The authorized open project retained its integration.
+5. Open Assets/Type001/MainMenu.unity and press Play. Use Type001 → Build Windows for Build/Windows/Type001.exe. Keep the entire player directory together, excluding the diagnostic backup directory.
+6. In Window → General → Test Runner run Type001.Edit and Type001.Play. Start at comfortable speaker volume. Keep Game view focused, allow over 100 seconds, and avoid other input. Tests use simulated keyboard events, and the walkthrough writes images in TestResults. Run with fresh default settings for channel measurements.
+
+## Play
+
+Use mouse or W/S and Enter. Change options with A/D or drag. Escape backs out. Start with low physical speaker volume, then run the left, right, stereo probe. Each side lasts 1.5 seconds. Options persist using namespaced PlayerPrefs.
+
+Choose Testing Battle. Press and release A as the playhead enters the blue band. Each hit gives 5 points and each miss costs 10. You start at 50. Zero ends the round immediately. After 90 seconds the higher percentage wins. A tie offers a retry. Escape leaves the battle.
+
+## Source map
+
+Under Assets/Type001, Runtime/Battle.cs holds the editable Rules and deterministic model. The TestingBattle scene serializes those defaults on Type001 → Stage. Stage.cs handles input and navigation, Panel.cs draws the interface, Options.cs clamps and stores preferences, Sound/Deck.cs schedules preloaded PCM clips on one DSP clock, and Sound/Channel.cs smooths EQ, balance and gain per sample. A bounded transfer before complementary track gains limits combined output. Editor/PrototypeBuild.cs contains scene preparation and Windows build commands. Tests/Edit and Tests/Play contain the automated suites.
+
+See [engineering evidence](Notes/Engineering.md) and [manifest](BUILD_MANIFEST.json). Human listening, device latency, subjective loudness matching, enjoyment and final acceptance remain open.

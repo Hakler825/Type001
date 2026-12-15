@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:50Z" duration="103.9994722">
+  <test-suite type="TestSuite" id="1034" name="My project" fullname="My project" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:50Z" duration="103.999472" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1040" name="Type001.Play.dll" fullname="PROJECT/Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:50Z" duration="103.997084" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20356" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1041" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:50Z" duration="103.995737" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1042" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:50Z" duration="103.994422" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1035" name="PlaybackTests" fullname="Type001.Tests.PlaybackTests" classname="Type001.Tests.PlaybackTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:48Z" duration="102.156661" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1036" name="FullTimeline" fullname="Type001.Tests.PlaybackTests.FullTimeline" methodname="FullTimeline" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="385679585" result="Passed" start-time="2026-12-15 14:55:06Z" end-time="2026-12-15 14:56:36Z" duration="90.321775" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="155000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Clock 1.0087 A=48416 B=48416 Hz=48000 delta=0.0000 dominance=50 peaks=0.12275/0.11951
+Clock 11.0140 A=528672 B=528672 Hz=48000 delta=0.0000 dominance=55 peaks=0.03837/0.03031
+Clock 21.0193 A=1008928 B=1008928 Hz=48000 delta=0.0000 dominance=60 peaks=0.05077/0.03972
+Clock 31.0033 A=1488160 B=1488160 Hz=48000 delta=0.0000 dominance=70 peaks=0.16044/0.06815
+Clock 41.0087 A=1968416 B=1968416 Hz=48000 delta=0.0000 dominance=75 peaks=0.05550/0.01718
+Clock 51.0140 A=2448672 B=2448672 Hz=48000 delta=0.0000 dominance=80 peaks=0.10776/0.02516
+Clock 61.0193 A=2928928 B=2928928 Hz=48000 delta=0.0000 dominance=90 peaks=0.21052/0.02121
+Clock 71.0033 A=3408160 B=3408160 Hz=48000 delta=0.0000 dominance=95 peaks=0.07275/0.00392
+Clock 81.0087 A=3888416 B=3888416 Hz=48000 delta=0.0000 dominance=100 peaks=0.12272/0.00000
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+]]></output>
+            </test-case>
+            <test-case id="1037" name="Walkthrough" fullname="Type001.Tests.PlaybackTests.Walkthrough" methodname="Walkthrough" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="1890107384" result="Failed" start-time="2026-12-15 14:56:36Z" end-time="2026-12-15 14:56:48Z" duration="11.830919" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="90000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: 55
+  But was:  50
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PlaybackTests+<Walkthrough>d__9.MoveNext () [0x00485] in PROJECT\Assets\Type001\Tests\Play\PlaybackTests.cs:87
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Sync 0.47533333333331 samples 22816/22816
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1038" name="SceneTests" fullname="Type001.Tests.SceneTests" classname="Type001.Tests.SceneTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-15 14:56:48Z" end-time="2026-12-15 14:56:50Z" duration="1.836309" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1039" name="ScheduledPairAndReset" fullname="Type001.Tests.SceneTests.ScheduledPairAndReset" methodname="ScheduledPairAndReset" classname="Type001.Tests.SceneTests" runstate="Runnable" seed="453631358" result="Passed" start-time="2026-12-15 14:56:48Z" end-time="2026-12-15 14:56:50Z" duration="1.833363" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[DSP 0.603333333333296 samples 28960/28960
+Saving results to: PROJECT\TestResults\Play.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
