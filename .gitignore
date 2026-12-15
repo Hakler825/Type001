@@ -4,8 +4,8 @@
 **/[Oo]bj/
 **/[Ll]ogs/
 **/[Uu]ser[Ss]ettings/
-**/[Bb]uild/
-**/[Bb]uilds/
+/Unity/[Bb]uild/
+/Unity/[Bb]uilds/
 **/[Mm]emoryCaptures/
 **/.vs/
 **/.idea/

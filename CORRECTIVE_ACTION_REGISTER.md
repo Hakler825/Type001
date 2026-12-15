@@ -3,16 +3,16 @@ Approved by owner 2026-12-15. Source: [Claude advisory response](CLAUDE_RESPONSE
 
 | ID | Finding | Severity | Responsible | Status / resolution direction |
 |---|---|---|---|---|
-| NC-01 | Build archive ignored | M | GPT | Open; scope ignore, verify locally |
-| NC-02 | GDD drift | M | GPT | Open; retain full GDD, consolidate duplicates and correct conflicting debt text |
+| NC-01 | Build archive ignored | M | GPT | Pending Verification; scoped ignore rules |
+| NC-02 | GDD drift | M | GPT | In Progress; known debt and engine drift corrected; wider deduplication pending |
 | NC-03 | No reproducible Unity project | H | Codex + owner | Open; replacement basic project, pinned settings/packages, clean import |
 | NC-04 | Legacy test assembly references | M | Codex | Open; validate in replacement project |
-| NC-05 | Git LFS configuration missing | M | GPT + Codex | Open; forward-only, review binary rules and quotas |
+| NC-05 | Git LFS configuration missing | M | GPT + Codex | Pending Verification; forward-only attributes added; local LFS and quota checks pending |
 | NC-06 | Second-hand test evidence | M | Codex + owner | Open; readable images/logs and provenance |
 | NC-07a | Speaker L/R visual cue | L | Codex | Deferred; reassess replacement scope |
 | NC-07b | Quiet test tones | L | Codex | Deferred; reassess replacement scope |
-| NC-07c | Index omits Tests/Tools | L | GPT | Open |
-| NC-07d | Stale archive reference | L | GPT | Open |
+| NC-07c | Index omits Tests/Tools | L | GPT | Pending Verification; index updated |
+| NC-07d | Stale archive reference | L | GPT | Pending Verification; historical reference corrected |
 | NC-07e | Duplicate packages | L | GPT | Open; mark superseded, preserve history |
 | NC-08 | Lore attribution | H | GPT | Open; owner-dictated/approved/proposed tiers |
 | NC-09 | Invented device restrictions | H | GPT | Open; remove from active canon |
@@ -21,3 +21,6 @@ Approved by owner 2026-12-15. Source: [Claude advisory response](CLAUDE_RESPONSE
 | NC-12 | Gear scoring | M | Owner + GPT | Decision pending; compare options |
 
 Closure requires actual evidence, date, verifier and owner acceptance where scope or binding decisions change. Do not close an item merely because a proposal exists. No MDI change. Build 0.0.1 discontinued by owner; no claim of failure or runtime acceptance.
+
+## Correction history — 2026-12-15
+GPT prepared NC-01, NC-02, NC-05, NC-07c and NC-07d changes in the first corrective PR. No local Git or Unity tests executed. LFS rules apply forward only; existing blobs are not migrated. `.asset` omitted from forced text rules because binary Unity assets are possible. Verify LFS quota and local tracking before adding binaries. GDD retained in full; broader duplication audit remains open. Claude review and owner merge pending. Retain all entries and record dated evidence, verifier and resolution on closure; reopen when necessary.
