@@ -1,10 +1,10 @@
 # Type001 — Phase 1 Working Record
 
-> Historical interview record. Read [the current decision register](../DECISION_REGISTER.md) and [the current GDD](../GAME_DESIGN_DOCUMENT.md) first. Earlier sections contain superseded proposals. The exported foundation linked below is the original v1.0 snapshot.
+> Historical interview record. Read [the current decision register](docs/phase-1/DECISION_REGISTER.md) and [the current GDD](docs/phase-1/GAME_DESIGN_DOCUMENT.md) first. Earlier sections contain superseded proposals. The exported foundation linked below is the original v1.0 snapshot.
 
 Version: 0.3 · 2026-12-14 · Phase 1 handoff
 
-Status: Phase 1 concept session concluded at the creative director's request. The canonical consolidated foundation draft is [Type001_Phase1_Foundation_v1.md](../exports/Type001_Phase1_Foundation_v1.md), with a repository-ready document package and chat handoff. Section 12 below supersedes relevant round-2 material. No production coding has begun. Score-budget arithmetic and document/package consistency have been checked; no audio, scoring-system, economic balance, export, engine, or asset-pipeline tests have been performed.
+Status: Phase 1 concept session concluded at the creative director's request. The canonical consolidated foundation draft is [Type001_Phase1_Foundation_v1.md](Type001_Phase1_Foundation_v1.md), with a repository-ready document package and chat handoff. Section 12 below supersedes relevant round-2 material. No production coding has begun. Score-budget arithmetic and document/package consistency have been checked; no audio, scoring-system, economic balance, export, engine, or asset-pipeline tests have been performed.
 
 ## 1. Binding process requirements
 

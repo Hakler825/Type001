@@ -33,7 +33,7 @@ Brandon directs the project and expects to write approximately 90% of the story 
 
 The source documents in this directory are the active foundation. Start from the repository [README](../../README.md) or [review guide](../../REVIEW_GUIDE.md) when opening the project from another client. The [structured index](DOCUMENTATION_INDEX.json) identifies current documents and historical artifacts.
 
-The [interview record](history/Type001_Phase1_Working_Record.md) preserves the refinement trail, including superseded proposals. Original standalone deliverables are preserved under [exports](exports/README.md) as immutable v1.0 snapshots; their pre-publication statements describe their creation time, not current repository status. See [CHANGELOG.md](CHANGELOG.md) for the publication context.
+The [interview record](../../Type001_Phase1_Working_Record.md) preserves the refinement trail, including superseded proposals. Original standalone deliverables are preserved under [exports](../../../../docs/phase-1/exports/README.md) as immutable v1.0 snapshots; their pre-publication statements describe their creation time, not current repository status. See [CHANGELOG.md](CHANGELOG.md) for the publication context.
 
 ## Next action
 
