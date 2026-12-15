@@ -18,3 +18,6 @@ Claude leads administration and advises; GPT must address substantive findings w
 
 ## Permanent administrative accountability
 Read [Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) for current administrative gates and commitments. C1 only authorized; Claude read-only; owner merges. This does not expand engineering scope.
+
+## Language standard
+Read [Python and C# engineering standard](docs/engineering/PYTHON_CSHARP_STANDARD.md). PY-INT-001 is infrastructure testing only; no game milestone credit.
