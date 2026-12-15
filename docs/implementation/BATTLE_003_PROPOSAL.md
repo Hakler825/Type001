@@ -5,3 +5,5 @@ A remains; S only, D/F deferred. Derive authored rhythm patterns from Render002 
 
 ## Approved acceptance framework
 T003-01 A regression and complete visual traversal; T003-02 S synchronization and independent inputs; T003-03 early/late/held/repeated input and reset; T003-04 reward threshold/effect/consumption/no stacking/reset; T003-05 menu/options/audio/outcome regression; T003-06 clean import status, Console, Edit/Play tests, Windows execution and readable evidence; T003-07 owner physical A/B comparison (attention to music, complementarity, repetition, preference); T003-08 telemetry evidence; T003-09 theoretical reward-rate comparison with telemetry and explanation of differences. 30/60 FPS required, 144 if supported. Blocked stays blocked. No external distribution while NC-03 blocked.
+
+Before S binding, verify menu/battle input contexts are mutually exclusive; S currently participates in menu navigation. Add context regression; no implementation authorization.

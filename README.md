@@ -13,7 +13,7 @@ Read this README and [AGENTS.md](AGENTS.md), then the current files and associat
 | [Lore ideas](Lore/LORE_IDEAS.md) | Owner's world-before-the-protagonist premise and clearly attributed proposed history, president and cultural conflict |
 | [Expanded ideas](Lore/EXPANDED_IDEAS.md) | Magic, mages, races, optional locations, housing/debt, five-chapter proposal, customization and production questions |
 | [Unified foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md) and [decision register](docs/phase-1/DECISION_REGISTER.md) | Existing approved foundation and decision status |
-| [Review guide](REVIEW_GUIDE.md), [Claude instructions](CLAUDE.md) and [historical Claude response](CLAUDE_RESPONSE_OLD) | Required intake, critical review and collaboration |
+| [Review guide](REVIEW_GUIDE.md), [Claude instructions](CLAUDE.md) and [historical Claude response](CLAUDE_RESPONSE_OLD.md) | Required intake, critical review and collaboration |
 | [Documentation index](docs/phase-1/DOCUMENTATION_INDEX.json) | Machine-readable discovery of current files, working ideas, builds and historical sources |
 
 Follow links and indexes to the current documents, source files and associated images, build notes, manifests and import packages relevant to the review. Inspect attachments in an appropriate format; report unavailable or uninspected material rather than guessing or claiming a complete review.
@@ -46,7 +46,7 @@ All other 21 categories remain at zero. Updated 2026-12-15.
 
 ## History and access
 
-[Previous ideas and records](history/foundation-v1/README.md) are historical. The repository remains private; each external person or client needs separately authorized access. Instructions in this repository do not automatically connect, notify or synchronize Claude or another service.
+[Previous ideas and records](history/foundation-v1/README.md) are historical. The owner requires private visibility; actual setting must be verified; each external person or client needs separately authorized access. Instructions in this repository do not automatically connect, notify or synchronize Claude or another service.
 
 ## Latest owner clarification — 2026-12-14
 Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; 0.0.1 acceptance was never completed.
@@ -63,4 +63,4 @@ Claude leads administration and advises; GPT must address substantive findings w
 [Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
 
 ## Administrative authorization — 2026-12-15
-[approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md): C1 only authorized; owner physical acceptance before C2; C3 and 0.0.3 require further authorization. Four reward configurations approved for future experimentation only. Repository private as verified at intake; visibility unchanged. Claude branch/PR write access authorized in principle; actual access must be provisioned separately; owner merges. MDI unchanged.
+[approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md): C1 only authorized; owner physical acceptance before C2; C3 and 0.0.3 require further authorization. Four reward configurations approved for future experimentation only. Historical intake verified private; subsequent temporary public review window superseded by owner direction to return private. Claude read-only; prior write authorization revoked. Actual settings require owner verification; owner merges. MDI unchanged.

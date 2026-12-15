@@ -11,4 +11,7 @@ T021-05 measure event-clock to DSP relationship, judge event timestamps, explici
 T021-08 missing audio controlled handling; 11 identity and final Console evidence. T021-09 regression across all checkpoints; T021-12 clean import, automated tests and Windows execution. Retry clean import once during patch with fresh Hub sign-in or authorized separate OS profile; exact error if blocked, no security weakening. Blocked does not prevent internal prototype progression but prohibits external distribution and reproducibility claims. C1 evidence is not full patch acceptance.
 
 ## Governance
-T021-01–13 and T003-01–09 owner-approved framework. No self-certified closure. Four future reward configurations approved for experimentation, not production. MDI unchanged. Claude write access authorized in principle, actual provisioning separate, owner merges.
+T021-01–13 and T003-01–09 owner-approved framework. No self-certified closure. Four future reward configurations approved for experimentation, not production. MDI unchanged. Claude read-only per latest owner direction; owner merges.
+
+## C1 independent review addition
+Mandatory automated PlayMode miss test: assert expiry, one penalty, visual playhead passes target and reaches far edge before reset, and expired input cannot score. Continuous readable capture T021-13 remains separately required. No C2 work.
