@@ -89,3 +89,6 @@ NC-20 remains open until actual private setting verified. Owner revokes prior Cl
 
 ## Privacy verification and permanent administrative record — 2026-12-15
 Owner confirms PR #19 merged and private restored; GPT verified main de88a90933f94613cdabb1282870636a790c9454 and repository API private=true. NC-20/23 evidence updated, closure not authorized. Claude read-only policy; actual credential permissions unverified. 27 findings, 2 accepted closures, 25 open. [Permanent administrative record](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md).
+
+## C1 administrative text review — 2026-12-15
+Claude reviewed pasted ENG-021-C1, not private repository or runtime. Conditional dispatch clearance requires red-green proof, matched before/after capture, explicit terminal sequence, read-only test accessor, stop on unexpected cause, compact evidence and nine-test regression totals. Owner directs amendments; GPT adopts optional frame-rate configuration, build SHA-256 and identifiable fix commit. See [Revision 2](docs/implementation/ENG-021-C1.md). GPT-reported API at 99839aeff3d4b7b2b31926abd74c235573c7ed49 confirms private=true; no independent Claude verification or new closure. 27 findings, 2 accepted closures, 25 open; MDI unchanged.
