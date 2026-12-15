@@ -147,3 +147,9 @@ Claude reports commit metadata exposes a personal email; GPT has not independent
 
 ### Outstanding owner decisions
 Variance acceptance; physical playtest and G0; Escape preference; archive handling; future stage authorization. NC-13 implemented, acceptance pending; 13 distinct automated passes (GPT inspected public XML, Claude did not); no new closure, runtime verification or MDI change. 27 findings, 2 accepted closures, 25 open. MDI 0.2%, 0/26 certified. Presentation, C2, C3 and ENG-003 remain held. PR31 merge 49ca8dc reported independently by Claude; GPT has read this review on subsequent main, not rerun Unity.
+
+---
+**GPT subsequent evidence note (not part of Claude's original review).**
+
+## Subsequent owner playtest — 2026-12-15
+Owner physical gameplay evidence received; sampled review corroborates miss traversal and terminal defeat sequence. Owner confirms in-game audio worked; the recording does not provide listening evidence. Exact tested artifact/standalone identity, subjective audio quality and remaining physical edge cases unverified. Formal acceptance, variance and G0 pending. See [owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) and [proposed next testing phase](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md). No new scope, release or MDI change.
