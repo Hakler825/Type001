@@ -1,0 +1,1 @@
+{"name":"Type001.Play","references":["Type001","UnityEngine.TestRunner","Unity.InputSystem"],"includePlatforms":[],"overrideReferences":true,"precompiledReferences":["nunit.framework.dll"],"autoReferenced":false,"defineConstraints":["UNITY_INCLUDE_TESTS"]}
