@@ -13,14 +13,14 @@ Read this document, AGENTS.md, Tests/Dev Tests/BUILD_C1_OWNER.md, docs/implement
 Variance accepted; NC-13 functional correction accepted; T021-14 through T021-20 approved as amended here; terminal Escape enabled; C3 separation pending; original tested-artifact identity not established. No blanket CAR closure. C2/C3/ENG-003 held. MDI 0.2%.
 
 ## 2. Gates and dispatch
-Separate explicit owner GO after merge required. G0 not required for this presentation dispatch; G0 must be recorded by owner against new verified hashed artifact before any ENG-003 stage. Preserve fix-only distribution unchanged. Verify its local identity/hash and launch where available; report limits, do not misidentify original archive. Claude's draft reviewed Revision 1, not the final amended source or runtime. No claim of independent final-file verification. Adopted owner amendments govern; do not infer dispatch from adoption.
+Separate explicit owner GO after merge required. G0 not required for this presentation dispatch; G0 must be recorded by owner against new verified hashed artifact before any ENG-003 stage. Preserve fix-only distribution unchanged. Verify its local identity/hash and launch where available; report limits, do not misidentify original archive. Claude's initial draft reviewed Revision 1; owner subsequently reported Claude's review of merged Revision 2 with two non-blocking notes, reconciled below. No independent runtime validation or exact-file review of this clarification is claimed. Adopted owner amendments govern; do not infer dispatch from adoption.
 
 ## 3. Implementation decisions (D1–D12)
 | ID | Requirement |
 |---|---|
 | D1 | One named 0.15 s default in Stage or nearby small static class, internal test override only. No Options entry or PlayerPrefs. |
 | D2 | Start flash on resolution frame (hit input or miss expiry), use visual unscaled clock, never Deck.Time. |
-| D3 | Tint only existing meter strip (Box(140,405,1000,72,…), slate) during flash. Existing mint/pink are starting points only; actual rendered cue must be recognizably green/red, adjust local tint/colour constant if needed. No full-screen flash or flashing text. |
+| D3 | Tint only existing meter strip (Box(140,405,1000,72,…), slate) during flash. Prefer deeper green and deeper red from the outset rather than pastel mint/pink, which may fail white-marker contrast. Suggested opaque sRGB starting values #16803C and #C62828 are illustrative, not fixed palette decisions. Verify actual rendered/composited contrast per D5; adjust local tint/colour constants as needed while keeping cues recognizably green/red. No full-screen flash or flashing text. |
 | D4 | Default hit zone blue-purple; suggested RGB (0.36, 0.38, 0.92), strip remains slate. Report exact actual RGB and tint. |
 | D5 | White marker vs rendered flash tint contrast >=3:1; existing HIT/MISS text vs background >=4.5:1. Compute actual composited colors using relative luminance; reduce tint or choose appropriate local constant to satisfy both readability and recognizable green/red. Report values. |
 | D6 | Keep existing HIT/MISS strings, size, position and 1.45 s display window; no reliance on colour alone. |
@@ -51,7 +51,7 @@ Commit 1 tests: compile and run against fix-only baseline, record intended red f
 Test labels AUTOMATED, SIMULATED-INPUT, MODEL, SOURCE-READ, PHYSICAL; only owner play is PHYSICAL. Codex standalone launch is engineering execution, not owner physical acceptance.
 
 ## 6. Measurement and evidence
-Matched before/after ordinary hit, miss, terminal captures cropped to game, compact GIF/PNG strips; last-gap and Escape evidence. Record target/achieved 30/60/144 if supported, vsync, measured flash and actual contrast. Verify menu/options/retry/outcomes/audio operation, Console or BLOCKED reason, actual standalone launch. Owner says audio worked; recording silent for listening purposes. Report clean-import status as found, no reproducibility claim. Optional separately authorized nonblocking original red/green repeat and matched standalone performance comparison; do not delay this assignment for them.
+Matched before/after ordinary hit, miss, terminal captures cropped to game, compact GIF/PNG strips; last-gap and Escape evidence. Record target/achieved 30/60/144 if supported, vsync, measured flash and actual contrast. Verify menu/options/retry/outcomes/audio operation, Console or BLOCKED reason, actual standalone launch. Owner says audio worked; the recording was not used as audio acceptance evidence. Report clean-import status as found, no reproducibility claim. Optional separately authorized nonblocking original red/green repeat and matched standalone performance comparison; do not delay this assignment for them.
 
 ## 7. Build and hashing
 Separate fix-plus-presentation Windows x64 distribution; PowerShell Get-FileHash SHA-256, Python second check if available. Record archive/exe hashes, file count, source SHA, Unity version. Preserve fix-only. Python optional offline, never blocks C1; no runtime dependency. Report provenance privately where identifying paths involved.
@@ -73,3 +73,6 @@ Claude draft D1–D12 and tests retained with six GPT amendments: recognizable g
 
 ### Suggested owner dispatch (not issued)
 Dispatch ENG-021-C1-PRESENTATION Revision 2 (owner-adopted, GPT amended) from merged main. Follow sections 0–11. Compile and run tests on baseline before implementation. Deliver report and separately hashed build, then stop. No C2, C3 or ENG-003.
+
+## ACPR-004 follow-up — non-blocking clarifications (2026-12-15)
+Owner supplied Claude's review of merged Revision 2 at 903de56fcc75f21c88df09c9293e15bebdbca196: (1) prefer deeper green/red to pastel mint/pink, verify actual rendered white-marker contrast >=3:1 and label contrast >=4.5:1; illustrative starting colors #16803C and #C62828, not mandated final palette. (2) Owner confirms in-game audio worked; recording was not used as audio acceptance evidence. Claude reported measuring a quiet beat-pulsing signal; GPT has not independently verified that measurement here. Subjective audio quality and balance remain unverified. Both notes accepted and addressed in the [canonical Revision 2 work order](../../docs/implementation/ENG-021-C1-PRESENTATION.md). No new tests, scope changes or further administrative review requirement introduced; separate owner dispatch remains required. No G0 grant, C3 separation, runtime changes, CAR closure or MDI change.

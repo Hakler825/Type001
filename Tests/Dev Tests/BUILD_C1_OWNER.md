@@ -5,7 +5,7 @@
 Expected artifact: Type001-C1-FixOnly-Windows-x64.zip, Codex-reported SHA256 ef035ccfd13d4b01817db0ae96603b9ad261ee4928d858c1fbf90e6c09cb19da. Tested executable/Editor identity and actual artifact hash not established; screen label 0.0.2 alone is insufficient. Original LFS archive is not interchangeable.
 
 ## Evidence and results
-Owner supplied local gameplay recording and Claude's sampled review, followed by GPT's reported sampled visual review. Recording is private, not committed. No independent binary execution or hash verification is claimed by this documentation update. Claude reported recording duration 176.8 s, 30 fps and SHA256 50c1abc73e49297b702e1d356d368e3a5915a76214a33d72fc3b9635e38e6f76; recording FPS is not game FPS. Owner explicitly clarified in-game sound worked but recording has no captured sound for listening assessment; this supersedes earlier audio-track interpretations as acceptance evidence.
+Owner supplied local gameplay recording and Claude's sampled review, followed by GPT's reported sampled visual review. Recording is private, not committed. No independent binary execution or hash verification is claimed by this documentation update. Claude reported recording duration 176.8 s, 30 fps and SHA256 50c1abc73e49297b702e1d356d368e3a5915a76214a33d72fc3b9635e38e6f76; recording FPS is not game FPS. Owner explicitly clarified in-game sound worked but the recording was not used as audio acceptance evidence; this supersedes earlier audio-track interpretations as acceptance evidence.
 
 | Check | Evidence / disposition |
 |---|---|
@@ -15,7 +15,7 @@ Owner supplied local gameplay recording and Claude's sampled review, followed by
 | Retry | Fresh 50/50 observed once; not exhaustive stale-state test |
 | Valid hit | +5 and early hit reset observed in samples; full hit traversal reserved for presentation |
 | Options | Adjustments observed |
-| In-game audio | Owner-reported working; recording not suitable for listening assessment |
+| In-game audio | Owner-reported working; recording not used as audio acceptance evidence |
 | Audio quality/levels/balance | NOT VERIFIED |
 | Normal Escape | Owner reports works |
 | Terminal Escape | NOT CONFIRMED in previous playtest; owner now requires enabled during terminal traversal |
@@ -36,3 +36,6 @@ Owner decisions (2026-12-15): procedural variance ACCEPTED; NC-13 functional cor
 ## Revision 2 adoption — 2026-12-15 (latest binding owner direction)
 Owner approves T021-18, T021-19 and T021-20, revised G0 requirement, and adoption of Claude Revision 2 with GPT's six amendments (2026-12-15). T021-14–17, NC-13 functional acceptance, procedural variance and terminal Escape direction remain approved. G0 is not a presentation dispatch prerequisite; owner must record G0 against the new verified hashed artifact before any ENG-003 stage. G0 is not granted now. C3 separation remains pending; existing ENG-003 prerequisites otherwise unchanged. Separate explicit owner dispatch is still required; no runtime work authorized by adoption.
 [Canonical presentation work order, Revision 2](../../docs/implementation/ENG-021-C1-PRESENTATION.md). Six GPT refinements included: recognizable green/red, zero-slack edge precedence, logical scoring parity with documented frame quantization, baseline retry semantics, targeted source/dependency reading, recoverable prompts distinguished from blockers. Earlier conflicting presentation gate/approval statements are historical and superseded; no blanket CAR closure, test result, runtime modification or MDI credit.
+
+## ACPR-004 follow-up — non-blocking clarifications (2026-12-15)
+Owner supplied Claude's review of merged Revision 2 at 903de56fcc75f21c88df09c9293e15bebdbca196: (1) prefer deeper green/red to pastel mint/pink, verify actual rendered white-marker contrast >=3:1 and label contrast >=4.5:1; illustrative starting colors #16803C and #C62828, not mandated final palette. (2) Owner confirms in-game audio worked; recording was not used as audio acceptance evidence. Claude reported measuring a quiet beat-pulsing signal; GPT has not independently verified that measurement here. Subjective audio quality and balance remain unverified. Both notes accepted and addressed in the [canonical Revision 2 work order](../../docs/implementation/ENG-021-C1-PRESENTATION.md). No new tests, scope changes or further administrative review requirement introduced; separate owner dispatch remains required. No G0 grant, C3 separation, runtime changes, CAR closure or MDI change.
