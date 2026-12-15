@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 baseline; C1 fix-only merged, owner acceptance pending; 0.0.3 planning only",
+  "status": "0.0.2 baseline; C1 fix-only merged, partial physical evidence received; formal acceptance/G0 pending; 0.0.3 planning only",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -49,7 +49,9 @@
     "Builds/0.0.2/Notes/C1_ARTIFACT.md",
     "docs/engineering/PYTHON_CSHARP_STANDARD.md",
     "Tests/AI Tests/PY-INT-001.md",
-    "docs/reviews/AO-001_REPOSITORY_VISIBILITY_2026-12-15.md"
+    "docs/reviews/AO-001_REPOSITORY_VISIBILITY_2026-12-15.md",
+    "docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md",
+    "CLAUDE_ADMIN_REVIEW_ACPR-003_C1_EVIDENCE_2026-12-15.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -77,7 +79,7 @@
       "index": "Builds/0.0.2/README.md",
       "manifest": "Builds/0.0.2/BUILD_MANIFEST.json",
       "notes": "Builds/0.0.2/Notes/RETROSPECTIVE.md",
-      "status": "original functional prototype; C1 fix-only source merged, acceptance pending"
+      "status": "original functional prototype; C1 fix-only merged, partial physical evidence received; formal acceptance pending"
     }
   ],
   "review_entrypoint": "README.md",
