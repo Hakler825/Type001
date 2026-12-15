@@ -24,7 +24,7 @@ The project owner's latest explicit instruction overrides an older decision. The
 
 ## History and change recording
 
-Read [CHANGELOG.md](docs/phase-1/CHANGELOG.md) for the publication history. The [interview record](docs/phase-1/history/Type001_Phase1_Working_Record.md) preserves critical refinements and obsolete proposals. It is not the active specification.
+Read [CHANGELOG.md](docs/phase-1/CHANGELOG.md) for the publication history. The [interview record](Type001_Phase1_Working_Record.md) preserves critical refinements and obsolete proposals. It is not the active specification.
 
 When changing a decision, record its ID, previous rule, new rule, owner authorization and affected design/test obligations. Keep related GDD, scope, roadmap and handoff text consistent. Do not reopen settled directions merely because a different client is reviewing the repository.
 

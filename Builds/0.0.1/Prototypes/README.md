@@ -8,4 +8,4 @@
 2. Choose **Assets > Import Package > Custom Package**, select this file and import the included assets.
 3. After compilation, choose **Type001 > Create or Open Startup Scene**, then press **Play**.
 
-See [full setup and controls](../../../Unity/README.md) and [build notes](../Notes/Build_Notes.md). The package is byte-identical to the earlier `Releases/Type001_FrontEnd_v0.1.unitypackage`; that older location remains available for existing links.
+See [full setup and controls](../../../Unity/README.md) and [build notes](../Notes/Build_Notes.md). The package is the retained byte-identical copy of the former release-path package, removed under AO-002.
