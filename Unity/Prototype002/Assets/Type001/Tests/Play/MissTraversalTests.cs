@@ -92,7 +92,7 @@ namespace Type001.Tests
                 float x = stage.MeterX;
                 bool down = keys.aKey.isPressed;
                 sawKey |= down;
-                trace.AppendLine(FormattableString.Invariant(
+                trace.AppendLine(System.FormattableString.Invariant(
                     $"{Time.frameCount},{elapsed:F5},{t:F5},{match.Index},{match.Player},{match.Outcome},{x:F3},{down}"));
                 if (match.Index == index && t < expiry - .025)
                     Assert.AreEqual(terminal ? 10 : 50, match.Player);
@@ -135,7 +135,7 @@ namespace Type001.Tests
             }
             File.WriteAllText(path + ".csv", trace.ToString());
             double achieved = (Time.frameCount - frame) / (Time.realtimeSinceStartupAsDouble - start);
-            Debug.Log(FormattableString.Invariant(
+            Debug.Log(System.FormattableString.Invariant(
                 $"SIMULATED-INPUT {tag} target={fps} configured={Application.targetFrameRate} vsync={QualitySettings.vSyncCount} achieved={achieved:F2} expired={expired} lateKey={sawKey} past={passed} edge={edgeTime:F3} reset={resetTime:F3} jump={jumped} captures={screenshots}"));
             Assert.IsTrue(expired && sawKey, "Missing expiry or late input");
             Assert.IsTrue(passed && edge && reset && !reversed,
