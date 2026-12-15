@@ -11,8 +11,8 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 
 | ID | Category | Completion |
 |---|---|---:|
-| MDI-1-1 | Narrative Development | 0/100 |
-| MDI-1-2 | Worldbuilding & Lore | 2/100 |
+| MDI-1-1 | Narrative Development | 2/100 |
+| MDI-1-2 | Worldbuilding & Lore | 1/100 |
 | MDI-1-3 | Branching Narrative & Outcome Architecture | 0/100 |
 | MDI-1-4 | Game Design & Systems Architecture | 0/100 |
 
