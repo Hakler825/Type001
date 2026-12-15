@@ -10,9 +10,12 @@ O: all items in unified foundation backlog. S: Godot-first, reduced legend thres
 ## Owner update — Unity front end, 2026-12-14
 B: V2-005 selects Unity for all code and Unity 6.7 LTS as the initial target, superseding V2-002 engine evaluation. V2-006 authorizes only startup, menu and audio-options implementation in this increment. V2-007 names the main-menu standalone creator The Creation Command: normal content comes from career unlocks; a fully usable fully unlocked developer mode is needed for testing; grow one genre/sound at a time. V2-008 establishes WASD and mouse as primary controls. The creation button remains inactive in the first step. Legal text, intro cutscene, backtrack and final menu/UI art follow later. No change to the 99 ceiling, exact reset, final endings or sharing-last rule. Detailed [instruction and acceptance](../implementation/FRONT_END_001.md).
 
-V2-009 (B): owner clarified the target to **Unity 6.7 LTS (6000.7.x)**. Exact installed patch and runtime acceptance remain pending; this clarification does not pass a Unity validation gate.
+V2-009 (B): owner clarified the target to **Unity 6.7 LTS (6000.7.x)**. Exact patch 6000.7.0f1 used in 0.0.2; clean import and acceptance remain pending; this clarification does not pass a Unity validation gate.
 
 ## Latest owner clarification — 2026-12-14
-Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; existing front-end acceptance remains pending. This qualifies V2-005 without changing the current prototype target or authorizing new code.
+Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; 0.0.1 discontinued; 0.0.2 acceptance pending. This qualifies V2-005 without changing the current prototype target or authorizing new code.
 
 Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.
+
+## 0.0.2 checkpoint — 2026-12-15
+[Retrospective](../../Builds/0.0.2/Notes/RETROSPECTIVE.md) and [owner playtest](../../Tests/Dev%20Tests/BUILD_002_OWNER.md) record actual prototype progress and limitations. [0.0.3 proposal](../../docs/implementation/BATTLE_003_PROPOSAL.md) is not execution authorization. Production foundation and MDI unchanged.
