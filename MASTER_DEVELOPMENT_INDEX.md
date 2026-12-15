@@ -3,7 +3,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 
 | Metric | Baseline |
 |---|---:|
-| Total Project Completion | 0.2/100) |
+| Total Project Completion | 0.2/100 |
 | Conceptual Foundation Maturity | 60/100 |
 | Certified complete systems | 0/26 |
 
