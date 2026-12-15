@@ -46,7 +46,7 @@ All other 21 categories remain at zero. Updated 2026-12-15.
 
 ## History and access
 
-[Previous ideas and records](history/foundation-v1/README.md) are historical. The owner requires private visibility; actual setting must be verified; each external person or client needs separately authorized access. Instructions in this repository do not automatically connect, notify or synchronize Claude or another service.
+[Previous ideas and records](history/foundation-v1/README.md) are historical. The standing repository visibility is public by owner direction under [AO-001](docs/reviews/AO-001_REPOSITORY_VISIBILITY_2026-12-15.md); write access requires separate authorization. Instructions in this repository do not automatically connect, notify or synchronize Claude or another service.
 
 ## Latest owner clarification — 2026-12-14
 Unity 6.7 LTS remains the initial prototype engine, not an irreversible production commitment. The owner may revisit engine choice after evidence and design refinement. Prioritize lore and engine-independent design before broader implementation; 0.0.1 acceptance was never completed.
@@ -63,7 +63,7 @@ Claude leads administration and advises; GPT must address substantive findings w
 [Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
 
 ## Administrative authorization — 2026-12-15
-[approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md): C1 only authorized; owner physical acceptance before C2; C3 and 0.0.3 require further authorization. Four reward configurations approved for future experimentation only. Historical intake verified private; subsequent temporary public review window superseded by owner direction to return private. Claude read-only; prior write authorization revoked. Actual settings require owner verification; owner merges. MDI unchanged.
+[approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md): C1 only authorized; owner physical acceptance before C2; C3 and 0.0.3 require further authorization. Four reward configurations approved for future experimentation only. Earlier private and temporary public review policies are historical and superseded by AO-001. Claude read-only; prior write authorization revoked. Actual settings require owner verification; owner merges. MDI unchanged.
 
 ## Permanent administrative record
-[Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) records Claude rulings, GPT commitments, owner decisions and open obligations. PR #19 merged; private visibility verified at de88a90933f94613cdabb1282870636a790c9454. Claude read-only policy remains; credential permissions unverified. C1 dispatch pending.
+[Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) records Claude rulings, GPT commitments, owner decisions and open obligations. AO-001 establishes standing public visibility; GPT observed repository API private=false at main 067cb496379bd335f2e909ee4225c3a4b260bb5d. Claude read-only policy remains; credential permissions unverified. C1 commits 1–2 authorized; presentation commit held.

@@ -72,7 +72,7 @@ NC-01 local ignore probes passed, full checkout recheck pending. NC-03 clean imp
 | ID | Finding | Severity | Responsible | Status |
 |---|---|---|---|---|
 | NC-19 | Non-independent engineering assessments | L | GPT | Labels corrected in retrospective; review pending |
-| NC-20 | Repository visibility | L | Owner | Owner directs unchanged; private verified via API at 9db6171ab9bdeb42c6fb7168b9802909f6ce88ec; closure pending |
+| NC-20 | Repository visibility | L | Owner | Public, by owner direction, 2026-12-15 13:28 EST; no longer returning to private. AO-001; closure pending |
 | NC-21 | Preapproved acceptance criteria | L | GPT + owner | Framework approved before C1; execution evidence pending |
 
 25 findings, zero certified closures. NC-13 C1 only authorized. NC-03 retry once during stability patch; if blocked, no external distribution or reproducibility claim. NC-02 audit deferred from engineering; NC-12 deferred. [Checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md). [Verification index](docs/reviews/CAR_VERIFICATION_INDEX.md).
@@ -83,12 +83,15 @@ PR #18 merged at 19e3630f3bdc46d73c828dcd11f4885d636bdce7. Claude independently 
 | ID | Finding | Severity | Status |
 |---|---|---|---|
 | NC-22 | Historical Claude response naming and broken links | L | Rename and known references corrected; wider link verification pending |
-| NC-23 | Stale visibility statements | L | Owner directs private; API at intake returned public; temporary review window end requested, actual change unverified |
+| NC-23 | Stale visibility statements | L | AO-001 supersedes private/window protocol; standing public status verified by GPT API; owner closure pending |
 
-NC-20 remains open until actual private setting verified. Owner revokes prior Claude write authorization; read-only only. NC-13 adds automated PlayMode visual miss regression alongside continuous capture. 27 findings, 2 owner-accepted closures, 25 open. No MDI credit.
+Historical disposition before AO-001: NC-20 remained open pending private verification. Current disposition: open, public by owner direction. Owner revokes prior Claude write authorization; read-only only. NC-13 adds automated PlayMode visual miss regression alongside continuous capture. 27 findings, 2 owner-accepted closures, 25 open. No MDI credit.
 
 ## Privacy verification and permanent administrative record — 2026-12-15
-Owner confirms PR #19 merged and private restored; GPT verified main de88a90933f94613cdabb1282870636a790c9454 and repository API private=true. NC-20/23 evidence updated, closure not authorized. Claude read-only policy; actual credential permissions unverified. 27 findings, 2 accepted closures, 25 open. [Permanent administrative record](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md).
+Historical record, superseded by AO-001: owner confirms PR #19 merged and private restored; GPT verified main de88a90933f94613cdabb1282870636a790c9454 and repository API private=true. NC-20/23 evidence updated, closure not authorized. Claude read-only policy; actual credential permissions unverified. 27 findings, 2 accepted closures, 25 open. [Permanent administrative record](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md).
 
 ## C1 administrative text review — 2026-12-15
 Claude reviewed pasted ENG-021-C1, not private repository or runtime. Conditional dispatch clearance requires red-green proof, matched before/after capture, explicit terminal sequence, read-only test accessor, stop on unexpected cause, compact evidence and nine-test regression totals. Owner directs amendments; GPT adopts optional frame-rate configuration, build SHA-256 and identifiable fix commit. See [Revision 2](docs/implementation/ENG-021-C1.md). GPT-reported API at 99839aeff3d4b7b2b31926abd74c235573c7ed49 confirms private=true; no independent Claude verification or new closure. 27 findings, 2 accepted closures, 25 open; MDI unchanged.
+
+## AO-001 — standing visibility
+AO-001: Public, by owner direction, 2026-12-15 13:28 EST; no longer returning to private. Owner alone may authorize a future visibility change. Claude remains read-only advisory; public readability grants no write or merge authority. GPT observed API private=false at main 067cb496379bd335f2e909ee4225c3a4b260bb5d. NC-20 and NC-23 remain open pending owner closure. Historical private observations are retained as dated evidence, not current policy. See [AO-001](docs/reviews/AO-001_REPOSITORY_VISIBILITY_2026-12-15.md). No change to counts or MDI.
