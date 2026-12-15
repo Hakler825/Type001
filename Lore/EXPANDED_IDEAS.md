@@ -10,7 +10,7 @@ This file collects concepts that support the setting or possible game design wit
 
 Source and status matter. Owner directions are preserved as directions; tentative owner suggestions and ChatGPT proposals remain identified. Example prices, named places and rough counts are not validated balance or committed content. No city is confirmed. Every selected zone should be used in events; exploratory place names are not selected zones.
 
-Tier A means owner-dictated direction; Tier B means explicit approval; Tier C means unapproved proposals. In the remaining sections, owner directions are Tier A, owner suggestions are tentative Tier C unless explicitly approved, and all GPT/Claude proposals are Tier C. Existing binding foundation rules are Tier B. Publication is not blanket approval. Build 0.0.1 is discontinued; replacement scope requires authorization.
+Tier A means owner-dictated direction; Tier B means explicit approval; Tier C means unapproved proposals. In the remaining sections, owner directions are Tier A, owner suggestions are tentative Tier C unless explicitly approved, and all GPT/Claude proposals are Tier C. Existing binding foundation rules are Tier B. Publication is not blanket approval. Build 0.0.1 is discontinued; 0.0.2 delivered; further scope requires authorization.
 
 ## 2. Music technology and scarcity
 
@@ -168,3 +168,6 @@ Owner direction: NPCs still need individual design; automatically filling the en
 - Review causal logic, player fairness, production cost and alternatives. Approval applies to the specific decision the owner selects.
 
 For the actual world-before-the-protagonist premise, proposed political history, president and cultural suppression, read [Lore ideas](LORE_IDEAS.md).
+
+## 0.0.2 checkpoint — 2026-12-15
+[Retrospective](../Builds/0.0.2/Notes/RETROSPECTIVE.md) and [owner playtest](../Tests/Dev%20Tests/BUILD_002_OWNER.md) record actual prototype progress and limitations. [0.0.3 proposal](../docs/implementation/BATTLE_003_PROPOSAL.md) is not execution authorization. Production foundation and MDI unchanged.
