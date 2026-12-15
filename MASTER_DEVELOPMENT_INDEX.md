@@ -1,4 +1,4 @@
-# Master Development Index (MDI) — Revision 1.1
+# Master Development Index (MDI) — Revision 1.2
 Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 2.0; pre-production.
 
 | Metric | Baseline |
@@ -81,4 +81,4 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 - New categories require approved scope and weights; retain prior snapshots and disclose denominator changes. Intermediate scores require documented criteria; no fabricated tests. No production authorization implied.
 - Keep [machine-readable metrics](DEVELOPMENT_METRICS.json) and [progress log](DEVELOPMENT_PROGRESS_LOG.md) synchronized in the same PR. GPT and Claude review independently; owner resolves disagreements.
 
-Owner-approved intermediate score: MDI-1-2 = 2/100 for preliminary documented world premise and general lore ideas; below Initiated (10), no finalized canon, plot or system certification. Conceptual maturity stays 60/100; all other categories stay zero.
+Owner-approved intermediate scores: MDI-1-1 Narrative Development = 2/100 for preliminary story direction; MDI-1-2 Worldbuilding & Lore = 1/100 for preliminary world premise. Both are below Initiated (10); no finalized canon, plot or system certification. Conceptual maturity stays 60/100; all other categories stay zero.

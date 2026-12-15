@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "date": "2026-12-14",
   "foundation": "2.0",
   "overall": null,
@@ -15,15 +15,19 @@
         {
           "id": "MDI-1-1",
           "name": "Narrative Development",
-          "score": 0,
+          "score": 2,
           "weight": null,
-          "evidence": [],
-          "owner_certified": false
+          "evidence": [
+            "Lore/LORE_IDEAS.md",
+            "DEVELOPMENT_PROGRESS_LOG.md"
+          ],
+          "owner_certified": false,
+          "score_basis": "Owner-approved preliminary narrative direction; below Initiated; no finalized plot"
         },
         {
           "id": "MDI-1-2",
           "name": "Worldbuilding & Lore",
-          "score": 2,
+          "score": 1,
           "weight": null,
           "evidence": [
             "Lore/LORE_IDEAS.md",
