@@ -1,6 +1,6 @@
 # Type001 — Lore ideas
 
-Source: owner pitch and owner corrections recorded in [Claude's 2026-12-14 advisory response](../CLAUDE_RESPONSE_TO_HANDOFF_V2_2026-12-14.md). Owner retains narrative authorship. Tier A = owner-dictated direction (not automatic approval of every detail); Tier B = explicitly approved; Tier C = unapproved proposals. Companion: [Expanded ideas](EXPANDED_IDEAS.md).
+Source: owner pitch and owner corrections recorded in [Claude's 2026-12-14 advisory response](../CLAUDE_RESPONSE_OLD.md). Owner retains narrative authorship. Tier A = owner-dictated direction (not automatic approval of every detail); Tier B = explicitly approved; Tier C = unapproved proposals. Companion: [Expanded ideas](EXPANDED_IDEAS.md).
 
 ## Tier A — Owner direction
 

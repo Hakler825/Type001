@@ -1,0 +1,2 @@
+# Targeted GDD audit
+GPT read complete active GDD at 19e3630f3bdc46d73c828dcd11f4885d636bdce7. NC-08–11: no Concord, Year 214, 80/55/23 chronology, Veyra Senn, locked terminals, restricted programmable equipment or trash terminology found as active canon. GDD does not explicitly reproduce opening; studio voices ambiguous, clarified by reference to owner-attributed lore. No Foundation change. This is targeted lore audit, not full NC-02 consistency audit. Claude independent review and owner acceptance pending.

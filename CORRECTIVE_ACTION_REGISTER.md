@@ -1,18 +1,18 @@
 # Corrective Action Register (CAR)
-Approved by owner 2026-12-15. Source: [historical Claude response](CLAUDE_RESPONSE_OLD). Claude administers and advises; GPT coordinates corrective work; Codex executes scoped local technical work; owner resolves binding decisions and accepts results. Findings below are reported, not independently verified or fixed by this register. Severity follows Claude's review.
+Approved by owner 2026-12-15. Source: [historical Claude response](CLAUDE_RESPONSE_OLD.md). Claude administers and advises; GPT coordinates corrective work; Codex executes scoped local technical work; owner resolves binding decisions and accepts results. Findings below are reported, not independently verified or fixed by this register. Severity follows Claude's review.
 
 | ID | Finding | Severity | Responsible | Status / resolution direction |
 |---|---|---|---|---|
 | NC-01 | Build archive ignored | M | GPT | Pending Verification; scoped ignore rules |
 | NC-02 | GDD drift | M | GPT | In Progress; known debt and engine drift corrected; wider deduplication pending |
 | NC-03 | No reproducible Unity project | H | Codex + owner | Partially corrected; full project; clean import blocked |
-| NC-04 | Legacy test assembly references | M | Codex | Pending closure review; 9 final Unity tests passed |
+| NC-04 | Legacy test assembly references | M | Codex | Closed 2026-12-15; Claude verified assembly definitions and 9 final XML passes; owner accepted |
 | NC-05 | Git LFS configuration missing | M | GPT + Codex | Partially verified; direct LFS clean checked; standard filter/quota pending |
 | NC-06 | Second-hand test evidence | M | Codex + owner | Partially corrected; XML/logs shared, images local |
 | NC-07a | Speaker L/R visual cue | L | Codex | Pending verification; implemented in 0.0.2, human check pending |
 | NC-07b | Quiet test tones | L | Codex | Pending verification; implemented in 0.0.2, human check pending |
 | NC-07c | Index omits Tests/Tools | L | GPT | Pending Verification; index updated |
-| NC-07d | Stale archive reference | L | GPT | Pending Verification; historical reference corrected |
+| NC-07d | Stale archive reference | L | GPT | Closed 2026-12-15; Claude verified historical commit and owner accepted |
 | NC-07e | Duplicate packages | L | GPT | Pending Verification; both package locations marked superseded; bytes retained |
 | NC-08 | Lore attribution | H | GPT | Pending Verification; owner-dictated/approved/proposed tiers |
 | NC-09 | Invented device restrictions | H | GPT | Pending Verification; remove from active canon |
@@ -76,3 +76,13 @@ NC-01 local ignore probes passed, full checkout recheck pending. NC-03 clean imp
 | NC-21 | Preapproved acceptance criteria | L | GPT + owner | Framework approved before C1; execution evidence pending |
 
 25 findings, zero certified closures. NC-13 C1 only authorized. NC-03 retry once during stability patch; if blocked, no external distribution or reproducibility claim. NC-02 audit deferred from engineering; NC-12 deferred. [Checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md). [Verification index](docs/reviews/CAR_VERIFICATION_INDEX.md).
+
+## Independent verification and owner disposition — 2026-12-15
+PR #18 merged at 19e3630f3bdc46d73c828dcd11f4885d636bdce7. Claude independently read test asmdefs and XML (6 EditMode, 3 PlayMode), and verified archive link to 9f88138cca94fb82bb1c2a4a1222277194f44fbd containing CLAUDE_REVIEW_2026-12-14.md. Owner accepts NC-04 and NC-07d closure. NC-08–11 Lore files verified by Claude; GPT read full active GDD at 19e3630f3bdc46d73c828dcd11f4885d636bdce7: no withdrawn names, dates, device locks or trash terminology found as active canon. GDD has ambiguous voices terminology and no explicit electronic-only clarification; added owner-direction cross-reference without new canon. Independent GDD review and owner closure still pending. NC-07e hold: prototype README marker added, historical blob comparison pending. NC-01 fresh-clone output pending.
+
+| ID | Finding | Severity | Status |
+|---|---|---|---|
+| NC-22 | Historical Claude response naming and broken links | L | Rename and known references corrected; wider link verification pending |
+| NC-23 | Stale visibility statements | L | Owner directs private; API at intake returned public; temporary review window end requested, actual change unverified |
+
+NC-20 remains open until actual private setting verified. Owner revokes prior Claude write authorization; read-only only. NC-13 adds automated PlayMode visual miss regression alongside continuous capture. 27 findings, 2 owner-accepted closures, 25 open. No MDI credit.

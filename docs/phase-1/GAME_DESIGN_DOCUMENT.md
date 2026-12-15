@@ -38,3 +38,6 @@ The Creation Command is the main-menu-accessible standalone creator, using mater
 
 ## Build 0.0.2 checkpoint — 2026-12-15
 [Integrated retrospective](../../Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](../../docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
+
+## Lore attribution clarification — 2026-12-15
+See [owner-attributed lore](../../Lore/LORE_IDEAS.md) and [expanded ideas](../../Lore/EXPANDED_IDEAS.md) for the poverty/scrap/laptop opening and electronic-only direction. Earlier studio 'voices' refers to musical sound sources, not authorization for coded vocals or physical instruments. Vocal-ban mechanics, dates, political details and device restrictions are not approved canon. No Foundation decision changed. Exact prototype editor 6000.7.0f1 reported in 0.0.2 evidence; production hardware remains open.
