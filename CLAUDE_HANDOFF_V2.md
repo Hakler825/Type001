@@ -24,7 +24,7 @@ Unity 6.7 LTS is now selected; the owner authorized startup/menu/audio-options i
 ## Current relay — owner response to full-project review, 2026-12-14
 Read [README](README.md), [lore](Lore/LORE_IDEAS.md), [expanded ideas](Lore/EXPANDED_IDEAS.md), [MDI](MASTER_DEVELOPMENT_INDEX.md), [build notes](Builds/0.0.1/Notes/Build_Notes.md), [manifest](Builds/0.0.1/BUILD_MANIFEST.json) and actual Unity source before reviewing. The earlier table is historical synthesis, not current Claude endorsement.
 
-Owner retains conceptual maturity 60/100, assigns Worldbuilding & Lore 2/100 only, and leaves all other categories at zero. Overall pending category weights. Day one: vague direction and plot holes remain; no finished story or canon implied.
+Owner retains conceptual maturity 60/100, assigns Narrative Development 2/100 and Worldbuilding & Lore 1/100 (latest owner correction), and leaves all other categories at zero. Overall pending category weights. Day one: vague direction and plot holes remain; no finished story or canon implied.
 
 Owner clarification (2026-12-14): all housing and economic numbers were random illustrative examples, not established prices, income, debt limits, balance targets or commitments. This includes the earlier 1,000 debt figure, 25,000 upfront, 5,000 monthly and 20,000–25,000 arrears. Retain them only as historical examples; all economic amounts are open.
 

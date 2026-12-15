@@ -170,7 +170,7 @@ Owner direction: NPCs still need individual design; automatically filling the en
 - Current implemented work remains the Unity 6.7 LTS startup/menu prototype. The Creation Command entry is inactive; music/career systems are not implemented by these documents.
 - Preserve the 99-point ceiling, final victory/defeat endings, exact severe rollback, fixed critical progression and sharing-last direction.
 - Keep normal career-derived creation content separate from the later fully unlocked developer test mode.
-- No gameplay, audio, economy, asset or narrative-route test is claimed here. The owner subsequently assigned 2/100 to Worldbuilding & Lore only; no completion certification.
+- No gameplay, audio, economy, asset or narrative-route test is claimed here. The latest owner-approved scores are Narrative Development 2/100 and Worldbuilding & Lore 1/100; no completion certification.
 - Before dependent implementation, resolve vocal-content rules, creation-device access, legal work, housing accounting, no-downgrade semantics, chapter/checkpoint mapping, race scope and the meaning of the selector cap.
 - Review causal logic, player fairness, production cost and alternatives. Approval applies to the specific decision the owner selects.
 
