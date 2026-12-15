@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 functional; 0.0.2.1 C1 authorized; 0.0.3 planning only",
+  "status": "0.0.2 baseline; C1 fix-only merged, owner acceptance pending; 0.0.3 planning only",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -42,7 +42,14 @@
     "docs/reviews/CAR_VERIFICATION_INDEX.md",
     "docs/reviews/GDD_LORE_AUDIT_2026-12-15.md",
     "docs/implementation/ENG-021-C1.md",
-    "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md"
+    "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md",
+    "docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md",
+    "Tests/Code Tests/ENG-021-C1/README.md",
+    "Tests/Dev Tests/BUILD_C1_OWNER.md",
+    "Builds/0.0.2/Notes/C1_ARTIFACT.md",
+    "docs/engineering/PYTHON_CSHARP_STANDARD.md",
+    "Tests/AI Tests/PY-INT-001.md",
+    "docs/reviews/AO-001_REPOSITORY_VISIBILITY_2026-12-15.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -70,7 +77,7 @@
       "index": "Builds/0.0.2/README.md",
       "manifest": "Builds/0.0.2/BUILD_MANIFEST.json",
       "notes": "Builds/0.0.2/Notes/RETROSPECTIVE.md",
-      "status": "functional prototype; acceptance pending"
+      "status": "original functional prototype; C1 fix-only source merged, acceptance pending"
     }
   ],
   "review_entrypoint": "README.md",
@@ -87,7 +94,8 @@
     "CORRECTIVE_ACTION_REGISTER.md",
     "Builds/0.0.2/Notes/RETROSPECTIVE.md",
     "docs/implementation/BATTLE_003_PROPOSAL.md",
-    "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md"
+    "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md",
+    "docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md"
   ],
   "working_ideas": {
     "narrative": "Lore/LORE_IDEAS.md",

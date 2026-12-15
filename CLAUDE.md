@@ -38,3 +38,6 @@ For routine administrative review, consult [Updated Admin Orders and Promises Fr
 
 ## Public repository review protocol — AO-001
 Review committed material directly from the public repository. Attachments remain acceptable for uncommitted evidence. Prior private-review and temporary-window protocols are superseded. Public readability does not grant Claude write, branch, PR or merge permission. Owner alone may change visibility. Label GPT repository checks GPT-reported, not independent Claude verification. Claude's text review of ENG-021-C1 is conditional on Revision 2 amendments; no runtime validation.
+
+## C1 checkpoint — 2026-12-15
+Merged fix-only implementation; 13 distinct automated passes in public XML, first-commit compilation variance pending review. Owner physical playtest and G0 pending; standalone launch not verified. No 0.0.3, presentation, C2/C3 or ENG-003 authorization. [C1 review](docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md); [C1 evidence](Tests/Code%20Tests/ENG-021-C1/README.md). MDI 0.2% unchanged.

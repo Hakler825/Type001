@@ -8,7 +8,7 @@ Approved by owner 2026-12-15. Source: [historical Claude response](CLAUDE_RESPON
 | NC-03 | No reproducible Unity project | H | Codex + owner | Partially corrected; full project; clean import blocked |
 | NC-04 | Legacy test assembly references | M | Codex | Closed 2026-12-15; Claude verified assembly definitions and 9 final XML passes; owner accepted |
 | NC-05 | Git LFS configuration missing | M | GPT + Codex | Partially verified; direct LFS clean checked; standard filter/quota pending |
-| NC-06 | Second-hand test evidence | M | Codex + owner | Partially corrected; XML/logs shared, images local |
+| NC-06 | Second-hand test evidence | M | Codex + owner | Partial: C1 public XML/CSV/GIF strips; raw originals and baseline hit frames local; physical pending |
 | NC-07a | Speaker L/R visual cue | L | Codex | Pending verification; implemented in 0.0.2, human check pending |
 | NC-07b | Quiet test tones | L | Codex | Pending verification; implemented in 0.0.2, human check pending |
 | NC-07c | Index omits Tests/Tools | L | GPT | Pending Verification; index updated |
@@ -56,7 +56,7 @@ NC-01 local ignore probes passed, full checkout recheck pending. NC-03 clean imp
 
 | ID | Finding | Severity | Responsible | Status |
 |---|---|---|---|---|
-| NC-13 | Owner-observed missed marker visual cutoff | M | Codex | Open |
+| NC-13 | Owner-observed missed marker visual cutoff | M | Codex | Implemented; public red/green XML reviewed; physical acceptance and commit variance disposition pending |
 | NC-14 | Frame-polled timing and device latency | M | Codex | Open |
 | NC-15 | Terminal timer continues referencing DSP | L | Codex | Open |
 | NC-16 | Missing audio asset handling | M | Codex | Open |
@@ -73,7 +73,7 @@ NC-01 local ignore probes passed, full checkout recheck pending. NC-03 clean imp
 |---|---|---|---|---|
 | NC-19 | Non-independent engineering assessments | L | GPT | Labels corrected in retrospective; review pending |
 | NC-20 | Repository visibility | L | Owner | Public, by owner direction, 2026-12-15 13:28 EST; no longer returning to private. AO-001; closure pending |
-| NC-21 | Preapproved acceptance criteria | L | GPT + owner | Framework approved before C1; execution evidence pending |
+| NC-21 | Preapproved acceptance criteria | L | GPT + owner | C1 execution evidence supplied; exact two-commit variance pending owner/Claude disposition; presentation criteria pending |
 
 25 findings, zero certified closures. NC-13 C1 only authorized. NC-03 retry once during stability patch; if blocked, no external distribution or reproducibility claim. NC-02 audit deferred from engineering; NC-12 deferred. [Checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md). [Verification index](docs/reviews/CAR_VERIFICATION_INDEX.md).
 
@@ -95,3 +95,7 @@ Claude reviewed pasted ENG-021-C1, not private repository or runtime. Conditiona
 
 ## AO-001 — standing visibility
 AO-001: Public, by owner direction, 2026-12-15 13:28 EST; no longer returning to private. Owner alone may authorize a future visibility change. Claude remains read-only advisory; public readability grants no write or merge authority. GPT observed API private=false at main 067cb496379bd335f2e909ee4225c3a4b260bb5d. NC-20 and NC-23 remain open pending owner closure. Historical private observations are retained as dated evidence, not current policy. See [AO-001](docs/reviews/AO-001_REPOSITORY_VISIBILITY_2026-12-15.md). No change to counts or MDI.
+
+## C1 implementation checkpoint — 2026-12-15
+PRs 28–30 merged at 8dcf6332c425b0aa049cab2353e3a575a474aa8a; fix-only engineering artifact derived from 0.0.2, not 0.0.3. Public XML confirms 3 intended red failures on repaired unfixed baseline and 13 distinct green passes (6 EditMode, 7 PlayMode; 9 existing + 4 new). First test commit failed compilation; extra test-only repair violated exact commit requirement; disposition pending. GPT source/evidence review, not runtime validation: [GPT evidence review](docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md). [C1 evidence](Tests/Code%20Tests/ENG-021-C1/README.md). Owner physical playtest and G0 pending, standalone launch not verified. Presentation, C2/C3 and ENG-003 remain held. MDI 0.2% unchanged.
+NC-03 remains blocked for independent clean import; NC-05 LFS payload/quota/filter verification pending; NC-14–18 open (terminal timer deliberately unchanged; Console warnings reported). NC-19 evidence labels retained. NC-01 fresh-clone ignore output pending. 27 findings, 2 accepted closures, 25 open; no new closure. Public archive pointer verified only.
