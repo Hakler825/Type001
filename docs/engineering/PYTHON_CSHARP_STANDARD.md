@@ -6,3 +6,7 @@ See [PY-INT-001](../../Tests/AI%20Tests/PY-INT-001.md) for reported evidence and
 
 ## Administrative amendments
 Record interpreter origin, executable SHA-256, path, version and interpreter used per step. Independently verify artifact hashes with non-Python tooling. Unity/C# alone must suffice for C1 acceptance. See [C1 work order](../implementation/ENG-021-C1.md) for presentation and diagnostic restrictions.
+
+## C1 checkpoint — 2026-12-15
+Merged fix-only implementation; 13 distinct automated passes in public XML, first-commit compilation variance pending review. Owner physical playtest and G0 pending; standalone launch not verified. No 0.0.3, presentation, C2/C3 or ENG-003 authorization. [C1 review](../../docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md); [C1 evidence](../../Tests/Code%20Tests/ENG-021-C1/README.md). MDI 0.2% unchanged.
+Codex reports successful C1 offline audit and packaging with CPython 3.12.10 from the uv-managed PY-INT-001 environment, interpreter SHA256 f41189ee84825ffeea37fcea2dd7d3004fafa86458ce4f1243a4be59dc611907. Independent PowerShell artifact hash comparison reported. Private interpreter path retained locally; Python remains optional for C# acceptance. No new runtime dependency.
