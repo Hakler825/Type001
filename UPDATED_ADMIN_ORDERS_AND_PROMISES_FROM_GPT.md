@@ -58,3 +58,6 @@ Baseline 99839aeff3d4b7b2b31926abd74c235573c7ed49. Claude could not inspect priv
 ## Dispatch clearance — 2026-12-15
 Claude reported exact-file comparison of merged PR #21 work order blob 4b42d34 and cleared Revision 2 for dispatch (document review only; no runtime validation). Owner directs two non-blocking corrections without further administrative review. Read-only accessor and regression test must be committed before the fix, on otherwise unfixed code; record the red run before implementing the correction. Codex availability pending.
 No new closure, runtime test, scope or MDI change.
+
+## C1 presentation and Python administrative review — 2026-12-15
+Claude text review of PR23/24 reported conditional clearance for expanded scope; eight named conditions P-1–4, Y-1–3, S-1 addressed in work order and language standard. Owner selects two executables, HIT/MISS labels and 150 ms, explicitly leaves T021-14–17 pending. Expanded dispatch held pending approval and exact-file review. Local Python evidence and network confirmation outstanding. No runtime validation or metric changes.
