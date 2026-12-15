@@ -22,7 +22,23 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only source is merged, physical acceptance pending. No 0.0.3 build.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only source is merged; physical playtest evidence now received, formal acceptance pending. No 0.0.3 build.
+
+## Latest engineering progress — 2026-12-15
+
+| Checkpoint | Status |
+|---|---|
+| 0.0.2 original | Functional baseline |
+| C1 miss-meter correction | Implemented, merged; observed in owner gameplay |
+| Automated tests | 13/13 distinct passes (9 existing + 4 new) |
+| Physical playtest | Completed, partial evidence; formal G0 pending |
+| Audio | Owner confirms game sound worked; recording not suitable for listening assessment |
+| Procedural variance | GPT/Claude recommend acceptance; owner decision pending |
+| Presentation / Stage P | Proposed next work, held |
+| C2 / C3 / S lane | Not authorized |
+| 0.0.3 | Not reached |
+
+[Owner playtest record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Next Codex testing plan](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md)
 
 ## Development completion
 
@@ -69,7 +85,10 @@ Claude leads administration and advises; GPT must address substantive findings w
 [Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) records Claude rulings, GPT commitments, owner decisions and open obligations. AO-001 establishes standing public visibility; GPT observed repository API private=false at main 067cb496379bd335f2e909ee4225c3a4b260bb5d. Claude read-only policy remains; credential permissions unverified. C1 fix-only implementation merged; owner acceptance pending; presentation commit held.
 
 ## C1 implementation checkpoint — 2026-12-15
-PRs 28–30 merged at 8dcf6332c425b0aa049cab2353e3a575a474aa8a; fix-only engineering artifact derived from 0.0.2, not 0.0.3. Public XML confirms 3 intended red failures on repaired unfixed baseline and 13 distinct green passes (6 EditMode, 7 PlayMode; 9 existing + 4 new). First test commit failed compilation; extra test-only repair violated exact commit requirement; disposition pending. GPT source/evidence review, not runtime validation: [GPT evidence review](docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md). [C1 evidence](Tests/Code%20Tests/ENG-021-C1/README.md). Owner physical playtest and G0 pending, standalone launch not verified. Presentation, C2/C3 and ENG-003 remain held. MDI 0.2% unchanged.
+PRs 28–30 merged at 8dcf6332c425b0aa049cab2353e3a575a474aa8a; fix-only engineering artifact derived from 0.0.2, not 0.0.3. Public XML confirms 3 intended red failures on repaired unfixed baseline and 13 distinct green passes (6 EditMode, 7 PlayMode; 9 existing + 4 new). First test commit failed compilation; extra test-only repair violated exact commit requirement; disposition pending. GPT source/evidence review, not runtime validation: [GPT evidence review](docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md). [C1 evidence](Tests/Code%20Tests/ENG-021-C1/README.md). Owner physical playtest evidence received; formal acceptance and G0 pending, standalone launch not verified. Presentation, C2/C3 and ENG-003 remain held. MDI 0.2% unchanged.
 
 ## ACPR-003 administrative reconciliation — 2026-12-15
 [ACPR-003 Claude review and GPT response](CLAUDE_ADMIN_REVIEW_ACPR-003_C1_EVIDENCE_2026-12-15.md). Claude recommends accepting the test-only repair variance; GPT agrees, owner decision pending. No history rewrite. Physical acceptance and G0 pending. Three red cases are not three independent runs; optional repeat and standalone frame-rate remeasurement require separate authorization and do not block physical testing. No closure or MDI change; no new engineering GO.
+
+## Owner playtest update — 2026-12-15
+Owner physical gameplay completed; sampled recording supports ordinary miss full traversal, terminal edge before defeat feedback, observed scoring, draw, retry and options. Owner confirms in-game audio worked; the shared recording did not capture sound for listening assessment. Do not infer an audio defect or subjective audio/channel quality from it. Normal Escape reported working; terminal Escape, late/held/repeated physical input, isolated hit traversal, actual game FPS and exact executable/Editor identity remain unconfirmed. GPT and Claude recommend functional NC-13 and variance acceptance; owner formal decisions/G0 pending. Video remains private. [Owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md). [Next test plan — proposed](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md). No presentation/C2/C3/ENG-003 GO or MDI change.
