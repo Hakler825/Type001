@@ -8,24 +8,17 @@ Companion: [Lore ideas](LORE_IDEAS.md). Current foundation: [Unified Foundation 
 
 This file collects concepts that support the setting or possible game design without constituting the actual story: magic, occupations, races, optional locations, housing, economic pressure, chapter structure, customization and production scope.
 
-Source and status matter. Owner directions are preserved as directions; tentative owner suggestions and ChatGPT proposals remain identified. Example prices, named places and rough counts are not validated balance or committed content. A place can remain background lore, a reference or an abandoned idea without becoming a playable location.
+Source and status matter. Owner directions are preserved as directions; tentative owner suggestions and ChatGPT proposals remain identified. Example prices, named places and rough counts are not validated balance or committed content. No city is confirmed. Every selected zone should be used in events; exploratory place names are not selected zones.
 
-A request to publish these notes is not blanket approval of the whole brainstorm. Existing binding decisions remain in force; implementation beyond the already authorized front-end increment requires its own authorization.
+Tier A means owner-dictated direction; Tier B means explicit approval; Tier C means unapproved proposals. In the remaining sections, owner directions are Tier A, owner suggestions are tentative Tier C unless explicitly approved, and all GPT/Claude proposals are Tier C. Existing binding foundation rules are Tier B. Publication is not blanket approval. Build 0.0.1 is discontinued; replacement scope requires authorization.
 
 ## 2. Music technology and scarcity
 
-| Source | Idea | Status / unresolved point |
-| --- | --- | --- |
-| Owner | A laptop or basic sound machine may be rare, expensive or primarily available to rich and established artists | Working scarcity direction; exact access model open |
-| ChatGPT | Ordinary screens and computers are common; freely programmable creation/performance equipment is restricted | Candidate resolution of the tension between ubiquitous automation and rare music tools |
-| ChatGPT | Most citizens use locked terminals for benefits, shopping, communication and approved entertainment | Proposed setting detail |
-| ChatGPT | Established artists have reliable equipment and support; street creators repair obsolete or secondhand devices | Proposed production/access distinction |
-| Owner | The rough setup begins when the player gains access to technology and starts street shows | Broad premise; device origin and acquisition scene are not authored |
-| ChatGPT | A starter machine can be ordinary equipment with a difficult history, rather than a legendary artifact | Candidate; no specific protagonist origin selected |
+**Tier A — Owner direction:** electronic creation only, no physical instruments or vocals for music; equipment primarily for the rich. The protagonist finds an intact discarded laptop and begins creating tracks after collecting scrap. Equipment direction: pickup, amp, CPU, GPU, sound card and proper power outlet. No device locks or laptop restrictions were dictated.
 
-The basic legal path must be reachable. If every usable device and every street show is automatically illegal, the proposed career becomes a different game about permanent evasion. Device scarcity must also respect fixed progression access and cannot introduce a random vital-tool deadlock.
+**Tier B — Approved constraints:** viable legal progression and fixed critical-tool access; see foundation. No new equipment scoring or power mechanics approved.
 
-Technical instrument voices and recorded human singing are different concepts. The existing editor vocabulary does not itself settle the proposed vocal ban. Resolve sung samples, chants, legacy recordings and choir-like synth material explicitly before choosing content restrictions.
+**Tier C — Unapproved proposals:** GPT's locked terminals, restricted programmable equipment and ordinary-screen prevalence are withdrawn from active assumptions. Claude's previous-owner mystery, compute grouping and housing-power proposal remain candidates. Exact synthesized non-vocal content boundaries remain open.
 
 ## 3. Why magic does not remove scarcity
 
@@ -85,7 +78,7 @@ Named places in this section are concept material. None is automatically a requi
 
 If the Holy City idea is retained, ChatGPT suggested that some religious authorities might endorse presidential exemptions while others preserve forbidden traditions. This is a possible institutional tension, not an authored faction or NPC roster.
 
-Final names, accessibility, architecture, location count, home interiors and asset budgets remain open. Referencing a place does not require building it.
+Final names, accessibility, architecture, location count, home interiors and asset budgets remain open. Referencing a candidate place does not select it; every selected zone must be used in events.
 
 ## 7. Basic income, work and survival
 
@@ -93,7 +86,7 @@ Owner direction: basic income is rigged below a livable amount. Most employment 
 
 Existing design includes legal job activity. The brainstorm should therefore distinguish most employment disappearing from every legal job disappearing. Low-paid maintenance, service work, care work and repairs were possible examples, not a chosen job catalogue.
 
-Owner's rough starting loop: acquire music technology, perform on the street and earn a little more, eventually covering food and much of the rent while remaining under pressure.
+Tier A — Owner's rough starting loop: collect scrap with a helper, gradually pay rent and eat, discover an intact discarded laptop, begin creating tracks and perform on the street for slightly better income. All monetary figures remain illustrative.
 
 ChatGPT cautioned that there must be credible survival for much of the population through odd jobs, shared households, assistance or debt. A viable intended legal progression route remains a requirement. Music, fictionally criminal work and other income paths still need a paper economy before prices or time costs are treated as balanced.
 
@@ -150,7 +143,7 @@ ChatGPT suggested five broad pressures: surviving, becoming known, entering inst
 
 Chapter count does not by itself settle the number of legends, checkpoints, housing tiers, locations or endings. The existing six narrative stages in the foundation are structural phases, not necessarily six separate chapters; a five-chapter plan could group them. Resolve the mapping with Brandon's actual story.
 
-Keep protagonist identity, inciting incident, personal motives, cast and ending content open.
+The opening premise is recorded in Lore ideas; detailed identity, motives, cast and ending content remain open.
 
 ## 12. Character-creation scale and NPC authorship
 
@@ -167,7 +160,7 @@ Owner direction: NPCs still need individual design; automatically filling the en
 ## 13. Scope, implementation and review obligations
 
 - These notes do not authorize a magic combat system, a new score stat, unrestricted species bodies, every mentioned location or a larger production budget.
-- Current implemented work remains the Unity 6.7 LTS startup/menu prototype. The Creation Command entry is inactive; music/career systems are not implemented by these documents.
+- Build 0.0.1 is discontinued and unvalidated. Unity 6.7 LTS remains the initial engine; music/career systems are not implemented by these documents.
 - Preserve the 99-point ceiling, final victory/defeat endings, exact severe rollback, fixed critical progression and sharing-last direction.
 - Keep normal career-derived creation content separate from the later fully unlocked developer test mode.
 - No gameplay, audio, economy, asset or narrative-route test is claimed here. The latest owner-approved scores are Narrative Development 2/100 and Worldbuilding & Lore 1/100; no completion certification.

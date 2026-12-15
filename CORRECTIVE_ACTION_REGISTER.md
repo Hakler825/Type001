@@ -14,13 +14,16 @@ Approved by owner 2026-12-15. Source: [Claude advisory response](CLAUDE_RESPONSE
 | NC-07c | Index omits Tests/Tools | L | GPT | Pending Verification; index updated |
 | NC-07d | Stale archive reference | L | GPT | Pending Verification; historical reference corrected |
 | NC-07e | Duplicate packages | L | GPT | Open; mark superseded, preserve history |
-| NC-08 | Lore attribution | H | GPT | Open; owner-dictated/approved/proposed tiers |
-| NC-09 | Invented device restrictions | H | GPT | Open; remove from active canon |
-| NC-10 | Unapproved timeline | M | GPT | Open; mark proposals or remove |
-| NC-11 | Scrap terminology | L | GPT | Open; correct active text |
+| NC-08 | Lore attribution | H | GPT || Pending Verification; owner-dictated/approved/proposed tiers |
+| NC-09 | Invented device restrictions | H | GPT || Pending Verification; remove from active canon |
+| NC-10 | Unapproved timeline | M | GPT || Pending Verification; mark proposals or remove |
+| NC-11 | Scrap terminology | L | GPT || Pending Verification; correct active text |
 | NC-12 | Gear scoring | M | Owner + GPT | Decision pending; compare options |
 
 Closure requires actual evidence, date, verifier and owner acceptance where scope or binding decisions change. Do not close an item merely because a proposal exists. No MDI change. Build 0.0.1 discontinued by owner; no claim of failure or runtime acceptance.
 
 ## Correction history — 2026-12-15
 GPT prepared NC-01, NC-02, NC-05, NC-07c and NC-07d changes in the first corrective PR. No local Git or Unity tests executed. LFS rules apply forward only; existing blobs are not migrated. `.asset` omitted from forced text rules because binary Unity assets are possible. Verify LFS quota and local tracking before adding binaries. GDD retained in full; broader duplication audit remains open. Claude review and owner merge pending. Retain all entries and record dated evidence, verifier and resolution on closure; reopen when necessary.
+
+## Correction history — batch 2, 2026-12-15
+PR #11 merge confirmed at b5aa16be673f2667605e0ca0a98c09e91f3303a2. GPT revised both lore files against Claude's owner-correction record: explicit tiers, withdrawn device-lock assumptions and dates, scrap opening, equipment direction, no voices, selected-zone use and president/villain distinction. NC-08–11 pending owner/Claude verification; no new canon or MDI credit. Prior brainstorm preserved at the pre-change commit. NC-12 remains open. No local tests needed for prose; no claim of broader repository consistency audit.
