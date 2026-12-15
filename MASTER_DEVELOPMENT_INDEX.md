@@ -3,7 +3,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 
 | Metric | Baseline |
 |---|---:|
-| Total Project Completion | Pending category weights (previous baseline 0/100) |
+| Total Project Completion | 0.2/100) |
 | Conceptual Foundation Maturity | 60/100 |
 | Certified complete systems | 0/26 |
 
@@ -14,7 +14,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 | MDI-1-1 | Narrative Development | 2/100 |
 | MDI-1-2 | Worldbuilding & Lore | 1/100 |
 | MDI-1-3 | Branching Narrative & Outcome Architecture | 0/100 |
-| MDI-1-4 | Game Design & Systems Architecture | 0/100 |
+| MDI-1-4 | Game Design & Systems Architecture | 1/100 |
 
 ## Musical Systems — 30% overall weight
 
@@ -23,7 +23,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 | MDI-2-1 | Music Composition & Production Engine | 0/100 |
 | MDI-2-2 | Musical Performance Systems | 0/100 |
 | MDI-2-3 | Audience & Venue Intelligence | 0/100 |
-| MDI-2-4 | Competitive Encounters & Legend Systems | 0/100 |
+| MDI-2-4 | Competitive Encounters & Legend Systems | 2/100 |
 | MDI-2-5 | Original Soundtrack & Ambient Audio | 0/100 |
 | MDI-2-6 | Music Export & Sharing Systems | 0/100 |
 
@@ -51,7 +51,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 
 | ID | Category | Completion |
 |---|---|---:|
-| MDI-5-1 | Technical Infrastructure | 0/100 |
+| MDI-5-1 | Technical Infrastructure | 1/100 |
 | MDI-5-2 | Data Persistence & Integrity | 0/100 |
 | MDI-5-3 | Quality Assurance & Validation | 0/100 |
 | MDI-5-4 | Performance & Optimization | 0/100 |
