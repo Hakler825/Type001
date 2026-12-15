@@ -13,7 +13,7 @@ Read this README and [AGENTS.md](AGENTS.md), then the current files and associat
 | [Lore ideas](Lore/LORE_IDEAS.md) | Owner's world-before-the-protagonist premise and clearly attributed proposed history, president and cultural conflict |
 | [Expanded ideas](Lore/EXPANDED_IDEAS.md) | Magic, mages, races, optional locations, housing/debt, five-chapter proposal, customization and production questions |
 | [Unified foundation](docs/foundation-v2/UNIFIED_FOUNDATION.md) and [decision register](docs/phase-1/DECISION_REGISTER.md) | Existing approved foundation and decision status |
-| [Review guide](REVIEW_GUIDE.md), [Claude instructions](CLAUDE.md) and [Claude advisory response](CLAUDE_RESPONSE_TO_HANDOFF_V2_2026-12-14.md) | Required intake, critical review and collaboration |
+| [Review guide](REVIEW_GUIDE.md), [Claude instructions](CLAUDE.md) and [historical Claude response](CLAUDE_RESPONSE_OLD) | Required intake, critical review and collaboration |
 | [Documentation index](docs/phase-1/DOCUMENTATION_INDEX.json) | Machine-readable discovery of current files, working ideas, builds and historical sources |
 
 Follow links and indexes to the current documents, source files and associated images, build notes, manifests and import packages relevant to the review. Inspect attachments in an appropriate format; report unavailable or uninspected material rather than guessing or claiming a complete review.
@@ -61,3 +61,6 @@ Claude leads administration and advises; GPT must address substantive findings w
 
 ## Build 0.0.2 checkpoint — 2026-12-15
 [Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
+
+## Administrative authorization — 2026-12-15
+[approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md): C1 only authorized; owner physical acceptance before C2; C3 and 0.0.3 require further authorization. Four reward configurations approved for future experimentation only. Repository private as verified at intake; visibility unchanged. Claude branch/PR write access authorized in principle; actual access must be provisioned separately; owner merges. MDI unchanged.
