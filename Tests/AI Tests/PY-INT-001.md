@@ -1,0 +1,15 @@
+# PY-INT-001 — Python integration test (2026-12-15)
+Classification: infrastructure test only; not a game build, release or milestone.
+Owner PowerShell mock: 8/8 reported passed, Python 3.12.10, uv 0.13.15, venv, JSON roundtrip, 50→55→45, synthetic XML and independent checksum. JSON SHA-256 161c4d9b45a9045f1e315e70f9f0d33cf0e24b089327d6143759b71e7361e834.
+Codex report supplied by owner: disposable Type001_MCP_Test, Unity 6000.7.0f1, native MCP connected, Windows x64.
+| Test | Implementer-reported result |
+|---|---|
+| PY-09 | PASS direct Python, imports, exit 0 |
+| PY-10 | PASS local venv, exit 0 |
+| PY-11 | PASS bidirectional JSON, malformed rejected |
+| PY-12 | PASS actual XML, EditMode 4/4, PlayMode 2/2, no skips |
+| PY-13 | PASS 212 distribution files, corruption detected |
+Reported test executable archive 44.23 MB, launch successful, zero compilation errors/warnings; two initial analyzer warnings, final Console query zero errors/warnings. Demonstration 128 BPM, 90 seconds, 12 drops, ±150 ms, 50→55→45 and colour indicators. Four existing scene hashes and settings unchanged; production, GitHub, global Python and security untouched, per Codex.
+Local evidence root: C:\Users\BBurd\Type001_MCP_Test\PY-INT-001\. REPORT.md, PY-INT-001-Evidence.zip (78 entries), PY-INT-001-Windows.zip, manifest.json, SHA256SUMS.txt, evidence/summary.json, evidence/game.png, evidence/standalone.jpg, exchange/. Scene Assets/PY_INT_001/PY_INT_001.unity.
+Microsoft Store alias inaccessible to Codex sandbox; project-local CPython and exact-path launcher reportedly worked including offline uv. Optional uv version-link restricted. Exact installation commands and interpreter path not supplied; obtain from local REPORT.md before reproducing. No security changes.
+GPT reviewed submitted report only; source, XML, hashes and screenshots not independently inspected. Owner physical acceptance pending. No game release entry, production change, CAR closure or MDI credit. C1 not started by this test.

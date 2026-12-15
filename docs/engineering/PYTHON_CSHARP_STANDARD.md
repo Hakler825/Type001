@@ -1,0 +1,5 @@
+# Python and C# engineering standard
+Owner directs use of both languages. C# for Unity runtime, real-time audio, input, scoring and UI; Python for offline music research, analysis, rhythm data, simulations, asset processing, test XML, manifests and evidence. No arbitrary language quotas, embedded Python runtime or new production dependency authorized.
+Use versioned file-based JSON contracts, validate malformed input, isolate environments, record exact interpreter path/version and reproducible setup commands. Prefer standard library and offline operation when feasible. Do not commit interpreters, virtual environments, caches or large test archives. Never weaken security to resolve sandbox restrictions.
+Before C1, reproduce direct Python execution in the actual engineering workspace, using the exact-path approach from PY-INT-001 if necessary. Record commands, versions and exit codes; if blocked, report and stop before Python-dependent work. Do not claim disposable-project success establishes production-workspace access.
+See [PY-INT-001](../../Tests/AI%20Tests/PY-INT-001.md) for reported evidence and limitations.
