@@ -5,7 +5,7 @@ These files preserve the standalone v1.0 handoff created on 2026-12-14. They are
 | File | Purpose |
 | --- | --- |
 | [Type001_Phase1_Foundation_v1.md](Type001_Phase1_Foundation_v1.md) | Full consolidated original foundation draft |
-| [Type001_Phase1_Repository_Package_v1.zip](Type001_Phase1_Repository_Package_v1.zip) | Original eight-document package plus SHA-256 manifest |
-| [Type001_Chat_Handoff.txt](Type001_Chat_Handoff.txt) | Plain-text handoff suitable for pasting into another chat |
+| [Type001_Phase1_Repository_Package_v1.zip](../../../history/foundation-v1/Type001_Phase1_Repository_Package_v1.zip) | Original eight-document package plus SHA-256 manifest |
+| [Type001_Chat_Handoff.txt](../../../history/foundation-v1/docs/phase-1/CHAT_HANDOFF.md) | Plain-text handoff suitable for pasting into another chat |
 
 For current decisions and edits, use [the document index](../README.md), [decision register](../DECISION_REGISTER.md) and [GDD](../GAME_DESIGN_DOCUMENT.md). The [historical interview record](../history/Type001_Phase1_Working_Record.md) is also preserved, with its own superseded sections clearly labelled.
