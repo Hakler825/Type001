@@ -22,7 +22,7 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. Replacement scope pending; no active playable baseline.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the current functional prototype; acceptance pending.
 
 ## Development completion
 
@@ -46,3 +46,6 @@ Owner clarification (2026-12-14): all housing and economic numbers were random i
 
 ## Owner direction — 2026-12-15
 Claude leads administration and advises; GPT must address substantive findings with evidence and escalate unresolved decisions to the owner. Handoffs are temporary communication, not canonical records; remove after receipt while retaining lasting decisions in permanent documents. The [Corrective Action Register](CORRECTIVE_ACTION_REGISTER.md) is approved. Retain a comprehensive living GDD, consolidate duplicate material and resolve conflicts. Build 0.0.1 is discontinued, superseded and unvalidated; preserve historical evidence, not as an active baseline. Owner wants Codex to begin practical Unity work; replacement basic build scope and acceptance criteria must be defined before execution. Unity remains the initial engine, not irreversible. No new game mechanics or MDI credit authorized by this record.
+
+## Build 0.0.2 checkpoint — 2026-12-15
+[Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.

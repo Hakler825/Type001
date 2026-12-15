@@ -5,12 +5,12 @@ Approved by owner 2026-12-15. Source: [Claude advisory response](CLAUDE_RESPONSE
 |---|---|---|---|---|
 | NC-01 | Build archive ignored | M | GPT | Pending Verification; scoped ignore rules |
 | NC-02 | GDD drift | M | GPT | In Progress; known debt and engine drift corrected; wider deduplication pending |
-| NC-03 | No reproducible Unity project | H | Codex + owner | Open; replacement basic project, pinned settings/packages, clean import |
-| NC-04 | Legacy test assembly references | M | Codex | Open; validate in replacement project |
-| NC-05 | Git LFS configuration missing | M | GPT + Codex | Pending Verification; forward-only attributes added; local LFS and quota checks pending |
-| NC-06 | Second-hand test evidence | M | Codex + owner | Open; readable images/logs and provenance |
-| NC-07a | Speaker L/R visual cue | L | Codex | Deferred; reassess replacement scope |
-| NC-07b | Quiet test tones | L | Codex | Deferred; reassess replacement scope |
+| NC-03 | No reproducible Unity project | H | Codex + owner | Partially corrected; full project; clean import blocked |
+| NC-04 | Legacy test assembly references | M | Codex | Pending closure review; 9 final Unity tests passed |
+| NC-05 | Git LFS configuration missing | M | GPT + Codex | Partially verified; direct LFS clean checked; standard filter/quota pending |
+| NC-06 | Second-hand test evidence | M | Codex + owner | Partially corrected; XML/logs shared, images local |
+| NC-07a | Speaker L/R visual cue | L | Codex | Pending verification; implemented in 0.0.2, human check pending |
+| NC-07b | Quiet test tones | L | Codex | Pending verification; implemented in 0.0.2, human check pending |
 | NC-07c | Index omits Tests/Tools | L | GPT | Pending Verification; index updated |
 | NC-07d | Stale archive reference | L | GPT | Pending Verification; historical reference corrected |
 | NC-07e | Duplicate packages | L | GPT | Pending Verification; both package locations marked superseded; bytes retained |
@@ -50,3 +50,20 @@ Permanent tracker; retain original findings and dated correction history. GPT re
 | NC-12 | Decision pending | Owner/GPT compare gear architecture; Claude advises |
 
 At this checkpoint, including proposed #13: nine findings pending verification, one in progress, two deferred, four outstanding (including one decision pending); zero certified resolved. Record actual verifier, date, evidence and resolution when closing. New findings receive unique IDs; reopen rather than erase. Handoffs remain temporary and may be removed after receipt; durable decisions and evidence belong in canonical records. No MDI change.
+
+## 0.0.2 evidence checkpoint
+NC-01 local ignore probes passed, full checkout recheck pending. NC-03 clean import blocked. NC-04 final XML pass. NC-05 direct clean only. NC-06 local images remain unavailable. NC-07a/b digital evidence supplied; physical acceptance pending. NC-02 wider audit and NC-12 decision open. New findings:
+
+| ID | Finding | Severity | Responsible | Status |
+|---|---|---|---|---|
+| NC-13 | Owner-observed missed marker visual cutoff | M | Codex | Open |
+| NC-14 | Frame-polled timing and device latency | M | Codex | Open |
+| NC-15 | Terminal timer continues referencing DSP | L | Codex | Open |
+| NC-16 | Missing audio asset handling | M | Codex | Open |
+| NC-17 | Template product identity | L | Codex | Open |
+| NC-18 | Final Console unavailable | L | Codex | Open |
+
+22 findings total, zero certified closed. Persistent blue target included in NC-13. No new tests or MDI credit.
+
+## Build 0.0.2 checkpoint — 2026-12-15
+[Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.

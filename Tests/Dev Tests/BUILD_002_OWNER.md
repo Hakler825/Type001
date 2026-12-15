@@ -1,0 +1,2 @@
+# Owner playtest — 0.0.2
+2026-12-15, Brandon, firsthand chat report. Hardware, executable hash, number of rounds and audio device unspecified. Missed A input causes the timing bar to cut off around the middle instead of sliding past the target to the end. Expected: complete the missed traversal. Owner proposes separate beat tapping lane, A retained for drops, initially S; D and later F candidates. Example: 25 successful taps could halve a missed-drop penalty. Not finalized balance. No other human acceptance inferred.

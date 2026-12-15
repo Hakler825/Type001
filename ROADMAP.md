@@ -8,3 +8,6 @@ Owner clarification (2026-12-14): all housing and economic numbers were random i
 
 ## Owner direction — 2026-12-15
 See [current owner direction and collaboration policy](README.md#owner-direction--2026-12-15) and the [CAR](CORRECTIVE_ACTION_REGISTER.md).
+
+## Build 0.0.2 checkpoint — 2026-12-15
+[Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
