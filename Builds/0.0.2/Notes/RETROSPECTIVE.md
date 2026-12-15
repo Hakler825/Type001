@@ -12,3 +12,6 @@ Retain first functional prototype, not production acceptance. Strong separation 
 
 ## Owner and next direction
 [Firsthand report](../../../Tests/Dev%20Tests/BUILD_002_OWNER.md). Preserve A, finish visual traversal on miss, explore separate S lane between drops; D/F later, 25 taps/half penalty tentative. [0.0.3 proposal](../../../docs/implementation/BATTLE_003_PROPOSAL.md). Codex recommends clean import on licensed host, listening/playability on speakers/headphones, drop timing, track recognition and missed-window effect before balance changes. GPT supports single lane after visual fix. Human acceptance, physical timing/audio, shared images, LFS quota/filter and Claude review remain open. Proposed MDI 10 each Musical Performance, Competitive Encounters, Technical Infrastructure, Data Persistence, QA, UI/UX, Release Readiness; no owner approval recorded, no score changes. Concept 60, narrative 2, lore 1 unchanged. No milestone beyond M0 certified. GPT did not execute runtime or hear audio.
+
+## Administrative clarification (NC-19)
+17/18 is implementer-reported, non-independent checklist evidence; 8.2/10 is GPT's non-independent subjective assessment. Neither is a project progress or independent quality signal. Owner MDI 0.2% supersedes proposed increases. Source explanation of NC-13 remains a hypothesis until reproduced.

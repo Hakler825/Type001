@@ -1,5 +1,5 @@
 # Corrective Action Register (CAR)
-Approved by owner 2026-12-15. Source: [Claude advisory response](CLAUDE_RESPONSE_TO_HANDOFF_V2_2026-12-14.md). Claude administers and advises; GPT coordinates corrective work; Codex executes scoped local technical work; owner resolves binding decisions and accepts results. Findings below are reported, not independently verified or fixed by this register. Severity follows Claude's review.
+Approved by owner 2026-12-15. Source: [historical Claude response](CLAUDE_RESPONSE_OLD). Claude administers and advises; GPT coordinates corrective work; Codex executes scoped local technical work; owner resolves binding decisions and accepts results. Findings below are reported, not independently verified or fixed by this register. Severity follows Claude's review.
 
 | ID | Finding | Severity | Responsible | Status / resolution direction |
 |---|---|---|---|---|
@@ -67,3 +67,12 @@ NC-01 local ignore probes passed, full checkout recheck pending. NC-03 clean imp
 
 ## Build 0.0.2 checkpoint — 2026-12-15
 [Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
+
+## Administrative rulings — 2026-12-15
+| ID | Finding | Severity | Responsible | Status |
+|---|---|---|---|---|
+| NC-19 | Non-independent engineering assessments | L | GPT | Labels corrected in retrospective; review pending |
+| NC-20 | Repository visibility | L | Owner | Owner directs unchanged; private verified via API at 9db6171ab9bdeb42c6fb7168b9802909f6ce88ec; closure pending |
+| NC-21 | Preapproved acceptance criteria | L | GPT + owner | Framework approved before C1; execution evidence pending |
+
+25 findings, zero certified closures. NC-13 C1 only authorized. NC-03 retry once during stability patch; if blocked, no external distribution or reproducibility claim. NC-02 audit deferred from engineering; NC-12 deferred. [Checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md). [Verification index](docs/reviews/CAR_VERIFICATION_INDEX.md).
