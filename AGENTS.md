@@ -21,3 +21,7 @@ Read [Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMI
 
 ## Language standard
 Read [Python and C# engineering standard](docs/engineering/PYTHON_CSHARP_STANDARD.md). PY-INT-001 is infrastructure testing only; no game milestone credit.
+
+## ACPR-003 administrative reconciliation — 2026-12-15
+[ACPR-003 Claude review and GPT response](CLAUDE_ADMIN_REVIEW_ACPR-003_C1_EVIDENCE_2026-12-15.md). Claude recommends accepting the test-only repair variance; GPT agrees, owner decision pending. No history rewrite. Physical acceptance and G0 pending. Three red cases are not three independent runs; optional repeat and standalone frame-rate remeasurement require separate authorization and do not block physical testing. No closure or MDI change; no new engineering GO.
+GPT endorses evidence-before-merge as standing engineering review practice: attach applicable red/green proof before merging the first PR of each stage and subsequent engineering PRs. Codex identifies its work in commit messages (`Authored by Codex under ENG-xxx`). Owner retains merge authority. This governance guidance does not authorize new work.
