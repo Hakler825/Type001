@@ -60,6 +60,12 @@ namespace Type001
             Text(st.Match!=null?"A   /   Buff                                         ESC   /   Main menu":
                 "W S   /   Navigate           A D   /   Adjust           ENTER   /   Select           ESC   /   Back",0,666,17,grey,1280);
         }
+        internal static float MeterX(Battle match, double time)
+        {
+            if (match.Outcome != Result.Playing) return -1;
+            float until = (float)(match.Next - time);
+            return 640 - Mathf.Clamp(until * (float)match.rules.bpm / 60 * 125, -500, 500);
+        }
         static void Fight(Stage st){
             var m=st.Match;var r=m.rules;double t=st.Audio.Time;
             int sec=Mathf.CeilToInt(Mathf.Clamp((float)(r.duration-t),0,(float)r.duration));
@@ -76,7 +82,7 @@ namespace Type001
             for(int i=0;i<=8;i++)Box(140+125*i,424,2,34,grey);
             float width=(float)(125*r.window*r.bpm/60);
             Box(640-width/2,405,width,72,blue);
-            float pos=640-Mathf.Clamp(until*(float)r.bpm/60*125,-500,500);
+            float pos=MeterX(m,t);
             Box(pos-4,395,8,92,white);
             if(t-m.LastChange<1.45)Text(m.Hit?"HIT   +"+r.reward:"MISS   -"+r.penalty,0,505,38,m.Hit?mint:pink,1280);
             else Text("Press A as the white line enters the blue zone",0,520,23,grey,1280);
