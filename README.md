@@ -22,18 +22,18 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | C1 VERIFY — T021-21 | PASS: both ZIP hashes, both DLL hashes, 426/426 files matched; presentation launch/exit (Codex-reported) |
 | C1 VERIFY — T021-23 | INSUFFICIENT EVIDENCE: simulated A/Escape, including retest; no confirmed defect |
 | Owner standalone playtest | Owner reports green hits/red misses, W/S, Enter and Escape working; exact played ZIP unconfirmed; full checklist still pending |
-| Owner-approved refinement direction | One attempt per active A drop; off-target press immediately misses; NEXT DROP removed; retain PRESS A, FINAL BARS, clock, target and feedback; tighter, flashier UI. Scope/test review pending; not implemented |
+| Owner-approved refinement direction | One attempt per active A drop; off-target press immediately misses; NEXT DROP removed; retain PRESS A only for uncommitted opportunities, FINAL BARS, clock, target and feedback; tighter, flashier UI. Scope/test review pending; not implemented |
 | F-5 variance | Owner accepts specific #41/#42 exception; evidence-before-merge rule retained |
 | G0 / administrative acceptance | Owner selects hold pending newly built, hashed and physically verified refinements; existing ZIP hash and checklist pending; never accept launcher hash alone |
 | NC-13 / NC-21 | Open; NC-13 closure deferred, NC-21 stays open |
 | Stage P | Held |
 | C2 / C3 / S lane | Not authorized; C3 separate confirmed; future A/S lane commitment independent |
-| 0.0.25 | Owner-directed intermediate prototype target: polished battle presentation and lane development direction; planning only, no build |
+| 0.0.25 | Owner-directed intermediate prototype target: polished A mechanics/UI, then independent S lane after G0 and separate authorizations; planning only, no build |
 | 0.0.3 | Not reached |
 
 [Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
 
-[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. No new Codex dispatch.
+[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. [Two-slice 0.0.25 proposal — administrative review only](docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md). No new Codex dispatch.
 
 ## Required reading for every project review
 
