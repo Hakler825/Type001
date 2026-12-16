@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-16  
 **Prepared by:** GPT for Claude (read-only Project Administrator) and Brandon (Owner)  
-**Status:** DRAFT FOR ADMINISTRATIVE REVIEW; NOT A CODEX ASSIGNMENT, GO, G0, gate waiver, release, or CAR closure.  
+**Status:** Planning document approved by Claude subject to conditions (owner-supplied review of merged PR #51); NOT A CODEX ASSIGNMENT, GO, G0, gate waiver, release, or CAR closure.  
 **Base:** `5ab169f782e971fe161f19f600a281f81a7c564a` (PR #50 merged). Refresh main and record actual base SHA at any later authorized dispatch.
 
 ## 1. Owner direction and disposition
@@ -76,3 +76,6 @@ Target: independent A/S opportunities and input state, A-only vs A+S same-build 
 Claude: review the interpretation of “both”, confirm gate-compliant sequence and proposed candidate naming treatment (O-12); confirm Q9 original options (O-10), terminal scoring/visual separation, explicit index ownership, known timing evidence classification, cue suppression, parity/new case separation, licensing and no-merge-until-evidence. Identify any additional decisions and exact-file changes needed before a Slice 1-only Codex order. If necessary, seek explicit owner decision on whether existing gate order should be changed; do not infer waiver from version target. Owner retains final separate dispatch.
 
 Open: owner Q6 exact prior hash, checklist/G0 on new candidate; NC-13/21, NC-03 clean import, NC-05 quota, PY-INT-001 path, C2 same-update ordering/long stalls, previous 144 FPS observation, ENG-003 reconciliation. C3 separation decided; execution pending. MDI remains 0.2%. No engineering test, CAR closure, G0 or release undertaken.
+
+## Administrative disposition after PR #51 (2026-12-16)
+Owner explicitly confirms S1 gets its own G0 before any S work starts. Claude's gate-compliant planning ruling stands; no implementation authority. The [S1 exact-file review candidate](ENG-025-S1_CODEX_ASSIGNMENT.md) and [owner checklist](ENG-025-S1_OWNER_CHECKLIST.md) contain proposed exact constants, allowed/prohibited changes, code-drawn HUD only, evidence-before-merge and acceptance protocol. S2 hard-gate proposal is explicitly G0 + C2 T021-05/06/07/10 with regression T021-09 + ENG-003 reconciliation and separate GO. Claude's view C3 not required remains pending the exact S2 proposal ruling; maintain all currently binding prerequisite requirements until owner decision. No S dispatch or gate waiver.
