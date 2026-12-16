@@ -24,7 +24,7 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only source merged; functional correction accepted by owner; G0 and artifact identity pending. No 0.0.3 build.
 
-## Latest engineering progress — 2026-12-15
+## Latest engineering progress — 2026-12-16
 
 | Checkpoint | Status |
 |---|---|
@@ -34,11 +34,14 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | Physical playtest | Completed; NC-13 functional acceptance granted; G0 pending |
 | Audio | Owner confirms game sound worked; recording not used as audio acceptance evidence |
 | Procedural variance | Owner accepted |
-| Presentation / Stage P | T021-14–20 approved; Revision 2 adopted, separate dispatch pending; Stage P held |
+| C1 presentation | Source and evidence merged (#41/#42); Claude accepts engineering evidence only; owner physical playtest pending |
+| Presentation automated tests | 9 new cases passed in each of 3 same-session runs; 13 existing cases passed (22 distinct final cases) |
+| Standalone keyboard / G0 | INSUFFICIENT EVIDENCE for keyboard; G0 pending verified presentation ZIP SHA-256, never launcher alone |
+| Stage P | Held |
 | C2 / C3 / S lane | Not authorized |
 | 0.0.3 | Not reached |
 
-[Owner playtest record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Next Codex testing plan](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md)
+[Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md)
 
 ## Development completion
 
