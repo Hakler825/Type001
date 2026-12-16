@@ -21,9 +21,21 @@ namespace Type001.Tests
 #endif
         const string Folder = "TestResults/ENG025/A/";
 
+        readonly System.Diagnostics.Stopwatch runTime = new System.Diagnostics.Stopwatch();
+        int remainingFrames;
+
+        bool Waiting(bool condition, [System.Runtime.CompilerServices.CallerLineNumber] int line = 0)
+        {
+            if (condition && (--remainingFrames < 0 || runTime.Elapsed.TotalSeconds > 115))
+                Assert.Fail($"PlayMode wait exceeded the case budget at line {line}");
+            return condition;
+        }
+
         [SetUp]
         public void Setup()
         {
+            runTime.Restart();
+            remainingFrames = 60000;
             originalRate = Application.targetFrameRate;
             originalSync = QualitySettings.vSyncCount;
             background = Application.runInBackground;
@@ -113,7 +125,7 @@ namespace Type001.Tests
             var m = st.Match;
             string tag = (hit ? "hit" : "early") + fps;
             var trace = Trace();
-            while (st.Audio.Time < (hit ? 7.45 : 5.8)) yield return null;
+            while (Waiting(st.Audio.Time < (hit ? 7.45 : 5.8))) yield return null;
             float x = st.MeterX;
             double press = st.Audio.Time;
             Input(Key.A);
@@ -131,7 +143,7 @@ namespace Type001.Tests
             double start = Time.unscaledTimeAsDouble, prev = start, off = -1, label = -1;
             int first = Time.frameCount;
             bool edge = false, reset = false;
-            while (st.Audio.Time < 9.65)
+            while (Waiting(st.Audio.Time < 9.65))
             {
                 Sample(trace,st);
                 double now = Time.unscaledTimeAsDouble;
@@ -179,7 +191,7 @@ namespace Type001.Tests
             bool clear = false, edge = false, sawOpen = false, final = false;
             float previous = 140;
             double last = -1;
-            while (m.Outcome == Result.Playing)
+            while (Waiting(m.Outcome == Result.Playing))
             {
                 double t = st.Audio.Time;
                 if (clear) { Input(); clear = false; }
@@ -246,11 +258,11 @@ namespace Type001.Tests
             Assert.IsTrue(st != old);
             Assert.AreEqual(2, Object.FindObjectsByType<Channel>().Length);
             for (int i=0; i<4; i++) Assert.AreEqual(options[i], st.Audio.options[i]);
-            while (st.Audio.Time < 6) yield return null;
+            while (Waiting(st.Audio.Time < 6)) yield return null;
             Assert.AreEqual(0, st.Match.Index);
             Input();
             yield return null;
-            while (st.Audio.Time < 7.45) yield return null;
+            while (Waiting(st.Audio.Time < 7.45)) yield return null;
             Input(Key.A);
             yield return null;
             Assert.AreEqual(55, st.Match.Player);
@@ -264,7 +276,7 @@ namespace Type001.Tests
             Input(Key.A);
             yield return new WaitForSecondsRealtime(1);
             st = Current;
-            while (st.Audio.Time < 6) yield return null;
+            while (Waiting(st.Audio.Time < 6)) yield return null;
             Assert.AreEqual(0, st.Match.Index);
             Assert.IsTrue(keys.aKey.isPressed);
             Input();
@@ -306,7 +318,7 @@ namespace Type001.Tests
             {
                 if (i == 4)
                 {
-                    while (st.Audio.Time < 35.625) yield return null;
+                    while (Waiting(st.Audio.Time < 35.625)) yield return null;
                     Input(Key.A);
                     yield return null;
                     Input();
@@ -314,8 +326,8 @@ namespace Type001.Tests
                     Assert.IsTrue(st.Flashing);
                     Assert.AreEqual("MISS   -10", st.ResultLabel);
                 }
-                else while (st.Audio.Time < m.Next - .3 && m.Index == i) yield return null;
-                while (m.Index == i) { Sample(log,st); yield return null; }
+                else while (Waiting(st.Audio.Time < m.Next - .3 && m.Index == i)) yield return null;
+                while (Waiting(m.Index == i)) { Sample(log,st); yield return null; }
                 Sample(log,st);
                 Assert.AreEqual(i+1,m.Index);
                 Assert.AreEqual(40-10*i,m.Player);
@@ -337,7 +349,7 @@ namespace Type001.Tests
             try
             {
                 int frame=0;
-                while (st != null && Time.unscaledTimeAsDouble < edgeAt + .4)
+                while (Waiting(st != null && Time.unscaledTimeAsDouble < edgeAt + .4))
                 {
                     Sample(log,st);
                     double now=Time.unscaledTimeAsDouble;

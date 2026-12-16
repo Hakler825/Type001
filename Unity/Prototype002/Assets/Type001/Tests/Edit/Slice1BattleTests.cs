@@ -13,8 +13,10 @@ namespace Type001.Tests
         {
             long inside = BitConverter.DoubleToInt64Bits(target);
             long outside = BitConverter.DoubleToInt64Bits(target + side);
+            int remaining = 64;
             while (Math.Abs(outside - inside) > 1)
             {
+                if (remaining-- <= 0) Assert.Fail("Edge search exceeded 64 iterations");
                 long mid = inside + (outside - inside) / 2;
                 if (open(BitConverter.Int64BitsToDouble(mid))) inside = mid;
                 else outside = mid;
