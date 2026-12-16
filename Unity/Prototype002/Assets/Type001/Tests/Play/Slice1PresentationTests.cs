@@ -99,6 +99,28 @@ namespace Type001.Tests
         }
         static StringBuilder Trace() => new StringBuilder("frame,clock,dsp,index,hit,player,outcome,resolved,x,flash\n");
 
+        // Resolved markers run on the stored traversal time. Unresolved markers
+        // and cues read the live DSP clock. Reject torn samples within this frame.
+        readonly System.Reflection.PropertyInfo MeterClock = typeof(Stage).GetProperty(
+            "MeterTime", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        readonly System.Reflection.PropertyInfo Traversal = typeof(Stage).GetProperty(
+            "Traversing", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+
+        (double time, float x, string cue, string hint, string label, bool travelling) Snapshot(Stage st)
+        {
+            bool travelling = (bool)Traversal.GetValue(st);
+            for (int attempt = 0; attempt < 8; attempt++)
+            {
+                double time = (double)MeterClock.GetValue(st);
+                float x = st.MeterX;
+                string cue = st.Cue, hint = st.IdleHint, label = st.ResultLabel;
+                // The second read only validates stability. It never drives an expectation.
+                if (travelling || time == st.Audio.Time)
+                    return (time, x, cue, hint, label, travelling);
+            }
+            throw new AssertionException("DSP changed during eight consecutive frame samples");
+        }
+
         IEnumerator Load(int fps)
         {
             Application.targetFrameRate = fps;
@@ -126,8 +148,9 @@ namespace Type001.Tests
             string tag = (hit ? "hit" : "early") + fps;
             var trace = Trace();
             while (Waiting(st.Audio.Time < (hit ? 7.45 : 5.8))) yield return null;
-            float x = st.MeterX;
-            double press = st.Audio.Time;
+            var before = Snapshot(st);
+            float x = before.x;
+            double press = before.time;
             Input(Key.A);
             yield return null;
             Input();
@@ -143,8 +166,10 @@ namespace Type001.Tests
             double start = Time.unscaledTimeAsDouble, prev = start, off = -1, label = -1;
             int first = Time.frameCount;
             bool edge = false, reset = false;
-            while (Waiting(st.Audio.Time < 9.65))
+            while (Waiting(true))
             {
+                var frame = Snapshot(st);
+                if (frame.time >= 9.65) break;
                 Sample(trace,st);
                 double now = Time.unscaledTimeAsDouble;
                 if (!st.Flashing && off < 0)
@@ -153,21 +178,21 @@ namespace Type001.Tests
                     Assert.That(off, Is.InRange(.145, .155 + now - prev));
                 }
                 if (off >= 0) Assert.IsFalse(st.Flashing);
-                if (st.ResultLabel == "" && label < 0)
+                if (frame.label == "" && label < 0)
                 {
-                    label = st.Audio.Time - m.LastChange;
+                    label = frame.time - m.LastChange;
                     Assert.That(label, Is.InRange(1.445, 1.455 + now - prev));
                 }
                 if (!edge)
                 {
-                    Assert.IsEmpty(st.IdleHint);
-                    Assert.GreaterOrEqual(st.MeterX, x);
-                    float expected = Mathf.Clamp(640 + (float)(st.Audio.Time - 7.5) * 128 / 60 * 125, 140, 1140);
-                    Assert.AreEqual(expected, st.MeterX, 1.5f);
+                    Assert.IsEmpty(frame.hint);
+                    Assert.GreaterOrEqual(frame.x, x);
+                    float expected = Mathf.Clamp(640 + (float)(frame.time - 7.5) * 128 / 60 * 125, 140, 1140);
+                    Assert.AreEqual(expected, frame.x, 1.5f);
                 }
-                else if (st.MeterX == 140) reset = true;
-                edge |= st.MeterX >= 1140;
-                x = st.MeterX;
+                else if (frame.x == 140) reset = true;
+                edge |= frame.x >= 1140;
+                x = frame.x;
                 prev = now;
                 yield return null;
             }
@@ -190,19 +215,42 @@ namespace Type001.Tests
             int pressed = -1, resets = 0, index = 0;
             bool clear = false, edge = false, sawOpen = false, final = false;
             float previous = 140;
-            double last = -1;
+            double last = -1, earlyPress = -1;
+            int checkedFrames = 0, left = 0, right = 0;
             while (Waiting(m.Outcome == Result.Playing))
             {
-                double t = st.Audio.Time;
+                var frame = Snapshot(st);
+                double t = frame.time;
+                bool open = m.Open(t);
+                if (earlyPress >= 0)
+                {
+                    Sample(log, st);
+                    File.WriteAllText(Folder + "seam-early.csv", log.ToString());
+                    Assert.AreEqual(11, m.Index, "Drop 11 must commit on the early press frame");
+                    Assert.IsFalse(m.Hit);
+                    Assert.AreEqual(90, m.Player);
+                    Assert.That(m.LastChange, Is.InRange(earlyPress, earlyPress + Time.unscaledDeltaTime + .005));
+                    Assert.Less(m.LastChange, 82.5 - m.rules.window / 2);
+                    Assert.AreEqual("MISS   -10", frame.label);
+                    Assert.IsTrue(st.Flashing);
+                    earlyPress = -1;
+                }
+                // A committed marker must finish its journey without reopening the drop.
+                bool inside = !frame.travelling && frame.x >= 600f && frame.x <= 680f;
+                if (inside != open)
+                    Assert.Fail($"Zone/Open mismatch frame={Time.frameCount} time={t:R} x={frame.x:R} index={m.Index} open={open}");
+                checkedFrames++;
+                if (inside && frame.x < 640) left++;
+                if (inside && frame.x > 640) right++;
                 if (clear) { Input(); clear = false; }
                 if (mode == "cue")
                 {
-                    StringAssert.DoesNotContain("NEXT DROP", st.Cue);
-                    Assert.AreEqual(m.Open(t), st.Cue == "PRESS  A");
-                    sawOpen |= m.Open(t);
-                    if (m.Index == 12) { Assert.AreEqual("FINAL BARS", st.Cue); final = true; }
+                    StringAssert.DoesNotContain("NEXT DROP", frame.cue);
+                    Assert.AreEqual(open, frame.cue == "PRESS  A");
+                    sawOpen |= open;
+                    if (m.Index == 12) { Assert.AreEqual("FINAL BARS", frame.cue); final = true; }
                     if (m.Index > 0 && t < m.rules.At(m.Index - 1) + 1.875)
-                        Assert.IsEmpty(st.IdleHint);
+                        Assert.IsEmpty(frame.hint);
                 }
                 if (m.Index != index)
                 {
@@ -212,6 +260,11 @@ namespace Type001.Tests
                 if (m.Index < 12 && pressed != m.Index && !(m.Index == 10 && mode == "expiry") &&
                     t >= m.Next - (m.Index == 10 && mode == "early" ? 1.75 : .055))
                 {
+                    if (mode == "early" && m.Index == 10)
+                    {
+                        Assert.That(t, Is.InRange(80.625, 82.3));
+                        earlyPress = t;
+                    }
                     pressed = m.Index;
                     Input(Key.A);
                     clear = true;
@@ -219,23 +272,26 @@ namespace Type001.Tests
                 if (t >= 80)
                 {
                     Sample(log, st);
-                    if (st.MeterX < previous - 1)
+                    if (frame.x < previous - 1)
                     {
                         double boundary = resets == 0 ? 84.375 : 88.125;
                         Assert.LessOrEqual(last, boundary + (resets == 0 ? .005 : t-last+.005));
                         Assert.GreaterOrEqual(t, boundary - .005);
                         Assert.Greater(previous, 1080);
-                        Assert.Less(st.MeterX, 200);
+                        Assert.Less(frame.x, 200);
                         resets++;
                     }
                     if (last < 84.375 && t >= 84.375) Assert.AreEqual(1, resets);
-                    if (t >= 88.125 && st.MeterX >= 1140) edge = true;
-                    previous = st.MeterX;
+                    if (t >= 88.125 && frame.x >= 1140) edge = true;
+                    previous = frame.x;
                     last = t;
                 }
                 yield return null;
             }
             File.WriteAllText(Folder + "seam-" + mode + ".csv", log.ToString());
+            Debug.Log($"SIMULATED-INPUT zone mode={mode} frames={checkedFrames} left={left} right={right}");
+            Assert.Greater(left, 0);
+            if (mode == "expiry") Assert.Greater(right, 0, "No right-half samples during unplayed drop");
             Assert.AreEqual(2, resets);
             Assert.IsTrue(edge);
             Assert.AreEqual(12, index);
