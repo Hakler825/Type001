@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 C1 fix-only functional acceptance; presentation source/evidence merged, engineering evidence accepted by Claude; presentation owner playtest and G0 pending; 0.0.3 planning only",
+  "status": "0.0.2 C1 presentation engineering evidence accepted; VERIFY T021-21 PASS, T021-23 INSUFFICIENT EVIDENCE; owner standalone feedback recorded, exact played ZIP/full acceptance/G0 pending; 0.0.3 planning only",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -55,7 +55,9 @@
     "docs/implementation/ENG-021-C1-PRESENTATION.md",
     "Tests/Code Tests/ENG-021-C1-PRESENTATION/README.md",
     "Tests/Code Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md",
-    "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md"
+    "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md",
+    "Tests/Code Tests/ENG-021-C1-VERIFY/README.md",
+    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -83,7 +85,7 @@
       "index": "Builds/0.0.2/README.md",
       "manifest": "Builds/0.0.2/BUILD_MANIFEST.json",
       "notes": "Builds/0.0.2/Notes/RETROSPECTIVE.md",
-      "status": "original functional prototype; C1 fix-only functional acceptance; presentation engineering evidence accepted; presentation owner playtest/G0 pending"
+      "status": "functional prototype; C1 presentation engineering evidence accepted; both archives verified by Codex; owner standalone feedback recorded, exact played ZIP and G0 pending"
     }
   ],
   "review_entrypoint": "README.md",
@@ -102,7 +104,9 @@
     "docs/implementation/BATTLE_003_PROPOSAL.md",
     "UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md",
     "docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md",
-    "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md"
+    "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md",
+    "Tests/Code Tests/ENG-021-C1-VERIFY/README.md",
+    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md"
   ],
   "working_ideas": {
     "narrative": "Lore/LORE_IDEAS.md",
