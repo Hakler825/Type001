@@ -24,3 +24,8 @@ A1 verified identical blob and size. A2 verified historical record but live Lore
 
 ### Reference check
 GitHub repository code search for eight candidate filenames returned indexed results at a6bcc76 (older than base); direct reads at base checked returned link-bearing documents and selected protected docs. Attempted complete text scan exceeded connector tool-call limit. Known active references repaired; full repository-wide zero-broken-link certification NOT VERIFIED. Archived v1 DOCUMENTATION_INDEX.json remains an immutable historical publication checksum list, not a live navigation index; original paths intentionally retained there. See Git base for historical original links. No runtime/test/build 0.0.2/Lore/engineering/C1 spec/CAR/MDI edits.
+
+## 2026-12-15 — AO-002-R1 correction and merge confirmation
+Administrative correction authorized by owner; append-only. A4's original receipt contains a transcription typo: `97488e7b712858e1376825ff941614fc0fd1d014` should read `97488e7b712858e1376825ff941914fc0fd1d014`. GPT verified the correct blob in both the pre-cleanup tree and the retained archived v1 handoff on main. The file, size (4,813 bytes), deletion and retained location in the original row remain correct.
+
+PR #38 was merged by the owner on 2026-12-15 at 18:53:51 EST (23:53:51 UTC), merge commit `4308e3202c269676a107b2e8f02e17544ad8016f`. Verified via GitHub PR metadata. This confirmation supersedes the original entry's “not yet merged” wording without altering the historical entry. No scope, CAR, MDI, gate or dispatch change.
