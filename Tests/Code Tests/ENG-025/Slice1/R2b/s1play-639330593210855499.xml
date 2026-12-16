@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Failed(Child)" total="15" passed="3" failed="12" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:16:46Z" duration="483.5325035">
+  <test-suite type="TestSuite" id="1076" name="My project" fullname="My project" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:16:46Z" duration="483.532504" total="15" passed="3" failed="12" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1113" name="Type001.Play.dll" fullname="Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:16:46Z" duration="483.529954" total="15" passed="3" failed="12" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28044" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1114" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:16:46Z" duration="483.528534" total="15" passed="3" failed="12" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1115" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:16:46Z" duration="483.527224" total="15" passed="3" failed="12" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1097" name="Slice1PresentationTests" fullname="Type001.Tests.Slice1PresentationTests" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" testcasecount="15" result="Failed" site="Child" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:16:46Z" duration="483.525570" total="15" passed="3" failed="12" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1100" name="P01_Early144" fullname="Type001.Tests.Slice1PresentationTests.P01_Early144" methodname="P01_Early144" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="37280219" result="Failed" start-time="2026-12-16 23:08:42Z" end-time="2026-12-16 23:08:49Z" duration="6.209401" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  First approach press did not commit
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Pulse>d__33.MoveNext () [0x00192] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:160
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1098" name="P01_Early30" fullname="Type001.Tests.Slice1PresentationTests.P01_Early30" methodname="P01_Early30" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1051257206" result="Failed" start-time="2026-12-16 23:08:49Z" end-time="2026-12-16 23:08:55Z" duration="6.195022" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  First approach press did not commit
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Pulse>d__33.MoveNext () [0x00192] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:160
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1099" name="P01_Early60" fullname="Type001.Tests.Slice1PresentationTests.P01_Early60" methodname="P01_Early60" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="2030864655" result="Failed" start-time="2026-12-16 23:08:55Z" end-time="2026-12-16 23:09:01Z" duration="6.171898" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  First approach press did not commit
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Pulse>d__33.MoveNext () [0x00192] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:160
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1101" name="P02_Hit" fullname="Type001.Tests.Slice1PresentationTests.P02_Hit" methodname="P02_Hit" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1511768013" result="Failed" start-time="2026-12-16 23:09:01Z" end-time="2026-12-16 23:09:10Z" duration="9.266764" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: <empty>
+  But was:  "Press A as the white line enters the blue zone"
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Pulse>d__33.MoveNext () [0x003fc] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:188
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1102" name="P03_Cues" fullname="Type001.Tests.Slice1PresentationTests.P03_Cues" methodname="P03_Cues" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="908756676" result="Failed" start-time="2026-12-16 23:09:10Z" end-time="2026-12-16 23:09:10Z" duration="0.129491" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: not String containing "NEXT DROP"
+  But was:  "NEXT DROP    /    7.7 s"
+]]></message>
+                <stack-trace><![CDATA[at NUnit.Framework.StringAssert.DoesNotContain (System.String expected, System.String actual, System.String message, System.Object[] args) [0x0000d] in <9a0a9db6872b48fda8359c19b63c1dbe>:0
+at NUnit.Framework.StringAssert.DoesNotContain (System.String expected, System.String actual) [0x00001] in <9a0a9db6872b48fda8359c19b63c1dbe>:0
+at Type001.Tests.Slice1PresentationTests+<Seam>d__38.MoveNext () [0x0033d] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:248
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1108" name="P04_EscapeEarly" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeEarly" methodname="P04_EscapeEarly" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="239050725" result="Failed" start-time="2026-12-16 23:09:10Z" end-time="2026-12-16 23:09:46Z" duration="35.990561" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Early A must commit now
+  Expected: 5
+  But was:  4
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Terminal>d__46.MoveNext () [0x001e2] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:381
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1110" name="P04_EscapeEdge" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeEdge" methodname="P04_EscapeEdge" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="2050372724" result="Failed" start-time="2026-12-16 23:09:46Z" end-time="2026-12-16 23:10:22Z" duration="35.973361" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Early A must commit now
+  Expected: 5
+  But was:  4
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Terminal>d__46.MoveNext () [0x001e2] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:381
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1109" name="P04_EscapeNear" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeNear" methodname="P04_EscapeNear" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1673073130" result="Failed" start-time="2026-12-16 23:10:22Z" end-time="2026-12-16 23:10:58Z" duration="36.005329" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Early A must commit now
+  Expected: 5
+  But was:  4
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Terminal>d__46.MoveNext () [0x001e2] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:381
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1111" name="P04_EscapeResult" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeResult" methodname="P04_EscapeResult" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1361255156" result="Failed" start-time="2026-12-16 23:10:58Z" end-time="2026-12-16 23:11:34Z" duration="35.994301" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Early A must commit now
+  Expected: 5
+  But was:  4
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Terminal>d__46.MoveNext () [0x001e2] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:381
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1112" name="P04_NoEscapeRetry" fullname="Type001.Tests.Slice1PresentationTests.P04_NoEscapeRetry" methodname="P04_NoEscapeRetry" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1781147110" result="Failed" start-time="2026-12-16 23:11:34Z" end-time="2026-12-16 23:12:10Z" duration="36.006446" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Early A must commit now
+  Expected: 5
+  But was:  4
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Terminal>d__46.MoveNext () [0x001e2] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:381
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1104" name="P05_PriorEarly" fullname="Type001.Tests.Slice1PresentationTests.P05_PriorEarly" methodname="P05_PriorEarly" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="130277630" result="Failed" start-time="2026-12-16 23:12:10Z" end-time="2026-12-16 23:13:32Z" duration="81.100235" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Drop 11 must commit on the early press frame
+  Expected: 11
+  But was:  10
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Seam>d__38.MoveNext () [0x0013f] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:229
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1105" name="P05_PriorExpiry" fullname="Type001.Tests.Slice1PresentationTests.P05_PriorExpiry" methodname="P05_PriorExpiry" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1887988854" result="Passed" start-time="2026-12-16 23:13:32Z" end-time="2026-12-16 23:15:02Z" duration="90.342986" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT zone mode=expiry frames=5340 left=83 right=10
+]]></output>
+            </test-case>
+            <test-case id="1103" name="P05_PriorHit" fullname="Type001.Tests.Slice1PresentationTests.P05_PriorHit" methodname="P05_PriorHit" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="2144425992" result="Failed" start-time="2026-12-16 23:15:02Z" end-time="2026-12-16 23:16:30Z" duration="88.475566" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: less than or equal to 88.129999999999995d
+  But was:  88.134000000000015d
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Seam>d__38.MoveNext () [0x005ce] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:278
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1106" name="P06_HeldReload" fullname="Type001.Tests.Slice1PresentationTests.P06_HeldReload" methodname="P06_HeldReload" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="219861566" result="Passed" start-time="2026-12-16 23:16:30Z" end-time="2026-12-16 23:16:46Z" duration="15.522776" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="65000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1107" name="P07_Layout" fullname="Type001.Tests.Slice1PresentationTests.P07_Layout" methodname="P07_Layout" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="515063431" result="Passed" start-time="2026-12-16 23:16:46Z" end-time="2026-12-16 23:16:46Z" duration="0.127687" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[AUTOMATED GameView 506x372 scale=0.3953125 offset=(0.00, 43.69)
+Saving results to: s1play-639330593210855499.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

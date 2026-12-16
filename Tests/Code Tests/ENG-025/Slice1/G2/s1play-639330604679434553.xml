@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Failed(Child)" total="15" passed="13" failed="2" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:38:03Z" duration="614.1508898">
+  <test-suite type="TestSuite" id="1076" name="My project" fullname="My project" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:38:03Z" duration="614.150890" total="15" passed="13" failed="2" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1113" name="Type001.Play.dll" fullname="Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:38:03Z" duration="614.148689" total="15" passed="13" failed="2" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28044" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1114" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:38:03Z" duration="614.147224" total="15" passed="13" failed="2" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1115" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:38:03Z" duration="614.145637" total="15" passed="13" failed="2" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1097" name="Slice1PresentationTests" fullname="Type001.Tests.Slice1PresentationTests" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" testcasecount="15" result="Failed" site="Child" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:38:03Z" duration="614.144070" total="15" passed="13" failed="2" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1100" name="P01_Early144" fullname="Type001.Tests.Slice1PresentationTests.P01_Early144" methodname="P01_Early144" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1997765483" result="Passed" start-time="2026-12-16 23:27:49Z" end-time="2026-12-16 23:27:59Z" duration="9.979667" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT early144 fps=142.83 pulse=0.154958 label=1.450667
+]]></output>
+            </test-case>
+            <test-case id="1098" name="P01_Early30" fullname="Type001.Tests.Slice1PresentationTests.P01_Early30" methodname="P01_Early30" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1052217431" result="Passed" start-time="2026-12-16 23:27:59Z" end-time="2026-12-16 23:28:09Z" duration="10.000498" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT early30 fps=29.99 pulse=0.166668 label=1.472000
+]]></output>
+            </test-case>
+            <test-case id="1099" name="P01_Early60" fullname="Type001.Tests.Slice1PresentationTests.P01_Early60" methodname="P01_Early60" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1811239105" result="Passed" start-time="2026-12-16 23:28:09Z" end-time="2026-12-16 23:28:19Z" duration="9.978233" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT early60 fps=59.95 pulse=0.150075 label=1.450667
+]]></output>
+            </test-case>
+            <test-case id="1101" name="P02_Hit" fullname="Type001.Tests.Slice1PresentationTests.P02_Hit" methodname="P02_Hit" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="321022354" result="Passed" start-time="2026-12-16 23:28:19Z" end-time="2026-12-16 23:28:29Z" duration="9.964346" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT hit60 fps=59.97 pulse=0.150084 label=1.450667
+]]></output>
+            </test-case>
+            <test-case id="1102" name="P03_Cues" fullname="Type001.Tests.Slice1PresentationTests.P03_Cues" methodname="P03_Cues" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="830006067" result="Failed" start-time="2026-12-16 23:28:29Z" end-time="2026-12-16 23:29:57Z" duration="88.449231" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: less than or equal to 88.129999999999995d
+  But was:  88.134000000000015d
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Seam>d__38.MoveNext () [0x005ce] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:278
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1108" name="P04_EscapeEarly" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeEarly" methodname="P04_EscapeEarly" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="742148508" result="Passed" start-time="2026-12-16 23:29:57Z" end-time="2026-12-16 23:30:35Z" duration="37.405059" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P early inputX=146.487 defeat=35.632667 elapsed=0.033334
+]]></output>
+            </test-case>
+            <test-case id="1110" name="P04_EscapeEdge" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeEdge" methodname="P04_EscapeEdge" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="553356863" result="Passed" start-time="2026-12-16 23:30:35Z" end-time="2026-12-16 23:31:16Z" duration="41.089957" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P edge inputX=1140.000 defeat=35.654000 elapsed=3.723116
+]]></output>
+            </test-case>
+            <test-case id="1109" name="P04_EscapeNear" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeNear" methodname="P04_EscapeNear" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1866571747" result="Passed" start-time="2026-12-16 23:31:16Z" end-time="2026-12-16 23:31:57Z" duration="41.057309" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P near inputX=1118.023 defeat=35.654000 elapsed=3.655256
+]]></output>
+            </test-case>
+            <test-case id="1111" name="P04_EscapeResult" fullname="Type001.Tests.Slice1PresentationTests.P04_EscapeResult" methodname="P04_EscapeResult" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="2059520109" result="Passed" start-time="2026-12-16 23:31:57Z" end-time="2026-12-16 23:32:38Z" duration="41.196631" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P result inputX=-1.000 defeat=35.654000 elapsed=3.792511
+]]></output>
+            </test-case>
+            <test-case id="1112" name="P04_NoEscapeRetry" fullname="Type001.Tests.Slice1PresentationTests.P04_NoEscapeRetry" methodname="P04_NoEscapeRetry" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1757031500" result="Passed" start-time="2026-12-16 23:32:38Z" end-time="2026-12-16 23:33:18Z" duration="40.401991" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P retry inputX=-1.000 defeat=35.632667 elapsed=3.794315
+]]></output>
+            </test-case>
+            <test-case id="1104" name="P05_PriorEarly" fullname="Type001.Tests.Slice1PresentationTests.P05_PriorEarly" methodname="P05_PriorEarly" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="133891651" result="Passed" start-time="2026-12-16 23:33:18Z" end-time="2026-12-16 23:34:49Z" duration="90.322431" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT zone mode=early frames=5410 left=74 right=0
+]]></output>
+            </test-case>
+            <test-case id="1105" name="P05_PriorExpiry" fullname="Type001.Tests.Slice1PresentationTests.P05_PriorExpiry" methodname="P05_PriorExpiry" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="145365548" result="Passed" start-time="2026-12-16 23:34:49Z" end-time="2026-12-16 23:36:19Z" duration="90.330105" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT zone mode=expiry frames=5409 left=84 right=9
+]]></output>
+            </test-case>
+            <test-case id="1103" name="P05_PriorHit" fullname="Type001.Tests.Slice1PresentationTests.P05_PriorHit" methodname="P05_PriorHit" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="1400672344" result="Failed" start-time="2026-12-16 23:36:19Z" end-time="2026-12-16 23:37:47Z" duration="88.442618" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="125000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: less than or equal to 88.129999999999995d
+  But was:  88.134000000000015d
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.Slice1PresentationTests+<Seam>d__38.MoveNext () [0x005ce] in Assets\Type001\Tests\Play\Slice1PresentationTests.cs:278
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1106" name="P06_HeldReload" fullname="Type001.Tests.Slice1PresentationTests.P06_HeldReload" methodname="P06_HeldReload" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="971160505" result="Passed" start-time="2026-12-16 23:37:47Z" end-time="2026-12-16 23:38:03Z" duration="15.416538" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="65000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1107" name="P07_Layout" fullname="Type001.Tests.Slice1PresentationTests.P07_Layout" methodname="P07_Layout" classname="Type001.Tests.Slice1PresentationTests" runstate="Runnable" seed="939705969" result="Passed" start-time="2026-12-16 23:38:03Z" end-time="2026-12-16 23:38:03Z" duration="0.101187" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[AUTOMATED GameView 506x372 scale=0.3953125 offset=(0.00, 43.69)
+Saving results to: s1play-639330604679434553.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
