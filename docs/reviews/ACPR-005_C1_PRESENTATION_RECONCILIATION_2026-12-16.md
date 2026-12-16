@@ -48,3 +48,26 @@ No-code follow-up for next authorized Codex engagement: verify preserved fix-onl
 
 ## Owner decisions outstanding
 Run original owner checklist; accept/hold presentation; record G0 against verified ZIP; decide NC-13 and NC-21 and presentation evidence-before-merge variance. C3 separation pending; C2/C3/ENG-003 held. Prior fix-only physical acceptance is not presentation acceptance. Official progress 0.2%; no CAR, MDI, AGENTS.md or CLAUDE.md changes.
+
+## Subsequent evidence reconciliation — 2026-12-16 (GPT source-read, not a new Claude ruling)
+Base main `10db40a8870433aedda52fce2fa1a21fecf2d276`. This updates the earlier pending items without rewriting Claude's original review or Codex's evidence. GPT read the merged [VERIFY report](../../Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md), [owner feedback](../../Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md) and PR metadata for #43–46; GPT did not execute Unity, open the archives, reproduce the hashes or observe hardware input. Claude's attached ACPR-005 (dated December 15) is already represented above; it did not assess the later VERIFY delivery.
+
+| Test / procedure | Current disposition |
+|---|---|
+| T021-21 | PASS — Codex independently derived both ZIP and DLL hashes using PowerShell, corroborated with CPython; each archive has 213 files, 426/426 matched manifests; presentation launch/exit observed. Documentary traceability to 893a981ae9a4f8b80a51633ee99f0b95c6eb77ff, not independent rebuild attestation. REPORTED to GPT/Claude. |
+| T021-23 | INSUFFICIENT EVIDENCE — Windows On-Screen Keyboard attempt and separate owner-authorized direct-window retest; no confirmed delivery/timed HIT or Escape response. Nonblocking, not evidence of a game defect. |
+| T021-24 (owner acceptance procedure) | PHYSICAL owner-reported standalone green/red and navigation/escape success (#46); exact ZIP SHA-256 unconfirmed; full checklist not completed, terminal-specific Escape not established. Owner requests two changes; no unconditional acceptance. |
+| T021-25 (reconciliation procedure) | This record is GPT's source-read update; Claude review, owner dispositions and G0 remain pending. |
+
+Two VERIFY cases only: 1 PASS, 1 INSUFFICIENT EVIDENCE. No additional pass credited for retest, owner play or reconciliation; no re-counting the prior 40 passing executions. The prior 22 distinct automated cases and 40 executions remain unchanged.
+
+### Findings update
+- F-1: outstanding fix-only gameplay DLL hash now supplied by Codex: `529d4c477cf1c05c89e818a8e08c63851420d44256904dab527fe6dc44deb4a0`. Both gameplay DLLs 22,528 bytes, different hashes. Both ZIP values match earlier references. Owner must still hash the exact played ZIP with PowerShell Get-FileHash -Algorithm SHA256; presentation reference unchanged. Never G0 by identical EXE alone. Prior NC-13 functional acceptance was on a build of unestablished exact identity; no G0 inheritance.
+- F-2: simulated keyboard remains inconclusive; owner reports physical green/red and menu/Escape behavior, without a verified ZIP or complete acceptance checklist. Do not infer all A timing and terminal Escape cases passed. Codex reported nonblocking D3D12 info-queue/shutdown resource diagnostics, not explained; no managed exception or blocking launch failure reported. Display refresh is not player FPS.
+- F-5: #41/#42 variance remains explicitly for owner disposition. #44 merged before the later retest commit; #45 contains that retest. Distinguish the separately authorized retest from missing first-PR evidence; no owner variance disposition inferred.
+- F-3/F-4/F-6/F-7/F-8: prior classification and limitations unchanged. No new regression rerun, palette work, or assertion-level equivalence certification.
+
+### Owner feedback and readiness
+Owner requested prevention of repeated A presses giving multiple chances at a drop, and hiding only NEXT DROP countdown while retaining match clock, target/moving meter and underlying timing. The first-press-commits-drop proposal in #46 potentially changes scoring/input behavior; it is not yet an approved rule or implementation order. Confirm exact behavior, criteria and scope before Codex changes anything. Owner may optionally compare both archives; only presentation ZIP hash is required for matching presentation play. No G0 until owner records exact matching ZIP and full physical checklist, expressly dispositions F-5 and makes fresh acceptance; no checklist item marked passed here.
+
+Before C2 preparation, open items remain: owner C3 separation and NC-13/NC-21 dispositions; reconcile unapproved ENG-003 draft with C2; same-update hit/miss ordering and long stalls reserved to C2; earlier unexplained 144 FPS observation not resolved by presentation about 142 FPS; NC-05 LFS archive/quota check, NC-03 licensing-blocked clean import, local identifying path in PY-INT-001. No new dispatch, CAR/MDI/gate or milestone change; official progress 0.2%.
