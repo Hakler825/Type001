@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 C1 presentation engineering evidence accepted; VERIFY T021-21 PASS, T021-23 INSUFFICIENT EVIDENCE; owner standalone feedback recorded, exact played ZIP/full acceptance/G0 pending; 0.0.3 planning only",
+  "status": "0.0.2 C1 testing considered sufficient by owner; VERIFY evidence and owner feedback retained; owner-approved A-input and presentation refinements, 0.0.25 intermediate planning target; G0 and exact played ZIP/checklist pending; 0.0.3 planning only",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",

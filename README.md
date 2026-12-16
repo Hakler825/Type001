@@ -5,7 +5,7 @@ A story-driven music-career RPG with actual music creation, live competition and
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. No 0.0.3 build or G0 grant.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. No 0.0.25 or 0.0.3 build or G0 grant.
 
 ## Latest engineering progress — 2026-12-16
 
@@ -22,13 +22,18 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | C1 VERIFY — T021-21 | PASS: both ZIP hashes, both DLL hashes, 426/426 files matched; presentation launch/exit (Codex-reported) |
 | C1 VERIFY — T021-23 | INSUFFICIENT EVIDENCE: simulated A/Escape, including retest; no confirmed defect |
 | Owner standalone playtest | Owner reports green hits/red misses, W/S, Enter and Escape working; exact played ZIP unconfirmed; full checklist still pending |
-| Requested refinements | Prevent repeated A attempts per drop; hide NEXT DROP countdown only, preserve match clock. Rule/scope review pending; not implemented |
-| G0 / administrative acceptance | Pending owner ZIP hash, checklist, F-5 disposition and reconciliation; never accept launcher hash alone |
+| Owner-approved refinement direction | One attempt per active A drop; off-target press immediately misses; NEXT DROP removed; retain PRESS A, FINAL BARS, clock, target and feedback; tighter, flashier UI. Scope/test review pending; not implemented |
+| F-5 variance | Owner accepts specific #41/#42 exception; evidence-before-merge rule retained |
+| G0 / administrative acceptance | Owner selects hold pending newly built, hashed and physically verified refinements; existing ZIP hash and checklist pending; never accept launcher hash alone |
+| NC-13 / NC-21 | Open; NC-13 closure deferred, NC-21 stays open |
 | Stage P | Held |
-| C2 / C3 / S lane | Not authorized |
+| C2 / C3 / S lane | Not authorized; C3 separate confirmed; future A/S lane commitment independent |
+| 0.0.25 | Owner-directed intermediate prototype target: polished battle presentation and lane development direction; planning only, no build |
 | 0.0.3 | Not reached |
 
 [Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
+
+[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. No new Codex dispatch.
 
 ## Required reading for every project review
 

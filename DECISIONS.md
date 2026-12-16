@@ -17,3 +17,6 @@ See [current owner direction and collaboration policy](README.md#owner-direction
 
 ## Build 0.0.2 checkpoint — 2026-12-15
 [Integrated retrospective](Builds/0.0.2/Notes/RETROSPECTIVE.md) records Codex execution, GPT review and owner playtest. [0.0.3 proposal](docs/implementation/BATTLE_003_PROPOSAL.md) records visual miss correction and single S-lane experiment; reward parameters tentative, execution separately authorized. No production scoring, lore, MDI or milestone certification change.
+
+## Owner decision response — 2026-12-16
+[Recorded Q1–Q16 decisions and 0.0.25 intermediate target](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). Owner design choices are binding for future proposal preparation; technical details and implementation scope remain subject to review and separate dispatch. No G0 grant or CAR closure.
