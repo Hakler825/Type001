@@ -24,13 +24,24 @@ namespace Type001.Tests
                 EditorApplication.isPlayingOrWillChangePlaymode ||
                 SessionState.GetString(Active, "") != "" || !File.Exists(Request)) return;
             var name = File.ReadAllText(Request).Trim();
-            if (name != "miss" && name != "full" && name != "edit" && name != "presentation" && name != "legacy") return;
+            if (name != "miss" && name != "full" && name != "edit" && name != "presentation" && name != "legacy" &&
+                name != "s1edit" && name != "s1play" && name != "s2edit" && name != "s2play") return;
             var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
             if (scene.isDirty) return;
             var filter = new Filter {
                 testMode = name == "edit" ? TestMode.EditMode : TestMode.PlayMode,
                 assemblyNames = new[] { name == "edit" ? "Type001.Edit" : "Type001.Play" }
             };
+            if (name == "s1edit" || name == "s2edit" || name == "s1play" || name == "s2play")
+            {
+                bool edit = name.EndsWith("edit", System.StringComparison.Ordinal);
+                string fixture = name == "s1edit" ? "Slice1BattleTests" :
+                    name == "s1play" ? "Slice1PresentationTests" :
+                    name == "s2edit" ? "Slice2LaneModelTests" : "Slice2LanePlayTests";
+                filter.testMode = edit ? TestMode.EditMode : TestMode.PlayMode;
+                filter.assemblyNames = new[] { edit ? "Type001.Edit" : "Type001.Play" };
+                filter.groupNames = new[] { "^Type001[.]Tests[.]" + fixture + "[.]" };
+            }
             if (name == "presentation")
                 filter.testNames = new[] { "Type001.Tests.PresentationTests.FinalHit30",
                     "Type001.Tests.PresentationTests.FinalMiss60",
