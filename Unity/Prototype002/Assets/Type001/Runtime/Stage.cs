@@ -20,13 +20,13 @@ namespace Type001
         internal double MeterTime => Traversing ? visualTime : Audio.Time;
         bool TerminalLock => Traversing && Match.Outcome != Result.Playing;
 
-        public string Cue => !IsBattle || Match.Outcome != Result.Playing ? "" :
-            Match.Open(Audio.Time) ? "PRESS  A" : double.IsInfinity(Match.Next) ? "FINAL BARS" :
-            $"NEXT DROP    /    {(float)(Match.Next - Audio.Time):0.0} s";
+        public string Cue => IsBattle ? CueAt(Audio.Time) : "";
+        internal string CueAt(double time) => Match.Outcome != Result.Playing ? "" :
+            Match.Open(time) ? "PRESS  A" : double.IsInfinity(Match.Next) ? "FINAL BARS" : "";
         public string ResultLabel => !IsBattle || (!Traversing && Match.Outcome != Result.Playing) ||
             MeterTime - Match.LastChange >= 1.45 ? "" :
             Match.Hit ? "HIT   +" + rules.reward : "MISS   -" + rules.penalty;
-        public string IdleHint => IsBattle && (Traversing || Match.Outcome == Result.Playing) &&
+        public string IdleHint => IsBattle && !Traversing && Match.Outcome == Result.Playing &&
             ResultLabel.Length == 0 ? "Press A as the white line enters the blue zone" : "";
 
         void AdvanceMarker()
@@ -40,7 +40,7 @@ namespace Type001
                 : Audio.Time;
             // Four beats from center to either edge. At the 11/12 seam the
             // next approach owns the frame that would hold the previous edge.
-            double travel = 4 * 60.0 / rules.bpm;
+            double travel = rules.Travel;
             if (!TerminalLock && visualTime >= MeterTarget + travel &&
                 visualTime >= Match.Next - travel)
                 resolvedIndex = -1;

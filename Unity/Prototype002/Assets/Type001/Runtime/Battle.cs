@@ -41,10 +41,17 @@ namespace Type001
         }
         public void Update(double time, bool down)
         {
+            bool fresh = down && !held;
+            held = down;
             if (Outcome != Result.Playing) return;
             while (time > Next + rules.window / 2 && Outcome == Result.Playing) Resolve(false, time);
-            if (time >= 0 && down && !held && Open(time)) Resolve(true, time);
-            held = down;
+            if (Outcome == Result.Playing && fresh && time >= 0 && time >= Next - rules.Lead)
+            {
+                // Only an approach press can miss early. A rounded upper cutoff
+                // outside Open still uses the strict expiry test above.
+                if (Open(time)) Resolve(true, time);
+                else if (time < Next) Resolve(false, time);
+            }
             if (time >= rules.duration && Outcome == Result.Playing)
                 Outcome = Player == Rival ? Result.Draw : Player > Rival ? Result.Victory : Result.Defeat;
         }

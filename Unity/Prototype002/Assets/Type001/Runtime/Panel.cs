@@ -8,6 +8,10 @@ namespace Type001
             slate=new Color32(32,43,64,255), blue=new Color32(42,129,255,255), white=Color.white;
         static readonly Color zone = new Color32(92,97,235,255),
             hitStrip = new Color32(22,128,60,255), missStrip = new Color32(198,40,40,255);
+        const string BuildLabel = "Development Build 0.0.2  /  SLICE 1 CANDIDATE";
+        const float PixelsPerBeat = 125f;
+        const float HalfTrack = (float)Rules.TravelBeats * PixelsPerBeat;
+        static readonly Color card = new Color32(18, 26, 43, 255);
         static readonly string[] menu={"Testing Battle","Options","Exit Game"};
         static readonly string[] options={"Master volume","Bass","Treble","Speaker balance","Test Audio","Restore Defaults","Back"};
         static readonly string[] end={"Retry","Return to Main Menu"};
@@ -41,7 +45,7 @@ namespace Type001
             GUI.matrix=Matrix4x4.TRS(st.Offset,Quaternion.identity,Vector3.one*st.Scale);
             Box(0,0,1280,720,ink);
             Text("SINMAGE   /   STUDIOS",60,34,17,mint);
-            Text("Development Build 0.0.2",987,34,17,grey);
+            Text(BuildLabel,764,34,17,grey,470);
             if(st.Match!=null)Fight(st);
             else if(st.OptionsOpen){
                 Text("Audio options",0,57,40,white,1280); Buttons(st,options);
@@ -66,28 +70,61 @@ namespace Type001
         {
             var match = st.Match;
             if (!st.Traversing && match.Outcome != Result.Playing) return -1;
-            float until = (float)(st.MeterTarget - st.MeterTime);
-            return 640 - Mathf.Clamp(until * (float)match.rules.bpm / 60 * 125, -500, 500);
+            return Position(st, st.MeterTime);
         }
-        static void Fight(Stage st){
-            var m=st.Match;var r=m.rules;double t=st.Audio.Time;
-            int sec=Mathf.CeilToInt(Mathf.Clamp((float)(r.duration-t),0,(float)r.duration));
-            Text($"{sec/60:00}:{sec%60:00}",0,75,48,white,1280);
-            Text("PLAYER    /    PRISM",140,120,20,mint);Text("OPPONENT    /    ALLOY",902,120,20,pink);
-            Text(m.Player+"%",140,153,58,white);Text(m.Rival+"%",905,153,58,white,225);
-            Box(140,247,1000,24,pink);Box(140,247,1000*m.Player/r.maximum,24,mint);Box(638,239,4,40,white);
-            if(!st.Traversing && m.Outcome!=Result.Playing){
-                Text(m.Outcome.ToString(),0,298,66,m.Outcome==Result.Defeat?pink:mint,1280);Buttons(st,end);return;
+
+        static float Position(Stage st, double meterTime)
+        {
+            float until = (float)(st.MeterTarget - meterTime);
+            return 640 - Mathf.Clamp(until * (float)st.rules.bpm / 60 * PixelsPerBeat, -HalfTrack, HalfTrack);
+        }
+
+        static void Score(float x, string name, int value, Color accent)
+        {
+            Box(x, 87, 348, 142, card);
+            Box(x, 87, 348, 3, accent);
+            Text(name, x, 99, 18, accent, 348);
+            Text(value + "%", x, 125, 68, white, 348);
+        }
+
+        static void Fight(Stage st)
+        {
+            var m = st.Match;
+            var r = m.rules;
+            double time = st.Audio.Time;
+            int sec = Mathf.CeilToInt(Mathf.Clamp((float)(r.duration - time), 0, (float)r.duration));
+            Score(140, "PLAYER    /    PRISM", m.Player, mint);
+            Score(792, "OPPONENT    /    ALLOY", m.Rival, pink);
+            Text($"{sec/60:00}:{sec%60:00}", 488, 117, 48, white, 304);
+
+            Box(140, 247, 1000, 24, pink);
+            Box(140, 247, 1000f * m.Player / r.maximum, 24, mint);
+            Box(638, 239, 4, 40, white);
+            if (!st.Traversing && m.Outcome != Result.Playing)
+            {
+                Text(m.Outcome.ToString(), 0, 298, 66, m.Outcome == Result.Defeat ? pink : mint, 1280);
+                Buttons(st, end);
+                return;
             }
-            Text(st.Cue,0,326,33,m.Open(t)?white:grey,1280);
-            Box(140,405,1000,72,st.Flashing ? (m.Hit ? hitStrip : missStrip) : slate);
-            for(int i=0;i<=8;i++)Box(140+125*i,424,2,34,grey);
-            float width=(float)(125*r.window*r.bpm/60);
-            Box(640-width/2,405,width,72,zone);
-            float pos=MeterX(st);
-            Box(pos-4,395,8,92,white);
-            if(st.ResultLabel.Length != 0) Text(st.ResultLabel,0,505,38,m.Hit?mint:pink,1280);
-            else Text(st.IdleHint,0,520,23,grey,1280);
+
+            // Keep the unresolved marker and cue on the same DSP sample.
+            string cue = st.CueAt(time);
+            if (cue.Length != 0) Text(cue, 0, 325, 32, m.Open(time) ? white : grey, 1280);
+            float width = (float)(PixelsPerBeat * r.window * r.bpm / 60);
+            float left = 640 - width / 2;
+            Box(132, 397, 1016, 88, card);
+            Box(140, 405, 1000, 72, st.Flashing ? (m.Hit ? hitStrip : missStrip) : slate);
+            for (int i = 1; i < 8; i++)
+                if (i != 4) Box(140 + PixelsPerBeat * i, 430, 2, 22, grey);
+            Box(left, 405, width, 72, zone);
+            Box(left, 397, width, 3, grey);
+            Box(left, 482, width, 3, grey);
+            float pos = Position(st, st.Traversing ? st.MeterTime : time);
+            Box(pos - 4, 395, 8, 92, white);
+
+            string label = st.ResultLabel;
+            if (label.Length != 0) Text(label, 0, 505, 38, m.Hit ? mint : pink, 1280);
+            else if (st.IdleHint.Length != 0) Text(st.IdleHint, 0, 520, 23, grey, 1280);
         }
     }
 }
