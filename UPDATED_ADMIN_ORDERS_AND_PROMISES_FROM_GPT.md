@@ -96,3 +96,6 @@ Claude accepts PRs #41/#42 engineering evidence only; not owner acceptance. [Adm
 See the [main README — current implementation and latest engineering progress](README.md#current-implementation) for the authoritative current-status summary.
 
 [Updated reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md); [VERIFY evidence](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md); [owner feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md). PRs #44–46 merged. T021-22 was folded into T021-21; T021-24 and T021-25 are acceptance procedures, not tests. PR #44 merged before its separately owner-authorized retest was attached; #45 added it. Record this sequence separately from F-5 (#41/#42); no owner variance acceptance inferred. No new administrative ruling or gate change is claimed.
+
+## Owner decisions — 2026-12-16
+[Q1–Q16 responses and 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). F-5 accepted for the specific historical #41/#42 variance; NC-13 closure deferred/kept open, NC-21 kept open, C3 separation confirmed. G0 held and owner ZIP hash/checklist pending. Future implementation and lane work remain separately authorized only; no gate, CAR closure, MDI or milestone credit change.
