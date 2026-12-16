@@ -3,6 +3,33 @@
 Owner-approved Unified Foundation 2.0 · pre-production.
 A story-driven music-career RPG with actual music creation, live competition and consequential career choices.
 
+## Current implementation
+
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. No 0.0.3 build or G0 grant.
+
+## Latest engineering progress — 2026-12-16
+
+| Checkpoint | Status |
+|---|---|
+| 0.0.2 original | Functional baseline |
+| C1 miss-meter correction | Implemented, merged; observed in owner gameplay |
+| Fix-only automated tests | 13/13 distinct passes (9 existing + 4 new) |
+| Prior fix-only playtest | NC-13 functional correction accepted; exact build identity not established; no CAR closure or G0 |
+| Audio | Owner confirms game sound worked; recording not used as audio acceptance evidence |
+| Fix-only test-commit variance | Owner accepted (separate from presentation F-5) |
+| C1 presentation | Source and evidence merged (#41/#42); Claude accepts engineering evidence only; subsequent owner playtest is recorded, full acceptance pending |
+| Presentation automated tests | 9 new cases passed in each of 3 same-session runs; 13 existing cases passed (22 distinct final cases, 40 passing executions; 93/93 recorded logical matches) |
+| C1 VERIFY — T021-21 | PASS: both ZIP hashes, both DLL hashes, 426/426 files matched; presentation launch/exit (Codex-reported) |
+| C1 VERIFY — T021-23 | INSUFFICIENT EVIDENCE: simulated A/Escape, including retest; no confirmed defect |
+| Owner standalone playtest | Owner reports green hits/red misses, W/S, Enter and Escape working; exact played ZIP unconfirmed; full checklist still pending |
+| Requested refinements | Prevent repeated A attempts per drop; hide NEXT DROP countdown only, preserve match clock. Rule/scope review pending; not implemented |
+| G0 / administrative acceptance | Pending owner ZIP hash, checklist, F-5 disposition and reconciliation; never accept launcher hash alone |
+| Stage P | Held |
+| C2 / C3 / S lane | Not authorized |
+| 0.0.3 | Not reached |
+
+[Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
+
 ## Required reading for every project review
 
 Read this README and [AGENTS.md](AGENTS.md), then the current files and associated materials linked below. The [Lore ideas](Lore/LORE_IDEAS.md) and [Expanded ideas](Lore/EXPANDED_IDEAS.md) are required review context, including when checking the project from another chat or AI client.
@@ -19,29 +46,6 @@ Read this README and [AGENTS.md](AGENTS.md), then the current files and associat
 Follow links and indexes to the current documents, source files and associated images, build notes, manifests and import packages relevant to the review. Inspect attachments in an appropriate format; report unavailable or uninspected material rather than guessing or claiming a complete review.
 
 The new Lore folder contains a working brainstorm, not a finished story or blanket approval of every suggestion. Owner directions, tentative ideas, assistant proposals and unresolved questions are identified. Mentioning a location does not promise a playable level. Brandon retains narrative authorship, and historical sources do not override later directions.
-
-## Current implementation
-
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only source merged; functional correction accepted by owner; G0 and artifact identity pending. No 0.0.3 build.
-
-## Latest engineering progress — 2026-12-16
-
-| Checkpoint | Status |
-|---|---|
-| 0.0.2 original | Functional baseline |
-| C1 miss-meter correction | Implemented, merged; observed in owner gameplay |
-| Automated tests | 13/13 distinct passes (9 existing + 4 new) |
-| Physical playtest | Completed; NC-13 functional acceptance granted; G0 pending |
-| Audio | Owner confirms game sound worked; recording not used as audio acceptance evidence |
-| Procedural variance | Owner accepted |
-| C1 presentation | Source and evidence merged (#41/#42); Claude accepts engineering evidence only; owner physical playtest pending |
-| Presentation automated tests | 9 new cases passed in each of 3 same-session runs; 13 existing cases passed (22 distinct final cases) |
-| Standalone keyboard / G0 | INSUFFICIENT EVIDENCE for keyboard; G0 pending verified presentation ZIP SHA-256, never launcher alone |
-| Stage P | Held |
-| C2 / C3 / S lane | Not authorized |
-| 0.0.3 | Not reached |
-
-[Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md)
 
 ## Development completion
 
@@ -85,9 +89,9 @@ Claude leads administration and advises; GPT must address substantive findings w
 [approved checkpoint specification](docs/implementation/BATTLE_021_CHECKPOINTS.md): C1 only authorized; owner physical acceptance before C2; C3 and 0.0.3 require further authorization. Four reward configurations approved for future experimentation only. Earlier private and temporary public review policies are historical and superseded by AO-001. Claude read-only; prior write authorization revoked. Actual settings require owner verification; owner merges. MDI unchanged.
 
 ## Permanent administrative record
-[Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) records Claude rulings, GPT commitments, owner decisions and open obligations. AO-001 establishes standing public visibility; GPT observed repository API private=false at main 067cb496379bd335f2e909ee4225c3a4b260bb5d. Claude read-only policy remains; credential permissions unverified. C1 fix-only implementation merged; owner acceptance pending; presentation commit held.
+[Updated Admin Orders and Promises From GPT](UPDATED_ADMIN_ORDERS_AND_PROMISES_FROM_GPT.md) records Claude rulings, GPT commitments, owner decisions and open obligations. AO-001 establishes standing public visibility; GPT observed repository API private=false at main 067cb496379bd335f2e909ee4225c3a4b260bb5d. Claude read-only policy remains; credential permissions unverified. Historical checkpoint: C1 fix-only merged; presentation was held at that time. See Latest engineering progress above for current status.
 
-## C1 implementation checkpoint — 2026-12-15
+## Historical C1 implementation checkpoint — 2026-12-15
 PRs 28–30 merged at 8dcf6332c425b0aa049cab2353e3a575a474aa8a; fix-only engineering artifact derived from 0.0.2, not 0.0.3. Public XML confirms 3 intended red failures on repaired unfixed baseline and 13 distinct green passes (6 EditMode, 7 PlayMode; 9 existing + 4 new). First test commit failed compilation; extra test-only repair violated exact commit requirement; disposition pending. GPT source/evidence review, not runtime validation: [GPT evidence review](docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md). [C1 evidence](Tests/Code%20Tests/ENG-021-C1/README.md). Owner physical playtest evidence received; formal acceptance and G0 pending, standalone launch not verified. Presentation, C2/C3 and ENG-003 remain held. MDI 0.2% unchanged.
 
 ## ACPR-003 administrative reconciliation — 2026-12-15
@@ -96,7 +100,7 @@ PRs 28–30 merged at 8dcf6332c425b0aa049cab2353e3a575a474aa8a; fix-only enginee
 ## Owner playtest update — 2026-12-15
 Owner physical gameplay completed; sampled recording supports ordinary miss full traversal, terminal edge before defeat feedback, observed scoring, draw, retry and options. Owner confirms in-game audio worked; the shared recording was not used as audio acceptance evidence. Do not infer an audio defect or subjective audio/channel quality from it. Normal Escape reported working; terminal Escape, late/held/repeated physical input, isolated hit traversal, actual game FPS and exact executable/Editor identity remain unconfirmed. GPT and Claude recommend functional NC-13 and variance acceptance; owner formal decisions/G0 pending. Video remains private. [Owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md). [Next test plan — proposed](docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md). No presentation/C2/C3/ENG-003 GO or MDI change.
 
-## Binding owner decision — 2026-12-15 (latest)
+## Binding owner decision — 2026-12-15 (historical; subsequent evidence above)
 Owner decisions (2026-12-15): procedural variance ACCEPTED; NC-13 functional correction ACCEPTED; T021-14–17 presentation acceptance tests APPROVED; terminal Escape ENABLED (return to menu during terminal traversal); C3 separation PENDING. These supersede earlier pending decisions, not the historical evidence. G0 and exact tested artifact identity remain unconfirmed; no blanket closure of NC-13/NC-21 or other CAR findings inferred. Presentation scope requires Claude exact-file review and separate owner dispatch. C2/C3/ENG-003 remain held; MDI unchanged.
 [Next Codex work order — prepared, not dispatched](docs/implementation/ENG-021-C1-PRESENTATION.md).
 
