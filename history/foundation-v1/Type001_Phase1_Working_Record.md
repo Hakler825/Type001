@@ -1,6 +1,6 @@
 # Type001 — Phase 1 Working Record
 
-> Historical interview record. Read [the current decision register](docs/phase-1/DECISION_REGISTER.md) and [the current GDD](docs/phase-1/GAME_DESIGN_DOCUMENT.md) first. Earlier sections contain superseded proposals. The exported foundation linked below is the original v1.0 snapshot.
+> Historical interview record. Read [the current decision register](../../docs/phase-1/DECISION_REGISTER.md) and [the current GDD](../../docs/phase-1/GAME_DESIGN_DOCUMENT.md) first. Earlier sections contain superseded proposals. The exported foundation linked below is the original v1.0 snapshot.
 
 Version: 0.3 · 2026-12-14 · Phase 1 handoff
 
