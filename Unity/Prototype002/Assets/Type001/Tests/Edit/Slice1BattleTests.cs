@@ -15,7 +15,7 @@ namespace Type001.Tests
             long outside = BitConverter.DoubleToInt64Bits(target + side);
             while (Math.Abs(outside - inside) > 1)
             {
-                long mid = (inside + outside) / 2;
+                long mid = inside + (outside - inside) / 2;
                 if (open(BitConverter.Int64BitsToDouble(mid))) inside = mid;
                 else outside = mid;
             }
