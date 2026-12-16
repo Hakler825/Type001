@@ -43,3 +43,8 @@ Original owner-added `Build 0.0.2.zip` is an LFS pointer declaring 953,896,026 b
 
 ## Subsequent owner playtest — 2026-12-15
 Owner physical gameplay evidence received; sampled review corroborates miss traversal and terminal defeat sequence. Owner confirms in-game audio worked; the recording does not provide listening evidence. Exact tested artifact/standalone identity, subjective audio quality and remaining physical edge cases unverified. Formal acceptance, variance and G0 pending. See [owner record](../../Tests/Dev%20Tests/BUILD_C1_OWNER.md) and [proposed next testing phase](../../docs/implementation/ENG-021-C1_NEXT_TEST_PLAN.md). No new scope, release or MDI change.
+
+## Current C1 testing checkpoint — 2026-12-16
+Presentation engineering evidence accepted by Claude (ACPR-005); 22 distinct automated cases, 40 passing executions. Subsequent VERIFY: T021-21 PASS (both ZIPs and 426/426 files matched, Codex-reported); T021-23 INSUFFICIENT EVIDENCE (simulated keyboard, including owner-authorized retest). Owner reports standalone green/red feedback and W/S, Enter, Escape working; exact played ZIP unconfirmed; full checklist and G0 pending. Two owner-requested refinements (prevent A mashing; hide NEXT DROP countdown only) await review and separately authorized scope. No 0.0.3, C2/C3/ENG-003 dispatch, CAR closure or MDI change.
+
+[Administrative reconciliation](../../docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [Standalone verification](../../Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](../../Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md). Earlier dated checkpoint entries are historical.
