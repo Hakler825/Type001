@@ -5,7 +5,7 @@
 | Engineering test | Result | Evidence |
 |---|---|---|
 | T021-21 | **PASS** | VERIFIED and AUTOMATED artifact checks, one presentation launch and observed exit |
-| T021-23 | **INSUFFICIENT EVIDENCE** | SIMULATED-INPUT, one attempt with uncertain focus and delivery |
+| T021-23 | **INSUFFICIENT EVIDENCE** | SIMULATED-INPUT, initial investigation and owner-authorized retest, key delivery unconfirmed |
 
 Two cases in scope. T021-21 includes the launch under A3. No prior executions or acceptance procedures enter these totals. Owner acceptance remains pending.
 
@@ -61,7 +61,22 @@ The previous record describes direct desktop key injection into the player with 
 | A, +15.5 s | The next capture showed the marker in the blue-purple zone. The keyboard covered the upper HUD. No confirmed HIT or +5 response. |
 | Escape, +24.0 s | Battle remained visible. No confirmed return to menu from Escape. The later menu return was by mouse. |
 
-The player pane reported focus at sampled points, but the keyboard appeared active and the marker stayed in the same position across captures. After explicitly reactivating the player, I observed progression and a red MISS −10. That outcome cannot be attributed to A. Attempts to dismiss the overlay by mouse also left it visible. Continuous foreground focus, key delivery and in-window timing are unresolved. No retry or alternative injection followed. F-2 remains inconclusive and non-blocking. No physical keyboard defect is established.
+The player pane reported focus at sampled points, but the keyboard appeared active and the marker stayed in the same position across captures. After explicitly reactivating the player, I observed progression and a red MISS −10. That outcome cannot be attributed to A. Attempts to dismiss the overlay by mouse also left it visible. Continuous foreground focus, key delivery and in-window timing are unresolved. The original session ended without further injection. F-2 remains inconclusive and non-blocking. No physical keyboard defect is established.
+
+### Owner-authorized T021-23 retest • 16 December 2026
+
+**SIMULATED-INPUT · INSUFFICIENT EVIDENCE.** The owner requested a follow-up after the original investigation. This adds one standalone session to the same case. The launcher and gameplay DLL SHA-256 values were rechecked against the presentation values above before launch. No overlay covered the HUD. The activated player pane reported focus in each sampled frame.
+
+I selected Testing Battle by mouse and used Sky `press_key` directly on the player window once per key. Times below are elapsed wall seconds from the mouse request. Capture times indicate when observations returned.
+
+| Seconds | Evidence |
+|---|---|
+| 1.285 | Baseline showed 50% / 50% and the next drop in 6.9 seconds. |
+| 15.585 | Requested A targeting the second drop. At 16.019 and 16.476 the HUD showed MISS −10 and 30% / 70%. No HIT or +5 appeared. |
+| 20.442 | Requested Escape during battle. At 20.783 and 21.809 the battle remained visible, with the timer advancing from 01:10 to 01:09 and the next drop countdown from 2.4 to 1.4 seconds. |
+| 41.261 | Defeat was visible. I used the mouse to return to the menu and exit. The player window closed. |
+
+Four local game-window captures preserve the baseline, first post-A observation and both post-Escape observations. Player.log recorded Windows.Gaming.Input initialization and shutdown without a per-key receipt. The advancing timer rules out a frozen display across the Escape samples. A missed drop can occur without input. The request time cannot establish delivery inside the ±150 ms audio window. Neither expected response was demonstrated. Physical A and Escape still require owner testing.
 
 ## Acceptance handoff
 
