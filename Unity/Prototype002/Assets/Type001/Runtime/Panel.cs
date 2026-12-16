@@ -6,6 +6,8 @@ namespace Type001
         static readonly Color mint=new Color32(89,248,194,255), ink=new Color32(9,14,25,255),
             grey=new Color32(171,186,212,255), pink=new Color32(255,120,148,255),
             slate=new Color32(32,43,64,255), blue=new Color32(42,129,255,255), white=Color.white;
+        static readonly Color zone = new Color32(92,97,235,255),
+            hitStrip = new Color32(22,128,60,255), missStrip = new Color32(198,40,40,255);
         static readonly string[] menu={"Testing Battle","Options","Exit Game"};
         static readonly string[] options={"Master volume","Bass","Treble","Speaker balance","Test Audio","Restore Defaults","Back"};
         static readonly string[] end={"Retry","Return to Main Menu"};
@@ -79,10 +81,10 @@ namespace Type001
             }
             float until=(float)(m.Next-t);bool open=m.Open(t);
             if(m.Outcome==Result.Playing) Text(open?"PRESS  A":float.IsInfinity(until)?"FINAL BARS":$"NEXT DROP    /    {until:0.0} s",0,326,33,open?white:grey,1280);
-            Box(140,405,1000,72,slate);
+            Box(140,405,1000,72,st.Flashing ? (m.Hit ? hitStrip : missStrip) : slate);
             for(int i=0;i<=8;i++)Box(140+125*i,424,2,34,grey);
             float width=(float)(125*r.window*r.bpm/60);
-            Box(640-width/2,405,width,72,blue);
+            Box(640-width/2,405,width,72,zone);
             float pos=MeterX(st);
             Box(pos-4,395,8,92,white);
             if(st.MeterTime-m.LastChange<1.45)Text(m.Hit?"HIT   +"+r.reward:"MISS   -"+r.penalty,0,505,38,m.Hit?mint:pink,1280);

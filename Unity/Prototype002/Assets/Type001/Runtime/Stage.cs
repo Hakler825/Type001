@@ -10,22 +10,31 @@ namespace Type001
         public Deck Audio {get;private set;}
         // Read-only test observation in virtual pixels. Negative when hidden.
         public float MeterX => Match == null ? -1 : Panel.MeterX(this);
-        int missedIndex = -1;
-        double visualTime, terminalAnchor;
-        internal bool Traversing => missedIndex >= 0 && Match.Index == missedIndex + 1;
-        internal double MeterTarget => Traversing ? rules.At(missedIndex) : Match.Next;
+        // Visual duration only. Tests can vary this without changing the scoring window.
+        internal double flashDuration = 0.15;
+        public bool Flashing => Traversing && Time.unscaledTimeAsDouble - resolvedAt < flashDuration;
+        int resolvedIndex = -1;
+        double visualTime, resolvedAt;
+        internal bool Traversing => resolvedIndex >= 0 && Match.Index == resolvedIndex + 1;
+        internal double MeterTarget => Traversing ? rules.At(resolvedIndex) : Match.Next;
         internal double MeterTime => Traversing ? visualTime : Audio.Time;
         bool TerminalLock => Traversing && Match.Outcome != Result.Playing;
 
-        void AdvanceMiss()
+        void AdvanceMarker()
         {
             if (!Traversing) return;
             // Hold the clamped end for one frame before reset or defeat feedback.
-            if (MeterX >= 1140) { missedIndex = -1; return; }
+            if (MeterX >= 1140) { resolvedIndex = -1; return; }
             // Fade clears Deck.Start. Only the terminal marker needs a local clock.
             visualTime = TerminalLock
-                ? Match.LastChange + (Time.unscaledTimeAsDouble - terminalAnchor)
+                ? Match.LastChange + (Time.unscaledTimeAsDouble - resolvedAt)
                 : Audio.Time;
+            // Four beats from center to either edge. At the 11/12 seam the
+            // next approach owns the frame that would hold the previous edge.
+            double travel = 4 * 60.0 / rules.bpm;
+            if (!TerminalLock && visualTime >= MeterTarget + travel &&
+                visualTime >= Match.Next - travel)
+                resolvedIndex = -1;
         }
         public bool OptionsOpen {get;private set;}
         public int Selection {get;private set;}
@@ -83,18 +92,18 @@ namespace Type001
                 if(Audio.Silent){enabled=false;SceneManager.LoadScene(destination);}
                 return;
             }
-            AdvanceMiss();
-            if (TerminalLock) return;
+            AdvanceMarker();
             var k=Keyboard.current;
             if(k!=null&&k.escapeKey.wasPressedThisFrame){Back();return;}
+            if (TerminalLock) return;
             if(IsBattle&&Match.Outcome==Result.Playing){
                 int previous = Match.Index;
                 Match.Update(Audio.Time,k!=null&&(k.aKey.wasPressedThisFrame||k.aKey.isPressed));
-                if (Match.Index != previous && !Match.Hit)
+                if (Match.Index != previous)
                 {
-                    missedIndex = Match.Index - 1;
+                    resolvedIndex = Match.Index - 1;
                     visualTime = Match.LastChange;
-                    terminalAnchor = Time.unscaledTimeAsDouble;
+                    resolvedAt = Time.unscaledTimeAsDouble;
                 }
                 if(Match.Outcome!=Result.Playing)Audio.Fade();
                 return;

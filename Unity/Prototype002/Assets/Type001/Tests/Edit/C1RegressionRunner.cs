@@ -24,13 +24,31 @@ namespace Type001.Tests
                 EditorApplication.isPlayingOrWillChangePlaymode ||
                 SessionState.GetString(Active, "") != "" || !File.Exists(Request)) return;
             var name = File.ReadAllText(Request).Trim();
-            if (name != "miss" && name != "full" && name != "edit") return;
+            if (name != "miss" && name != "full" && name != "edit" && name != "presentation" && name != "legacy") return;
             var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
             if (scene.isDirty) return;
             var filter = new Filter {
                 testMode = name == "edit" ? TestMode.EditMode : TestMode.PlayMode,
                 assemblyNames = new[] { name == "edit" ? "Type001.Edit" : "Type001.Play" }
             };
+            if (name == "presentation")
+                filter.testNames = new[] { "Type001.Tests.PresentationTests.FinalHit30",
+                    "Type001.Tests.PresentationTests.FinalMiss60",
+                    "Type001.Tests.PresentationTests.HighRate144",
+                    "Type001.Tests.PresentationTests.DurationOverride",
+                    "Type001.Tests.PresentationTests.EscapeEarly",
+                    "Type001.Tests.PresentationTests.EscapeNear",
+                    "Type001.Tests.PresentationTests.EscapeEdge",
+                    "Type001.Tests.PresentationTests.EscapeResult",
+                    "Type001.Tests.PresentationTests.NoEscapeRetry" };
+            if (name == "legacy")
+                filter.testNames = new[] { "Type001.Tests.MissTraversalTests.Miss30",
+                    "Type001.Tests.MissTraversalTests.Miss60",
+                    "Type001.Tests.MissTraversalTests.Miss144",
+                    "Type001.Tests.MissTraversalTests.TerminalMiss",
+                    "Type001.Tests.PlaybackTests.FullTimeline",
+                    "Type001.Tests.PlaybackTests.Walkthrough",
+                    "Type001.Tests.SceneTests.ScheduledPairAndReset" };
             if (name == "miss")
                 filter.testNames = new[] {
                     "Type001.Tests.MissTraversalTests.Miss30",
