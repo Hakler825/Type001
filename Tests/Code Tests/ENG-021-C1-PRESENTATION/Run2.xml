@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 01:04:49Z" duration="403.9376402">
+  <test-suite type="TestSuite" id="1055" name="My project" fullname="My project" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 01:04:49Z" duration="403.937640" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1076" name="Type001.Play.dll" fullname="Unity/Prototype002/Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 01:04:49Z" duration="403.935855" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25412" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1077" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 01:04:49Z" duration="403.934129" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1078" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 01:04:49Z" duration="403.932283" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1064" name="PresentationTests" fullname="Type001.Tests.PresentationTests" classname="Type001.Tests.PresentationTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 01:04:49Z" duration="403.930686" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1068" name="DurationOverride" fullname="Type001.Tests.PresentationTests.DurationOverride" methodname="DurationOverride" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1538630851" result="Passed" start-time="2026-12-16 00:58:05Z" end-time="2026-12-16 00:58:15Z" duration="10.026990" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P override drop=1 fps=59.73 sync=0 flashes=1 seconds=0.2572768 lastFrame=0.0166700 edge=1.89267 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1069" name="EscapeEarly" fullname="Type001.Tests.PresentationTests.EscapeEarly" methodname="EscapeEarly" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1331679530" result="Passed" start-time="2026-12-16 00:58:15Z" end-time="2026-12-16 00:58:55Z" duration="39.414466" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P early inputX=688.289 defeat=37.659333 elapsed=0.038431
+]]></output>
+            </test-case>
+            <test-case id="1071" name="EscapeEdge" fullname="Type001.Tests.PresentationTests.EscapeEdge" methodname="EscapeEdge" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="537407607" result="Passed" start-time="2026-12-16 00:58:55Z" end-time="2026-12-16 00:59:36Z" duration="41.107881" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P edge inputX=1140.000 defeat=37.659333 elapsed=1.723185
+]]></output>
+            </test-case>
+            <test-case id="1070" name="EscapeNear" fullname="Type001.Tests.PresentationTests.EscapeNear" methodname="EscapeNear" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1042775388" result="Passed" start-time="2026-12-16 00:59:36Z" end-time="2026-12-16 01:00:17Z" duration="41.073252" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P near inputX=1120.781 defeat=37.659333 elapsed=1.660263
+]]></output>
+            </test-case>
+            <test-case id="1072" name="EscapeResult" fullname="Type001.Tests.PresentationTests.EscapeResult" methodname="EscapeResult" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1265276326" result="Passed" start-time="2026-12-16 01:00:17Z" end-time="2026-12-16 01:00:58Z" duration="41.194741" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P result inputX=-1.000 defeat=37.659333 elapsed=1.777723
+]]></output>
+            </test-case>
+            <test-case id="1065" name="FinalHit30" fullname="Type001.Tests.PresentationTests.FinalHit30" methodname="FinalHit30" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="164188794" result="Passed" start-time="2026-12-16 01:00:58Z" end-time="2026-12-16 01:02:28Z" duration="90.348466" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="145000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P fps30 drop=1 fps=29.98 sync=0 flashes=1 seconds=0.1666731 lastFrame=0.0333347 edge=1.91400 reset=True
+C1P fps30 drop=2 fps=29.94 sync=0 flashes=1 seconds=0.1666717 lastFrame=0.0333360 edge=1.88067 reset=True
+C1P fps30 drop=3 fps=29.96 sync=0 flashes=1 seconds=0.1671472 lastFrame=0.0333268 edge=1.89000 reset=True
+C1P fps30 drop=4 fps=29.97 sync=0 flashes=1 seconds=0.1666939 lastFrame=0.0333630 edge=1.87800 reset=True
+C1P fps30 drop=5 fps=29.96 sync=0 flashes=1 seconds=0.1666653 lastFrame=0.0333276 edge=1.88733 reset=True
+C1P fps30 drop=6 fps=29.99 sync=0 flashes=1 seconds=0.1666739 lastFrame=0.0333391 edge=1.89667 reset=True
+C1P fps30 drop=7 fps=29.99 sync=0 flashes=1 seconds=0.1667969 lastFrame=0.0333519 edge=1.90600 reset=True
+C1P fps30 drop=8 fps=29.98 sync=0 flashes=1 seconds=0.1671950 lastFrame=0.0333302 edge=1.89400 reset=True
+C1P fps30 drop=9 fps=29.98 sync=0 flashes=1 seconds=0.1666720 lastFrame=0.0333382 edge=1.90333 reset=True
+C1P fps30 drop=10 fps=29.97 sync=0 flashes=1 seconds=0.1667125 lastFrame=0.0333360 edge=1.91267 reset=True
+C1P fps30 drop=11 fps=29.99 sync=0 flashes=1 seconds=0.1666660 lastFrame=0.0333347 edge=-1.00000 reset=True
+C1P fps30 drop=12 fps=29.98 sync=0 flashes=1 seconds=0.1667794 lastFrame=0.0334453 edge=1.88400 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1066" name="FinalMiss60" fullname="Type001.Tests.PresentationTests.FinalMiss60" methodname="FinalMiss60" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="815373192" result="Passed" start-time="2026-12-16 01:02:28Z" end-time="2026-12-16 01:03:59Z" duration="90.327869" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="145000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P fps60 drop=1 fps=59.88 sync=0 flashes=1 seconds=0.1512480 lastFrame=0.0166707 edge=1.89267 reset=True
+C1P fps60 drop=2 fps=59.86 sync=0 flashes=1 seconds=0.1518152 lastFrame=0.0166650 edge=1.88067 reset=True
+C1P fps60 drop=3 fps=59.88 sync=0 flashes=1 seconds=0.1501334 lastFrame=0.0166699 edge=1.89000 reset=True
+C1P fps60 drop=4 fps=59.88 sync=0 flashes=1 seconds=0.1513954 lastFrame=0.0166583 edge=1.87800 reset=True
+C1P fps60 drop=5 fps=59.89 sync=0 flashes=1 seconds=0.1500073 lastFrame=0.0166674 edge=1.88733 reset=True
+C1P fps60 drop=6 fps=59.90 sync=0 flashes=1 seconds=0.1502953 lastFrame=0.0166625 edge=1.87533 reset=True
+C1P fps60 drop=7 fps=59.88 sync=0 flashes=1 seconds=0.1501503 lastFrame=0.0166627 edge=1.88467 reset=True
+C1P fps60 drop=8 fps=59.87 sync=0 flashes=1 seconds=0.1502847 lastFrame=0.0168544 edge=1.89400 reset=True
+C1P fps60 drop=9 fps=59.91 sync=0 flashes=1 seconds=0.1508229 lastFrame=0.0166632 edge=1.88200 reset=True
+C1P fps60 drop=10 fps=59.85 sync=0 flashes=1 seconds=0.1503500 lastFrame=0.0166728 edge=1.89133 reset=True
+C1P fps60 drop=11 fps=59.78 sync=0 flashes=1 seconds=0.1500887 lastFrame=0.0166575 edge=-1.00000 reset=True
+C1P fps60 drop=12 fps=59.66 sync=0 flashes=1 seconds=0.1592648 lastFrame=0.0166676 edge=1.88400 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1067" name="HighRate144" fullname="Type001.Tests.PresentationTests.HighRate144" methodname="HighRate144" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1883872830" result="Passed" start-time="2026-12-16 01:03:59Z" end-time="2026-12-16 01:04:09Z" duration="9.997660" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P fps144 drop=1 fps=142.87 sync=0 flashes=1 seconds=0.1505776 lastFrame=0.0069437 edge=1.89267 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1073" name="NoEscapeRetry" fullname="Type001.Tests.PresentationTests.NoEscapeRetry" methodname="NoEscapeRetry" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1243799325" result="Passed" start-time="2026-12-16 01:04:09Z" end-time="2026-12-16 01:04:49Z" duration="40.434209" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P retry inputX=-1.000 defeat=37.659333 elapsed=1.791161
+Saving results to: Unity\Prototype002\TestResults\C1\presentation-639329794811358104.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

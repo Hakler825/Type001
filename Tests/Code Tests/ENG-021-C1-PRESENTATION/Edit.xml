@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.0552327">
+  <test-suite type="TestSuite" id="1110" name="My project" fullname="My project" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.055233" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1119" name="Type001.Edit.dll" fullname="Unity/Prototype002/Library/ScriptAssemblies/Type001.Edit.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.048872" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25412" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1120" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.048352" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1121" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.048059" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1111" name="RulesTests" fullname="Type001.Tests.RulesTests" classname="Type001.Tests.RulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.047690" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1113" name="EarlyHoldAndMiss" fullname="Type001.Tests.RulesTests.EarlyHoldAndMiss" methodname="EarlyHoldAndMiss" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="1433293620" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.002756" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1112" name="Edges" fullname="Type001.Tests.RulesTests.Edges" methodname="Edges" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="140983027" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.000398" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1118" name="Settings" fullname="Type001.Tests.RulesTests.Settings" methodname="Settings" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="873363463" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.003334" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1117" name="Timeline" fullname="Type001.Tests.RulesTests.Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.035910" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1114" name="Timeline(30,12,Victory,100)" fullname="Type001.Tests.RulesTests.Timeline(30,12,Victory,100)" methodname="Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="1613435700" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.013305" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1115" name="Timeline(60,8,Draw,50)" fullname="Type001.Tests.RulesTests.Timeline(60,8,Draw,50)" methodname="Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="752119428" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.005206" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1116" name="Timeline(144,7,Defeat,35)" fullname="Type001.Tests.RulesTests.Timeline(144,7,Defeat,35)" methodname="Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="1875583187" result="Passed" start-time="2026-12-16 01:12:07Z" end-time="2026-12-16 01:12:07Z" duration="0.015505" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: Unity\Prototype002\TestResults\C1\edit-639329803269030706.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

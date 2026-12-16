@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Failed(Child)" total="9" passed="2" failed="7" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:49:35Z" duration="401.7750111">
+  <test-suite type="TestSuite" id="1027" name="My project" fullname="My project" runstate="Runnable" testcasecount="16" result="Failed" site="Child" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:49:35Z" duration="401.775011" total="9" passed="2" failed="7" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1048" name="Type001.Play.dll" fullname="Unity/Prototype002/Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="16" result="Failed" site="Child" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:49:35Z" duration="401.761061" total="9" passed="2" failed="7" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25412" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1049" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="16" result="Failed" site="Child" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:49:35Z" duration="401.758138" total="9" passed="2" failed="7" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1050" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="16" result="Failed" site="Child" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:49:35Z" duration="401.753393" total="9" passed="2" failed="7" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1036" name="PresentationTests" fullname="Type001.Tests.PresentationTests" classname="Type001.Tests.PresentationTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:49:35Z" duration="401.748365" total="9" passed="2" failed="7" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1040" name="DurationOverride" fullname="Type001.Tests.PresentationTests.DurationOverride" methodname="DurationOverride" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="29074749" result="Failed" start-time="2026-12-16 00:42:53Z" end-time="2026-12-16 00:43:03Z" duration="10.111852" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  no flash on resolution 1, traversal 1, duration 1
+  Expected: <empty>
+  But was:  < "no flash on resolution 1", "traversal 1", "duration 1" >
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Timeline>d__26.MoveNext () [0x0091a] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:187
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P override drop=1 fps=58.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1041" name="EscapeEarly" fullname="Type001.Tests.PresentationTests.EscapeEarly" methodname="EscapeEarly" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1737632001" result="Failed" start-time="2026-12-16 00:43:03Z" end-time="2026-12-16 00:43:42Z" duration="38.668802" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Escape must load menu exactly once
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Terminal>d__32.MoveNext () [0x007ae] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:292
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P early inputX=694.110 defeat=37.659333 elapsed=0.043580
+]]></output>
+            </test-case>
+            <test-case id="1043" name="EscapeEdge" fullname="Type001.Tests.PresentationTests.EscapeEdge" methodname="EscapeEdge" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1292907426" result="Failed" start-time="2026-12-16 00:43:42Z" end-time="2026-12-16 00:44:22Z" duration="40.280684" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Escape must load menu exactly once
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Terminal>d__32.MoveNext () [0x007ae] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:292
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P edge inputX=1140.000 defeat=37.659333 elapsed=1.722649
+]]></output>
+            </test-case>
+            <test-case id="1042" name="EscapeNear" fullname="Type001.Tests.PresentationTests.EscapeNear" methodname="EscapeNear" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1832195593" result="Failed" start-time="2026-12-16 00:44:22Z" end-time="2026-12-16 00:45:03Z" duration="40.232509" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Escape must load menu exactly once
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Terminal>d__32.MoveNext () [0x007ae] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:292
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P near inputX=1125.035 defeat=37.659333 elapsed=1.659548
+]]></output>
+            </test-case>
+            <test-case id="1044" name="EscapeResult" fullname="Type001.Tests.PresentationTests.EscapeResult" methodname="EscapeResult" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="416988708" result="Passed" start-time="2026-12-16 00:45:03Z" end-time="2026-12-16 00:45:44Z" duration="41.225652" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P result inputX=-1.000 defeat=37.659333 elapsed=1.781277
+]]></output>
+            </test-case>
+            <test-case id="1037" name="FinalHit30" fullname="Type001.Tests.PresentationTests.FinalHit30" methodname="FinalHit30" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="839997202" result="Failed" start-time="2026-12-16 00:45:44Z" end-time="2026-12-16 00:47:14Z" duration="90.382551" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="145000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  no flash on resolution 1, traversal 1, duration 1, no flash on resolution 2, duration 2, no flash on resolution 3, traversal 3, duration 3, no flash on resolution 4, traversal 4, duration 4, no flash on resolution 5, traversal 5, duration 5, no flash on resolution 6, traversal 6, duration 6, no flash on resolution 7, traversal 7, duration 7, no flash on resolution 8, traversal 8, duration 8, no flash on resolution 9, traversal 9, duration 9, no flash on resolution 10, traversal 10, duration 10, no flash on resolution 11, boundary precedence, traversal 11, duration 11, no flash on resolution 12, traversal 12, duration 12
+  Expected: <empty>
+  But was:  < "no flash on resolution 1", "traversal 1", "duration 1", "no flash on resolution 2", "duration 2", "no flash on resolution 3", "traversal 3", "duration 3", "no flash on resolution 4", "traversal 4"... >
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Timeline>d__26.MoveNext () [0x0091a] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:187
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P fps30 drop=1 fps=29.97 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=2 fps=29.99 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=1.88067 reset=True
+C1P fps30 drop=3 fps=29.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=4 fps=29.97 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=5 fps=29.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=6 fps=29.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=7 fps=29.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=8 fps=29.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=9 fps=29.97 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=10 fps=29.94 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=11 fps=29.97 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps30 drop=12 fps=29.98 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1038" name="FinalMiss60" fullname="Type001.Tests.PresentationTests.FinalMiss60" methodname="FinalMiss60" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1683090786" result="Failed" start-time="2026-12-16 00:47:14Z" end-time="2026-12-16 00:48:44Z" duration="90.336091" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="145000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  no flash on resolution 1, traversal 1, duration 1, no flash on resolution 2, duration 2, no flash on resolution 3, traversal 3, duration 3, no flash on resolution 4, traversal 4, duration 4, no flash on resolution 5, traversal 5, duration 5, no flash on resolution 6, traversal 6, duration 6, no flash on resolution 7, traversal 7, duration 7, no flash on resolution 8, traversal 8, duration 8, no flash on resolution 9, traversal 9, duration 9, no flash on resolution 10, traversal 10, duration 10, no flash on resolution 11, boundary precedence, traversal 11, duration 11, no flash on resolution 12, duration 12
+  Expected: <empty>
+  But was:  < "no flash on resolution 1", "traversal 1", "duration 1", "no flash on resolution 2", "duration 2", "no flash on resolution 3", "traversal 3", "duration 3", "no flash on resolution 4", "traversal 4"... >
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Timeline>d__26.MoveNext () [0x0091a] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:187
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P fps60 drop=1 fps=59.84 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=2 fps=59.89 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=1.88067 reset=True
+C1P fps60 drop=3 fps=59.61 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=4 fps=59.88 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=5 fps=59.89 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=6 fps=59.93 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=7 fps=59.95 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=8 fps=59.94 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=9 fps=59.96 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=10 fps=59.93 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=11 fps=59.70 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+C1P fps60 drop=12 fps=59.55 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=1.88400 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1039" name="HighRate144" fullname="Type001.Tests.PresentationTests.HighRate144" methodname="HighRate144" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1741213714" result="Failed" start-time="2026-12-16 00:48:44Z" end-time="2026-12-16 00:48:54Z" duration="10.013544" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  no flash on resolution 1, traversal 1, duration 1
+  Expected: <empty>
+  But was:  < "no flash on resolution 1", "traversal 1", "duration 1" >
+]]></message>
+                <stack-trace><![CDATA[at Type001.Tests.PresentationTests+<Timeline>d__26.MoveNext () [0x0091a] in Unity\Prototype002\Assets\Type001\Tests\Play\PresentationTests.cs:187
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@952f6b43970a\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[C1P fps144 drop=1 fps=142.70 sync=0 flashes=0 seconds=0.0000000 lastFrame=0.0000000 edge=-1.00000 reset=True
+]]></output>
+            </test-case>
+            <test-case id="1045" name="NoEscapeRetry" fullname="Type001.Tests.PresentationTests.NoEscapeRetry" methodname="NoEscapeRetry" classname="Type001.Tests.PresentationTests" runstate="Runnable" seed="1801212352" result="Passed" start-time="2026-12-16 00:48:54Z" end-time="2026-12-16 00:49:35Z" duration="40.458262" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="80000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[C1P retry inputX=-1.000 defeat=37.659333 elapsed=1.781877
+Saving results to: Unity\Prototype002\TestResults\C1\presentation-639329785710639334.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
