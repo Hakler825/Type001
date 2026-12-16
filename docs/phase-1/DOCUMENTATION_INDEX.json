@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 C1 testing considered sufficient by owner; VERIFY evidence and owner feedback retained; owner-approved A-input and presentation refinements, 0.0.25 intermediate planning target; G0 and exact played ZIP/checklist pending; 0.0.3 planning only",
+  "status": "0.0.2 C1 testing sufficient by owner; 0.0.25 two-slice planning target (polished A then independent S after G0 and separate gates); exact ZIP/checklist/G0 pending; 0.0.3 planning only",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -57,7 +57,8 @@
     "Tests/Code Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md",
     "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md",
     "Tests/Code Tests/ENG-021-C1-VERIFY/README.md",
-    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md"
+    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md",
+    "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -106,7 +107,8 @@
     "docs/reviews/ENG-021-C1_GPT_REVIEW_2026-12-15.md",
     "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md",
     "Tests/Code Tests/ENG-021-C1-VERIFY/README.md",
-    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md"
+    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md",
+    "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md"
   ],
   "working_ideas": {
     "narrative": "Lore/LORE_IDEAS.md",
