@@ -33,7 +33,7 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 
 [Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
 
-[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. [Two-slice 0.0.25 proposal — administrative review only](docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md). No new Codex dispatch.
+[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. [Two-slice 0.0.25 planning — approved with conditions](docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md) · [ENG-025-S1 work order — draft for exact-file review](docs/implementation/ENG-025-S1_CODEX_ASSIGNMENT.md) · [New owner checklist — draft](docs/implementation/ENG-025-S1_OWNER_CHECKLIST.md). Owner confirms S1 G0 before any S work starts. No new Codex dispatch.
 
 ## Required reading for every project review
 

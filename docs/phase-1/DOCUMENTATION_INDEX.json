@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 C1 testing sufficient by owner; 0.0.25 two-slice planning target (polished A then independent S after G0 and separate gates); exact ZIP/checklist/G0 pending; 0.0.3 planning only",
+  "status": "0.0.2 C1 testing sufficient; owner confirms staged 0.0.25 S1 G0 before any S work; S1 draft exact-file work order/checklist prepared; G0 and prior ZIP hash pending; 0.0.3 planning only",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -57,8 +57,7 @@
     "Tests/Code Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md",
     "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md",
     "Tests/Code Tests/ENG-021-C1-VERIFY/README.md",
-    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md",
-    "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md"
+    "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md"
   ],
   "historical": [
     "history/foundation-v1/README.md",
@@ -108,12 +107,28 @@
     "docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md",
     "Tests/Code Tests/ENG-021-C1-VERIFY/README.md",
     "Tests/Code Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md",
-    "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md"
+    "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md",
+    "docs/implementation/ENG-025-S1_CODEX_ASSIGNMENT.md",
+    "docs/implementation/ENG-025-S1_OWNER_CHECKLIST.md"
   ],
   "working_ideas": {
     "narrative": "Lore/LORE_IDEAS.md",
     "expanded_general": "Lore/EXPANDED_IDEAS.md",
     "status": "Working brainstorm with source/status attribution; not blanket canon or implementation approval",
     "associated_materials": "Follow README links and indexes; inspect linked attachments within review scope and report limitations"
-  }
+  },
+  "draft_and_planning": [
+    {
+      "path": "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md",
+      "status": "planning approved with conditions; not a work order or dispatch"
+    },
+    {
+      "path": "docs/implementation/ENG-025-S1_CODEX_ASSIGNMENT.md",
+      "status": "draft exact-file review candidate; not approved or dispatched"
+    },
+    {
+      "path": "docs/implementation/ENG-025-S1_OWNER_CHECKLIST.md",
+      "status": "draft owner physical acceptance template; no pass/G0"
+    }
+  ]
 }
