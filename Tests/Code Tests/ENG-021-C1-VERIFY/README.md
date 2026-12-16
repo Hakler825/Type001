@@ -85,3 +85,5 @@ Four local game-window captures preserve the baseline, first post-A observation 
 - Prior flash evidence remains sampled state (F-3), and repeatability remains limited to one Editor session (F-4). No brightness changes (F-6). Hashing stayed offline (F-7). Existing assertions and evidence remain intact (F-8). No Editor operation, regression rerun, rebuild, repair, metrics update or next-stage work occurred.
 
 Authored by Codex under ENG-021-C1-VERIFY.
+
+GPT documentation note (2026-12-16): [Lead Designer playtest feedback](Lead-Designer-Playtest-2026-12-16.md) is owner-sourced PHYSICAL feedback, not Codex engineering evidence or an additional test pass.
