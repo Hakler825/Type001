@@ -8,6 +8,10 @@ namespace Type001
         public int start = 50, reward = 5, penalty = 10, minimum = 0, maximum = 100;
         public double duration = 90, window = .3, bpm = 128;
         public int[] beats = {16,32,48,64,80,96,112,128,144,160,176,184};
+        public const double TravelBeats = 4.0;
+        public const double CommitmentLeadBeats = 4.0;
+        public double Travel => TravelBeats * 60 / bpm;
+        public double Lead => CommitmentLeadBeats * 60 / bpm;
         public double At(int i) => beats[i] * 60 / bpm;
     }
 

@@ -20,6 +20,15 @@ namespace Type001
         internal double MeterTime => Traversing ? visualTime : Audio.Time;
         bool TerminalLock => Traversing && Match.Outcome != Result.Playing;
 
+        public string Cue => !IsBattle || Match.Outcome != Result.Playing ? "" :
+            Match.Open(Audio.Time) ? "PRESS  A" : double.IsInfinity(Match.Next) ? "FINAL BARS" :
+            $"NEXT DROP    /    {(float)(Match.Next - Audio.Time):0.0} s";
+        public string ResultLabel => !IsBattle || (!Traversing && Match.Outcome != Result.Playing) ||
+            MeterTime - Match.LastChange >= 1.45 ? "" :
+            Match.Hit ? "HIT   +" + rules.reward : "MISS   -" + rules.penalty;
+        public string IdleHint => IsBattle && (Traversing || Match.Outcome == Result.Playing) &&
+            ResultLabel.Length == 0 ? "Press A as the white line enters the blue zone" : "";
+
         void AdvanceMarker()
         {
             if (!Traversing) return;

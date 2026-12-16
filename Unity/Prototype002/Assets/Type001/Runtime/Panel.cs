@@ -79,16 +79,15 @@ namespace Type001
             if(!st.Traversing && m.Outcome!=Result.Playing){
                 Text(m.Outcome.ToString(),0,298,66,m.Outcome==Result.Defeat?pink:mint,1280);Buttons(st,end);return;
             }
-            float until=(float)(m.Next-t);bool open=m.Open(t);
-            if(m.Outcome==Result.Playing) Text(open?"PRESS  A":float.IsInfinity(until)?"FINAL BARS":$"NEXT DROP    /    {until:0.0} s",0,326,33,open?white:grey,1280);
+            Text(st.Cue,0,326,33,m.Open(t)?white:grey,1280);
             Box(140,405,1000,72,st.Flashing ? (m.Hit ? hitStrip : missStrip) : slate);
             for(int i=0;i<=8;i++)Box(140+125*i,424,2,34,grey);
             float width=(float)(125*r.window*r.bpm/60);
             Box(640-width/2,405,width,72,zone);
             float pos=MeterX(st);
             Box(pos-4,395,8,92,white);
-            if(st.MeterTime-m.LastChange<1.45)Text(m.Hit?"HIT   +"+r.reward:"MISS   -"+r.penalty,0,505,38,m.Hit?mint:pink,1280);
-            else Text("Press A as the white line enters the blue zone",0,520,23,grey,1280);
+            if(st.ResultLabel.Length != 0) Text(st.ResultLabel,0,505,38,m.Hit?mint:pink,1280);
+            else Text(st.IdleHint,0,520,23,grey,1280);
         }
     }
 }
