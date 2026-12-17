@@ -5,7 +5,7 @@ A story-driven music-career RPG with actual music creation, live competition and
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. ENG-025 Slice 1 source and test evidence merged in [PR #54](https://github.com/Hakler825/Type001/pull/54). **G2 is on hold at 25/27 passing.** Candidate packaging and owner G0 are pending.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. ENG-025 Slice 1 source and test evidence merged in [PR #54](https://github.com/Hakler825/Type001/pull/54). **G3 automated checks passed as reported by Codex and cross-checked by Claude. G3 evidence publication and test-diff review are pending. G4 awaits owner authorization.** Candidate packaging and owner G0 are pending.
 
 ## Latest engineering progress — 2026-12-16
 
@@ -28,7 +28,7 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | NC-13 / NC-21 | Open; NC-13 closure deferred, NC-21 stays open |
 | Stage P | Held |
 | C2 / C3 / S lane | C2 and C3 remain outside ENG-025. Slice 2 engineering is staged after Slice 1 delivery under RO-1 Rev 4. S timing is PROVISIONAL-C2, with separate push authority and owner acceptance pending. |
-| 0.0.25 | Intermediate prototype target. Slice 1 source is merged and G2 is held. Candidate ZIP delivery is pending. |
+| 0.0.25 | Intermediate prototype target. Slice 1 source is merged. G2 was held at 25/27, followed by passing G3 automated checks on Codex’s local tree. Candidate ZIP delivery is pending. |
 | 0.0.3 | Not reached |
 
 [Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
@@ -42,9 +42,10 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | R0 / R1 | Codex reported 22 existing cases passed on each tree (44 executions before gameplay changes). |
 | [G1 / R2](Tests/Code%20Tests/ENG-025/Slice1/G1/README.md) | 11/27 passed on the pre-implementation tree. Both suites completed and reproduced the four required behavioral failures. |
 | [R2b](Tests/Code%20Tests/ENG-025/Slice1/R2b/README.md) | 9/27 passed on the pre-implementation tree after test refinements. |
-| [G2](Tests/Code%20Tests/ENG-025/Slice1/G2/README.md) | **HOLD.** EditMode 12/12, PlayMode 13/15. `P03_Cues` and `P05_PriorHit` failed the final-edge timing assertion at 88.134 s against an 88.130 s limit. The cause remains unconfirmed. |
+| [G2](Tests/Code%20Tests/ENG-025/Slice1/G2/README.md) | **HOLD.** EditMode 12/12, PlayMode 13/15. `P03_Cues` and `P05_PriorHit` failed the final-edge timing assertion at 88.134 s against an 88.130 s limit. Claude’s measurement-artifact explanation is **MODEL**. The original failing traces are unavailable. |
+| G3 | Corrected PlayMode check 15/15, R3 61/61, R4 45/45. **121/121 executions across 49 distinct cases**, per Codex and Claude’s ACPR-008 review. Publication pending. |
 
-G1, R2b and G2 exercised the same 27-case set across three stages. Published XML supports their counts. G3 regression and repeatability, the full display-size and contrast/flash checks, candidate ZIP delivery and owner hardware acceptance remain pending. Official project progress is 0.2%.
+G1, R2b and G2 exercised the same 27-case set across three stages. Published XML supports their counts. G3 covered three Editor window sizes across two aspect ratios. Sampled contrast and flash measurements met the stated limits. A third aspect ratio, candidate ZIP delivery and owner hardware acceptance remain pending. Official project progress is 0.2%.
 
 [Current resume order (RO-1 Rev 4)](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) · [Earlier ACPR-007 recovery record](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md)
 

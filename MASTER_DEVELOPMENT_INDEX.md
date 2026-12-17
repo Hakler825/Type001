@@ -82,3 +82,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 - Keep [machine-readable metrics](DEVELOPMENT_METRICS.json) and [progress log](DEVELOPMENT_PROGRESS_LOG.md) synchronized in the same PR. GPT and Claude review independently; owner resolves disagreements.
 
 Owner-approved intermediate scores: MDI-1-1 Narrative Development = 2/100 for preliminary story direction; MDI-1-2 Worldbuilding & Lore = 1/100 for preliminary world premise. Both are below Initiated (10); no finalized canon, plot or system certification. Conceptual maturity stays 60/100. Owner's subsequent manual MDI update establishes Game Design & Systems Architecture 1/100, Competitive Encounters & Legend Systems 2/100 and Technical Infrastructure 1/100. All other 21 categories remain zero. These are below Initiated and not certified. Owner-reported overall completion: 0.2/100 (0.2%); not a calculated weighted aggregate. Category weights remain pending.
+
+## Engineering evidence checkpoint — 2026-12-16
+
+ENG-025 Slice 1 source is merged. The G3 report records 121 passing automated executions across 49 distinct cases, with publication and test-diff review pending. G4 awaits owner authorization and G0 remains held. Official completion remains **0.2/100 (0.2%)**. See the [root README test evidence](README.md#eng-025-test-evidence).
