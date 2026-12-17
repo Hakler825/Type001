@@ -5,7 +5,7 @@ A story-driven music-career RPG with actual music creation, live competition and
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. No 0.0.25 or 0.0.3 build or G0 grant.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. ENG-025 Slice 1 source and test evidence merged in [PR #54](https://github.com/Hakler825/Type001/pull/54). [PR #59](https://github.com/Hakler825/Type001/pull/59) merged the G3 test-only correction and evidence. The 0.0.25 Slice 1 candidate was delivered privately. **G4 remains held at 60/61 regression executions.** The owner reported successful physical checks and selected the physical-verification route before G0 (Path A). Formal G0 remains held.
 
 ## Latest engineering progress — 2026-12-16
 
@@ -22,18 +22,40 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | C1 VERIFY — T021-21 | PASS: both ZIP hashes, both DLL hashes, 426/426 files matched; presentation launch/exit (Codex-reported) |
 | C1 VERIFY — T021-23 | INSUFFICIENT EVIDENCE: simulated A/Escape, including retest; no confirmed defect |
 | Owner standalone playtest | Owner reports green hits/red misses, W/S, Enter and Escape working; exact played ZIP unconfirmed; full checklist still pending |
-| Owner-approved refinement direction | One attempt per active A drop; off-target press immediately misses; NEXT DROP removed; retain PRESS A only for uncommitted opportunities, FINAL BARS, clock, target and feedback; tighter, flashier UI. Scope/test review pending; not implemented |
+| ENG-025 Slice 1 | One-attempt A input and a code-drawn HUD are implemented on `main`. Early presses commit a miss, the match clock remains, and NEXT DROP was removed. |
 | F-5 variance | Owner accepts specific #41/#42 exception; evidence-before-merge rule retained |
 | G0 / administrative acceptance | Owner selects hold pending newly built, hashed and physically verified refinements; existing ZIP hash and checklist pending; never accept launcher hash alone |
 | NC-13 / NC-21 | Open; NC-13 closure deferred, NC-21 stays open |
 | Stage P | Held |
-| C2 / C3 / S lane | Not authorized; C3 separate confirmed; future A/S lane commitment independent |
-| 0.0.25 | Owner-directed intermediate prototype target: polished A mechanics/UI, then independent S lane after G0 and separate authorizations; planning only, no build |
+| C2 / C3 / S lane | C2 and C3 remain outside ENG-025. Slice 2 engineering is staged after Slice 1 delivery under RO-1 Rev 4. S timing is PROVISIONAL-C2, with separate push authority and owner acceptance pending. |
+| 0.0.25 | Slice 1 candidate delivered privately. Owner playtest observations are recorded below. G4 regression follow-up and formal G0 remain pending. |
 | 0.0.3 | Not reached |
 
 [Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
 
-[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. [Two-slice 0.0.25 planning — approved with conditions](docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md) · [ENG-025-S1 work order — draft for exact-file review](docs/implementation/ENG-025-S1_CODEX_ASSIGNMENT.md) · [New owner checklist — draft](docs/implementation/ENG-025-S1_OWNER_CHECKLIST.md). Owner confirms S1 G0 before any S work starts. No new Codex dispatch.
+[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing was considered sufficient by the owner. Formal artifact acceptance remains held.
+
+## ENG-025 test evidence
+
+| Run | Recorded result |
+|---|---|
+| R0 / R1 | Codex reported 22 existing cases passed on each tree (44 executions before gameplay changes). |
+| [G1 / R2](Tests/Code%20Tests/ENG-025/Slice1/G1/README.md) | 11/27 passed on the pre-implementation tree. Both suites completed and reproduced the four required behavioral failures. |
+| [R2b](Tests/Code%20Tests/ENG-025/Slice1/R2b/README.md) | 9/27 passed on the pre-implementation tree after test refinements. |
+| [G2](Tests/Code%20Tests/ENG-025/Slice1/G2/README.md) | **HOLD.** EditMode 12/12, PlayMode 13/15. `P03_Cues` and `P05_PriorHit` failed the final-edge timing assertion at 88.134 s against an 88.130 s limit. Claude’s measurement-artifact explanation is **MODEL**. The original failing traces are unavailable. |
+| [G3](Tests/Code%20Tests/ENG-025/Slice1/G3/README.md) | Corrected PlayMode check 15/15, R3 61/61, R4 45/45. **121/121 executions across 49 distinct cases**, as recorded in the published Codex report. |
+| G4 | Candidate and manifest verified. 60/61 executions passed (48/49 distinct). `Walkthrough` failed on late observed input. Codex marked the gate HOLD. |
+| [Order 2](Tests/Code%20Tests/ENG-025/Slice1/Order2/README.md) | 198/198 model probes matched the frozen rules. The exact-edge discrepancy was reproduced in diagnostics. The earlier owner-reported inside-box miss remained unresolved by Codex. |
+
+G1, R2b and G2 exercised the same 27-case set across three stages. Published XML supports their counts. G3 covered three Editor window sizes across two aspect ratios. Sampled contrast and flash measurements met the stated limits. G4 added a third aspect ratio in the Editor. Sustained 144 FPS and the isolated legacy rerun remain open. Official weighted project completion is 0.40%.
+
+**Owner playtest — 2026-12-17 (owner-reported PHYSICAL).** The owner reported testing the latest Slice 1 candidate in both the Windows executable and Unity Editor Play mode. Physical A and Escape, menus, navigation and sound worked. Fresh presses across the center square registered hits with green feedback. Pressing A early committed one red miss, with no rescue by mashing. The removed `NEXT DROP` countdown stayed absent. The owner signed off on these observations and selected Path A: continue physical verification before deciding G0, with C2 deferral of the exact-edge finding still pending. The exact played ZIP remains unconfirmed pending the owner-derived hash. The full checklist and formal G0 also remain pending. [Admin review](docs/reviews/ACPR-009_REV2_ENG-025_G4_ORDER2_FULL_ADMIN_REPORT_AND_ORDER3_DECISION_2026-12-17.md).
+
+[Current resume order (RO-1 Rev 4)](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) · [Earlier ACPR-007 recovery record](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md)
+
+## After a successful 0.0.3
+
+GPT reviewed the owner and Admin’s post-0.0.3 proposal on 2026-12-17. The proposal covers an original retro 2D mood pass with three animated backgrounds and a small DJ under the lanes, plus a separate solo performance mode with score-building and gig earnings. The opponent-based 50/50 contest remains the battle format. Both workstreams are in planning and require separate owner dispatch before implementation. [Read the proposal and review acknowledgement](docs/implementation/PROPOSAL_RETRO_MOOD_PASS_AND_PERFORMANCE_MODE_OWNER_AND_ADMIN_2026-12-16.md).
 
 ## Required reading for every project review
 
@@ -54,17 +76,17 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 ## Development completion
 
-**Overall project completion: 0.2% (0.2/100)** · Conceptual maturity: 60/100 · Certified systems: 0/26. Owner-reported completion; weighted calculation pending.
+**Overall project completion: 0.40% (0.40/100)** · Conceptual maturity: 60/100 · Certified systems: 0/26. Calculated using equal category weights within each department.
 
 | Category | Completion |
 |---|---:|
 | Narrative Development | 2/100 |
 | Worldbuilding & Lore | 1/100 |
 | Game Design & Systems Architecture | 1/100 |
-| Competitive Encounters & Legend Systems | 2/100 |
-| Technical Infrastructure | 1/100 |
+| Competitive Encounters & Legend Systems | 3/100 |
+| Technical Infrastructure | 2/100 |
 
-All other 21 categories remain at zero. Updated 2026-12-15.
+All other 21 categories remain at zero. Updated 2026-12-16.
 
 [Master Development Index](MASTER_DEVELOPMENT_INDEX.md) · [Machine-readable metrics](DEVELOPMENT_METRICS.json) · [Progress log](DEVELOPMENT_PROGRESS_LOG.md). Completion tracking is separate from the roadmap; recording ideas does not certify a completed system.
 

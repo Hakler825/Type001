@@ -20,3 +20,7 @@ PRs #41/#42 merged; Claude accepted engineering evidence only. GPT read all six 
 See the [main README — current implementation and latest engineering progress](../README.md#current-implementation) for the authoritative current-status summary.
 
 [Administrative reconciliation](../docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [Standalone verification](../Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](../Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md). Earlier dated checkpoint entries are historical.
+
+## ENG-025 Slice 1 evidence — 2026-12-16
+
+[G1 / R2](Code%20Tests/ENG-025/Slice1/G1/README.md) · [R2b](Code%20Tests/ENG-025/Slice1/R2b/README.md) · [G2](Code%20Tests/ENG-025/Slice1/G2/README.md). See the [root README](../README.md#eng-025-test-evidence) for current results and gate status.

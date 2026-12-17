@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 C1 testing sufficient; owner confirms staged 0.0.25 S1 G0 before any S work; S1 draft exact-file work order/checklist prepared; G0 and prior ZIP hash pending; 0.0.3 planning only",
+  "status": "ENG-025 G3 evidence published; G4 candidate delivered with regression hold; Order 2 complete; owner selected physical verification before G0 (Path A); exact-edge disposition pending; G0 held",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -117,6 +117,52 @@
     "status": "Working brainstorm with source/status attribution; not blanket canon or implementation approval",
     "associated_materials": "Follow README links and indexes; inspect linked attachments within review scope and report limitations"
   },
+  "eng_025_records": [
+    {
+      "path": "docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md",
+      "status": "current ENG-025 resume order"
+    },
+    {
+      "path": "docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV2_DRAFT_2026-12-16.md",
+      "status": "superseded by RO-1 Rev 4"
+    },
+    {
+      "path": "docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md",
+      "status": "historical R2 recovery plan"
+    },
+    {
+      "path": "docs/reviews/ENG-025_CODEX_INTERIM_REPORT_2026-12-16.md",
+      "status": "historical R0/R1 and interrupted R2 report"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/G1/README.md",
+      "status": "published pre-implementation evidence"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/R2b/README.md",
+      "status": "published pre-implementation evidence"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/G2/README.md",
+      "status": "merged evidence, gate held"
+    },
+    {
+      "path": "docs/reviews/EXTERNAL_REVIEW_GROK_2026-12-16.md",
+      "status": "external, non-authoritative"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/G3/README.md",
+      "status": "published G3 evidence"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/Order2/README.md",
+      "status": "Codex Order 2 timing report; HOLD recommendation"
+    },
+    {
+      "path": "docs/reviews/ACPR-009_REV2_ENG-025_G4_ORDER2_FULL_ADMIN_REPORT_AND_ORDER3_DECISION_2026-12-17.md",
+      "status": "current Admin review; supersedes shorter ACPR-009"
+    }
+  ],
   "draft_and_planning": [
     {
       "path": "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md",

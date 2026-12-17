@@ -99,3 +99,15 @@ See the [main README — current implementation and latest engineering progress]
 
 ## Owner decisions — 2026-12-16
 [Q1–Q16 responses and 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). F-5 accepted for the specific historical #41/#42 variance; NC-13 closure deferred/kept open, NC-21 kept open, C3 separation confirmed. G0 held and owner ZIP hash/checklist pending. Future implementation and lane work remain separately authorized only; no gate, CAR closure, MDI or milestone credit change.
+
+## ENG-025 Slice 1 checkpoint — 2026-12-16
+
+[PR #54](https://github.com/Hakler825/Type001/pull/54) merged the Slice 1 source and evidence. G2 remains held with two failed final-edge assertions. Record the merge and gate as separate events. Owner and admin reconciliation of the merge sequence is pending. See the [test checkpoint](README.md#eng-025-test-evidence) and [published gate report](Tests/Code%20Tests/ENG-025/Slice1/G2/Gate-report.md).
+
+[RO-1 Rev 4](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) supersedes Rev 2 and records the owner's correction that 150 credits was the prior window's remaining balance. [ACPR-007](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md) and the [interim report](docs/reviews/ENG-025_CODEX_INTERIM_REPORT_2026-12-16.md) document the earlier R2 stall. G1 recovery subsequently produced both XML sets. G0 remains held.
+
+## ENG-025 G3 checkpoint — 2026-12-16
+
+G3 automated checks passed as reported by Codex and cross-checked by Claude. G3 evidence publication and test-diff review are pending. G4 awaits owner authorization. Codex reported 121/121 automated executions across 49 distinct cases. Claude re-derived the counts from the supplied XML. The local test-only correction `cfc1aab` and evidence commit `fcbf83c` were unpublished at this check. Record each merge and each gate as separate events. ACPR-008 reports that the owner merged PRs #53 and #54 about one to two minutes after opening despite the hold language in the PR bodies.
+
+ACPR-008 and the deferred ledger await owner upload. Three Editor window sizes were tested across two aspect ratios. A true third aspect remains open under D-08. C2 candidate D-28 tracks baseline audio-clock quantization (0 or 21.33 ms steps, with 22% repeated samples in the reviewed traces). The owner accepted the opponent-based 50/50 format. Solo scoring, cosmic background and DJ character remain ideas. Combo and accuracy remain Codex suggestions.
