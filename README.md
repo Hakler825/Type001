@@ -49,6 +49,10 @@ G1, R2b and G2 exercised the same 27-case set across three stages. Published XML
 
 [Current resume order (RO-1 Rev 4)](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) · [Earlier ACPR-007 recovery record](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md)
 
+## After a successful 0.0.3
+
+GPT reviewed the owner and Admin’s post-0.0.3 proposal on 2026-12-17. The proposal covers an original retro 2D mood pass with three animated backgrounds and a small DJ under the lanes, plus a separate solo performance mode with score-building and gig earnings. The opponent-based 50/50 contest remains the battle format. Both workstreams are in planning and require separate owner dispatch before implementation. [Read the proposal and review acknowledgement](docs/implementation/PROPOSAL_RETRO_MOOD_PASS_AND_PERFORMANCE_MODE_OWNER_AND_ADMIN_2026-12-16.md).
+
 ## Required reading for every project review
 
 Read this README and [AGENTS.md](AGENTS.md), then the current files and associated materials linked below. The [Lore ideas](Lore/LORE_IDEAS.md) and [Expanded ideas](Lore/EXPANDED_IDEAS.md) are required review context, including when checking the project from another chat or AI client.

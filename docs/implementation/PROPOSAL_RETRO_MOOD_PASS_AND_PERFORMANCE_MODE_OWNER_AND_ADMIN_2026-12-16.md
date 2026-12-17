@@ -49,3 +49,9 @@ Draft M-1 and the specs for M-2 to M-5 as planning documents, add the idea-log e
 
 ## 8. Non-claims
 No implementation, art, test result, acceptance, G0, closure or progress credit. Rendering cost is not measured. Owner statements are REPORTED.
+
+## GPT review acknowledgement — 2026-12-17
+
+GPT reviewed this proposal on `main` at `0b993fc5c20b65951ec5e3bdd1d171e0d6758214` and recorded it as planning context for after a successful 0.0.3. The proposed mood pass covers original retro 2D visuals, three animated background moods, a small DJ figure and deterministic settings for tests. The proposed solo performance mode starts at zero and builds score and gig earnings separately from the accepted 50/50 opponent-based battle format. Creative details, scoring, payouts and acceptance criteria remain open.
+
+This acknowledgement records the review. Implementation requires separate owner dispatch.
