@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "0.0.2 C1 testing sufficient; owner confirms staged 0.0.25 S1 G0 before any S work; S1 draft exact-file work order/checklist prepared; G0 and prior ZIP hash pending; 0.0.3 planning only",
+  "status": "ENG-025 Slice 1 source merged; G3 local automated results reported passing; evidence publication and G4 owner authorization pending; G0 held",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -145,6 +145,10 @@
     {
       "path": "Tests/Code Tests/ENG-025/Slice1/G2/README.md",
       "status": "merged evidence, gate held"
+    },
+    {
+      "path": "docs/reviews/EXTERNAL_REVIEW_GROK_2026-12-16.md",
+      "status": "external, non-authoritative"
     }
   ],
   "draft_and_planning": [
