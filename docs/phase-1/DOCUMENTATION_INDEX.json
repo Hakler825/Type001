@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "ENG-025 G3 evidence published; G4 candidate delivered with regression hold; Order 2 complete; owner selected Path A; G0 held",
+  "status": "ENG-025 G3 evidence published; G4 candidate delivered with regression hold; Order 2 complete; owner selected physical verification before G0 (Path A); exact-edge disposition pending; G0 held",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
