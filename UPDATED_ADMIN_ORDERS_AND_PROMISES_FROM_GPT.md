@@ -99,3 +99,9 @@ See the [main README — current implementation and latest engineering progress]
 
 ## Owner decisions — 2026-12-16
 [Q1–Q16 responses and 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). F-5 accepted for the specific historical #41/#42 variance; NC-13 closure deferred/kept open, NC-21 kept open, C3 separation confirmed. G0 held and owner ZIP hash/checklist pending. Future implementation and lane work remain separately authorized only; no gate, CAR closure, MDI or milestone credit change.
+
+## ENG-025 Slice 1 checkpoint — 2026-12-16
+
+[PR #54](https://github.com/Hakler825/Type001/pull/54) merged the Slice 1 source and evidence. G2 remains held with two failed final-edge assertions. Record the merge and gate as separate events. Owner and admin reconciliation of the merge sequence is pending. See the [test checkpoint](README.md#eng-025-test-evidence) and [published gate report](Tests/Code%20Tests/ENG-025/Slice1/G2/Gate-report.md).
+
+[RO-1 Rev 4](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) supersedes Rev 2 and records the owner's correction that 150 credits was the prior window's remaining balance. [ACPR-007](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md) and the [interim report](docs/reviews/ENG-025_CODEX_INTERIM_REPORT_2026-12-16.md) document the earlier R2 stall. G1 recovery subsequently produced both XML sets. G0 remains held.

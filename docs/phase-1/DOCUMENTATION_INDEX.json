@@ -117,6 +117,36 @@
     "status": "Working brainstorm with source/status attribution; not blanket canon or implementation approval",
     "associated_materials": "Follow README links and indexes; inspect linked attachments within review scope and report limitations"
   },
+  "eng_025_records": [
+    {
+      "path": "docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md",
+      "status": "current ENG-025 resume order"
+    },
+    {
+      "path": "docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV2_DRAFT_2026-12-16.md",
+      "status": "superseded by RO-1 Rev 4"
+    },
+    {
+      "path": "docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md",
+      "status": "historical R2 recovery plan"
+    },
+    {
+      "path": "docs/reviews/ENG-025_CODEX_INTERIM_REPORT_2026-12-16.md",
+      "status": "historical R0/R1 and interrupted R2 report"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/G1/README.md",
+      "status": "published pre-implementation evidence"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/R2b/README.md",
+      "status": "published pre-implementation evidence"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/G2/README.md",
+      "status": "merged evidence, gate held"
+    }
+  ],
   "draft_and_planning": [
     {
       "path": "docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md",

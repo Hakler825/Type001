@@ -5,7 +5,7 @@ A story-driven music-career RPG with actual music creation, live competition and
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. No 0.0.25 or 0.0.3 build or G0 grant.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. ENG-025 Slice 1 source and test evidence merged in [PR #54](https://github.com/Hakler825/Type001/pull/54). **G2 is on hold at 25/27 passing.** Candidate packaging and owner G0 are pending.
 
 ## Latest engineering progress — 2026-12-16
 
@@ -22,18 +22,31 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | C1 VERIFY — T021-21 | PASS: both ZIP hashes, both DLL hashes, 426/426 files matched; presentation launch/exit (Codex-reported) |
 | C1 VERIFY — T021-23 | INSUFFICIENT EVIDENCE: simulated A/Escape, including retest; no confirmed defect |
 | Owner standalone playtest | Owner reports green hits/red misses, W/S, Enter and Escape working; exact played ZIP unconfirmed; full checklist still pending |
-| Owner-approved refinement direction | One attempt per active A drop; off-target press immediately misses; NEXT DROP removed; retain PRESS A only for uncommitted opportunities, FINAL BARS, clock, target and feedback; tighter, flashier UI. Scope/test review pending; not implemented |
+| ENG-025 Slice 1 | One-attempt A input and a code-drawn HUD are implemented on `main`. Early presses commit a miss, the match clock remains, and NEXT DROP was removed. |
 | F-5 variance | Owner accepts specific #41/#42 exception; evidence-before-merge rule retained |
 | G0 / administrative acceptance | Owner selects hold pending newly built, hashed and physically verified refinements; existing ZIP hash and checklist pending; never accept launcher hash alone |
 | NC-13 / NC-21 | Open; NC-13 closure deferred, NC-21 stays open |
 | Stage P | Held |
-| C2 / C3 / S lane | Not authorized; C3 separate confirmed; future A/S lane commitment independent |
-| 0.0.25 | Owner-directed intermediate prototype target: polished A mechanics/UI, then independent S lane after G0 and separate authorizations; planning only, no build |
+| C2 / C3 / S lane | C2 and C3 remain outside ENG-025. Slice 2 engineering is staged after Slice 1 delivery under RO-1 Rev 4. S timing is PROVISIONAL-C2, with separate push authority and owner acceptance pending. |
+| 0.0.25 | Intermediate prototype target. Slice 1 source is merged and G2 is held. Candidate ZIP delivery is pending. |
 | 0.0.3 | Not reached |
 
 [Prior fix-only owner record](Tests/Dev%20Tests/BUILD_C1_OWNER.md) · [Presentation evidence](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/README.md) · [Owner playtest checklist (pending)](Tests/Code%20Tests/ENG-021-C1-PRESENTATION/Owner-checklist.md) · [ACPR-005 reconciliation](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md) · [VERIFY report](Tests/Code%20Tests/ENG-021-C1-VERIFY/README.md) · [Owner standalone feedback](Tests/Code%20Tests/ENG-021-C1-VERIFY/Lead-Designer-Playtest-2026-12-16.md)
 
-[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing considered sufficient by owner; formal artifact acceptance remains held. [Two-slice 0.0.25 planning — approved with conditions](docs/implementation/ENG-025_TWO_SLICE_ADMIN_PROPOSAL.md) · [ENG-025-S1 work order — draft for exact-file review](docs/implementation/ENG-025-S1_CODEX_ASSIGNMENT.md) · [New owner checklist — draft](docs/implementation/ENG-025-S1_OWNER_CHECKLIST.md). Owner confirms S1 G0 before any S work starts. No new Codex dispatch.
+[Owner decisions Q1–Q16 and intermediate 0.0.25 direction](docs/reviews/ACPR-005_C1_PRESENTATION_RECONCILIATION_2026-12-16.md#owner-decisions--2026-12-16). C1 testing was considered sufficient by the owner. Formal artifact acceptance remains held.
+
+## ENG-025 test evidence
+
+| Run | Recorded result |
+|---|---|
+| R0 / R1 | Codex reported 22 existing cases passed on each tree (44 executions before gameplay changes). |
+| [G1 / R2](Tests/Code%20Tests/ENG-025/Slice1/G1/README.md) | 11/27 passed on the pre-implementation tree. Both suites completed and reproduced the four required behavioral failures. |
+| [R2b](Tests/Code%20Tests/ENG-025/Slice1/R2b/README.md) | 9/27 passed on the pre-implementation tree after test refinements. |
+| [G2](Tests/Code%20Tests/ENG-025/Slice1/G2/README.md) | **HOLD.** EditMode 12/12, PlayMode 13/15. `P03_Cues` and `P05_PriorHit` failed the final-edge timing assertion at 88.134 s against an 88.130 s limit. The cause remains unconfirmed. |
+
+G1, R2b and G2 exercised the same 27-case set across three stages. Published XML supports their counts. G3 regression and repeatability, the full display-size and contrast/flash checks, candidate ZIP delivery and owner hardware acceptance remain pending. Official project progress is 0.2%.
+
+[Current resume order (RO-1 Rev 4)](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) · [Earlier ACPR-007 recovery record](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md)
 
 ## Required reading for every project review
 
