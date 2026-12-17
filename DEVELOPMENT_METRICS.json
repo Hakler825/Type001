@@ -230,7 +230,7 @@
             "Tests/Code Tests/ENG-025/Slice1/G2/README.md"
           ],
           "owner_certified": false,
-          "score_basis": "Owner-approved Unity test infrastructure and repeatable evidence workflow"
+          "score_basis": "Owner-approved Unity test infrastructure and repeatable evidence workflow. NC-03 remains open. Clean-import reproducibility is pending."
         },
         {
           "id": "MDI-5-2",
