@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:51:23Z" duration="185.6876133">
+  <test-suite type="TestSuite" id="1241" name="My project" fullname="My project" runstate="Runnable" testcasecount="31" result="Passed" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:51:23Z" duration="185.687613" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1278" name="Type001.Play.dll" fullname="Library/ScriptAssemblies/Type001.Play.dll" runstate="Runnable" testcasecount="31" result="Passed" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:51:23Z" duration="185.685991" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28044" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1279" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="31" result="Passed" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:51:23Z" duration="185.684490" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1280" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="31" result="Passed" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:51:23Z" duration="185.682858" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1242" name="MissTraversalTests" fullname="Type001.Tests.MissTraversalTests" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:49:29Z" duration="71.747251" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1245" name="Miss144" fullname="Type001.Tests.MissTraversalTests.Miss144" methodname="Miss144" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="1363079493" result="Passed" start-time="2026-12-17 00:48:17Z" end-time="2026-12-17 00:48:27Z" duration="10.419959" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT Miss144 target=144 configured=144 vsync=0 achieved=143.63 expired=True lateKey=True past=True edge=1.891 reset=1.898 jump=False captures=0
+SIMULATED-INPUT Miss144 target=144 configured=144 vsync=0 achieved=143.63 expired=True lateKey=True past=True edge=1.891 reset=1.898 jump=False captures=0
+SIMULATED-INPUT Miss144 target=144 configured=144 vsync=0 achieved=143.63 expired=True lateKey=True past=True edge=1.891 reset=1.898 jump=False captures=0
+]]></output>
+            </test-case>
+            <test-case id="1243" name="Miss30" fullname="Type001.Tests.MissTraversalTests.Miss30" methodname="Miss30" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="2052567376" result="Passed" start-time="2026-12-17 00:48:27Z" end-time="2026-12-17 00:48:38Z" duration="10.450784" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT Miss30 target=30 configured=30 vsync=0 achieved=29.98 expired=True lateKey=True past=True edge=1.868 reset=1.902 jump=False captures=81
+SIMULATED-INPUT Miss30 target=30 configured=30 vsync=0 achieved=29.98 expired=True lateKey=True past=True edge=1.868 reset=1.902 jump=False captures=81
+SIMULATED-INPUT Miss30 target=30 configured=30 vsync=0 achieved=29.98 expired=True lateKey=True past=True edge=1.868 reset=1.902 jump=False captures=81
+]]></output>
+            </test-case>
+            <test-case id="1244" name="Miss60" fullname="Type001.Tests.MissTraversalTests.Miss60" methodname="Miss60" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="431411813" result="Passed" start-time="2026-12-17 00:48:38Z" end-time="2026-12-17 00:48:48Z" duration="10.421773" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT Miss60 target=60 configured=60 vsync=0 achieved=59.92 expired=True lateKey=True past=True edge=1.904 reset=1.920 jump=False captures=0
+SIMULATED-INPUT Miss60 target=60 configured=60 vsync=0 achieved=59.92 expired=True lateKey=True past=True edge=1.904 reset=1.920 jump=False captures=0
+SIMULATED-INPUT Miss60 target=60 configured=60 vsync=0 achieved=59.92 expired=True lateKey=True past=True edge=1.904 reset=1.920 jump=False captures=0
+]]></output>
+            </test-case>
+            <test-case id="1246" name="TerminalMiss" fullname="Type001.Tests.MissTraversalTests.TerminalMiss" methodname="TerminalMiss" classname="Type001.Tests.MissTraversalTests" runstate="Runnable" seed="442897168" result="Passed" start-time="2026-12-17 00:48:48Z" end-time="2026-12-17 00:49:29Z" duration="40.451632" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SIMULATED-INPUT Terminal target=60 configured=60 vsync=0 achieved=59.74 expired=True lateKey=True past=True edge=1.866 reset=1.882 jump=True captures=161
+SIMULATED-INPUT Terminal target=60 configured=60 vsync=0 achieved=59.74 expired=True lateKey=True past=True edge=1.866 reset=1.882 jump=True captures=161
+SIMULATED-INPUT Terminal target=60 configured=60 vsync=0 achieved=59.74 expired=True lateKey=True past=True edge=1.866 reset=1.882 jump=True captures=161
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1247" name="PlaybackTests" fullname="Type001.Tests.PlaybackTests" classname="Type001.Tests.PlaybackTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 00:49:29Z" end-time="2026-12-17 00:51:21Z" duration="112.134418" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1248" name="FullTimeline" fullname="Type001.Tests.PlaybackTests.FullTimeline" methodname="FullTimeline" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="1746888960" result="Passed" start-time="2026-12-17 00:49:29Z" end-time="2026-12-17 00:50:59Z" duration="90.299082" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="155000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Clock 1.0087 A=48416 B=48416 Hz=48000 delta=0.0000 dominance=50 peaks=0.12275/0.11951
+Clock 1.0087 A=48416 B=48416 Hz=48000 delta=0.0000 dominance=50 peaks=0.12275/0.11951
+Clock 1.0087 A=48416 B=48416 Hz=48000 delta=0.0000 dominance=50 peaks=0.12275/0.11951
+Simulate A focus=False enabled=True time=7.4513
+Simulate A focus=False enabled=True time=7.4513
+Simulate A focus=False enabled=True time=7.4513
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 11.0140 A=528672 B=528672 Hz=48000 delta=0.0000 dominance=55 peaks=0.03837/0.03031
+Clock 11.0140 A=528672 B=528672 Hz=48000 delta=0.0000 dominance=55 peaks=0.03837/0.03031
+Clock 11.0140 A=528672 B=528672 Hz=48000 delta=0.0000 dominance=55 peaks=0.03837/0.03031
+Simulate A focus=False enabled=True time=14.9393
+Simulate A focus=False enabled=True time=14.9393
+Simulate A focus=False enabled=True time=14.9393
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 21.0193 A=1008928 B=1008928 Hz=48000 delta=0.0000 dominance=60 peaks=0.05077/0.03972
+Clock 21.0193 A=1008928 B=1008928 Hz=48000 delta=0.0000 dominance=60 peaks=0.05077/0.03972
+Clock 21.0193 A=1008928 B=1008928 Hz=48000 delta=0.0000 dominance=60 peaks=0.05077/0.03972
+Simulate A focus=False enabled=True time=22.4487
+Simulate A focus=False enabled=True time=22.4487
+Simulate A focus=False enabled=True time=22.4487
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Simulate A focus=False enabled=True time=29.9367
+Simulate A focus=False enabled=True time=29.9367
+Simulate A focus=False enabled=True time=29.9367
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 31.0033 A=1488160 B=1488160 Hz=48000 delta=0.0000 dominance=70 peaks=0.16044/0.06815
+Clock 31.0033 A=1488160 B=1488160 Hz=48000 delta=0.0000 dominance=70 peaks=0.16044/0.06815
+Clock 31.0033 A=1488160 B=1488160 Hz=48000 delta=0.0000 dominance=70 peaks=0.16044/0.06815
+Simulate A focus=False enabled=True time=37.4460
+Simulate A focus=False enabled=True time=37.4460
+Simulate A focus=False enabled=True time=37.4460
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 41.0087 A=1968416 B=1968416 Hz=48000 delta=0.0000 dominance=75 peaks=0.05550/0.01718
+Clock 41.0087 A=1968416 B=1968416 Hz=48000 delta=0.0000 dominance=75 peaks=0.05550/0.01718
+Clock 41.0087 A=1968416 B=1968416 Hz=48000 delta=0.0000 dominance=75 peaks=0.05550/0.01718
+Simulate A focus=False enabled=True time=44.9553
+Simulate A focus=False enabled=True time=44.9553
+Simulate A focus=False enabled=True time=44.9553
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 51.0140 A=2448672 B=2448672 Hz=48000 delta=0.0000 dominance=80 peaks=0.10776/0.02516
+Clock 51.0140 A=2448672 B=2448672 Hz=48000 delta=0.0000 dominance=80 peaks=0.10776/0.02516
+Clock 51.0140 A=2448672 B=2448672 Hz=48000 delta=0.0000 dominance=80 peaks=0.10776/0.02516
+Simulate A focus=False enabled=True time=52.4433
+Simulate A focus=False enabled=True time=52.4433
+Simulate A focus=False enabled=True time=52.4433
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Simulate A focus=False enabled=True time=59.9527
+Simulate A focus=False enabled=True time=59.9527
+Simulate A focus=False enabled=True time=59.9527
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 61.0193 A=2928928 B=2928928 Hz=48000 delta=0.0000 dominance=90 peaks=0.21052/0.02121
+Clock 61.0193 A=2928928 B=2928928 Hz=48000 delta=0.0000 dominance=90 peaks=0.21052/0.02121
+Clock 61.0193 A=2928928 B=2928928 Hz=48000 delta=0.0000 dominance=90 peaks=0.21052/0.02121
+Simulate A focus=False enabled=True time=67.4407
+Simulate A focus=False enabled=True time=67.4407
+Simulate A focus=False enabled=True time=67.4407
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 71.0033 A=3408160 B=3408160 Hz=48000 delta=0.0000 dominance=95 peaks=0.07275/0.00392
+Clock 71.0033 A=3408160 B=3408160 Hz=48000 delta=0.0000 dominance=95 peaks=0.07275/0.00392
+Clock 71.0033 A=3408160 B=3408160 Hz=48000 delta=0.0000 dominance=95 peaks=0.07275/0.00392
+Simulate A focus=False enabled=True time=74.9500
+Simulate A focus=False enabled=True time=74.9500
+Simulate A focus=False enabled=True time=74.9500
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Clock 81.0087 A=3888416 B=3888416 Hz=48000 delta=0.0000 dominance=100 peaks=0.12272/0.00000
+Clock 81.0087 A=3888416 B=3888416 Hz=48000 delta=0.0000 dominance=100 peaks=0.12272/0.00000
+Clock 81.0087 A=3888416 B=3888416 Hz=48000 delta=0.0000 dominance=100 peaks=0.12272/0.00000
+Simulate A focus=False enabled=True time=82.4380
+Simulate A focus=False enabled=True time=82.4380
+Simulate A focus=False enabled=True time=82.4380
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Simulate A focus=False enabled=True time=86.1927
+Simulate A focus=False enabled=True time=86.1927
+Simulate A focus=False enabled=True time=86.1927
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+Full battle Victory player=100 maxSampleSkew=1024 conservativePeak=0.29231
+]]></output>
+            </test-case>
+            <test-case id="1249" name="Walkthrough" fullname="Type001.Tests.PlaybackTests.Walkthrough" methodname="Walkthrough" classname="Type001.Tests.PlaybackTests" runstate="Runnable" seed="1204897694" result="Passed" start-time="2026-12-17 00:50:59Z" end-time="2026-12-17 00:51:21Z" duration="21.830494" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="90000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Simulate S focus=False enabled=True time=3870.5813
+Simulate S focus=False enabled=True time=3870.5813
+Simulate S focus=False enabled=True time=3870.5813
+Received S=True current=True
+Received S=True current=True
+Received S=True current=True
+Simulate Enter focus=False enabled=True time=3870.6027
+Simulate Enter focus=False enabled=True time=3870.6027
+Simulate Enter focus=False enabled=True time=3870.6027
+Received Enter=True current=True
+Received Enter=True current=True
+Received Enter=True current=True
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Received S=True current=True
+Received S=True current=True
+Received S=True current=True
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Received S=True current=True
+Received S=True current=True
+Received S=True current=True
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Received S=True current=True
+Received S=True current=True
+Received S=True current=True
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Simulate S focus=False enabled=True time=3870.6240
+Received S=True current=True
+Received S=True current=True
+Received S=True current=True
+Simulate Enter focus=False enabled=True time=3870.6240
+Simulate Enter focus=False enabled=True time=3870.6240
+Simulate Enter focus=False enabled=True time=3870.6240
+Received Enter=True current=True
+Received Enter=True current=True
+Received Enter=True current=True
+Probe 0 L=0.2781801 R=0
+Probe 0 L=0.2781801 R=0
+Probe 0 L=0.2781801 R=0
+Probe 1 L=0 R=0.2781801
+Probe 1 L=0 R=0.2781801
+Probe 1 L=0 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Probe 2 L=0.2781801 R=0.2781801
+Simulate Escape focus=False enabled=True time=3.5687
+Simulate Escape focus=False enabled=True time=3.5687
+Simulate Escape focus=False enabled=True time=3.5687
+Received Escape=True current=True
+Received Escape=True current=True
+Received Escape=True current=True
+Simulate W focus=False enabled=True time=3.5687
+Simulate W focus=False enabled=True time=3.5687
+Simulate W focus=False enabled=True time=3.5687
+Received W=True current=True
+Received W=True current=True
+Received W=True current=True
+Simulate Enter focus=False enabled=True time=3.5900
+Simulate Enter focus=False enabled=True time=3.5900
+Simulate Enter focus=False enabled=True time=3.5900
+Received Enter=True current=True
+Received Enter=True current=True
+Received Enter=True current=True
+Sync 0.518000000000029 samples 24864/24864
+Sync 0.518000000000029 samples 24864/24864
+Sync 0.518000000000029 samples 24864/24864
+Walkthrough input DSP=7.4940 current=True focus=False
+Walkthrough input DSP=7.4940 current=True focus=False
+Walkthrough input DSP=7.4940 current=True focus=False
+Simulate A focus=False enabled=True time=7.4940
+Simulate A focus=False enabled=True time=7.4940
+Simulate A focus=False enabled=True time=7.4940
+Received A=True current=True
+Received A=True current=True
+Received A=True current=True
+After input DSP=7.4940 current=True player=55
+After input DSP=7.4940 current=True player=55
+After input DSP=7.4940 current=True player=55
+Sync 15.3020000000001 samples 734496/734496
+Sync 15.3020000000001 samples 734496/734496
+Sync 15.3020000000001 samples 734496/734496
+Simulate Enter focus=False enabled=True time=15.3233
+Simulate Enter focus=False enabled=True time=15.3233
+Simulate Enter focus=False enabled=True time=15.3233
+Received Enter=True current=True
+Received Enter=True current=True
+Received Enter=True current=True
+Simulate S focus=False enabled=True time=0.5180
+Simulate S focus=False enabled=True time=0.5180
+Simulate S focus=False enabled=True time=0.5180
+Received S=True current=True
+Received S=True current=True
+Received S=True current=True
+Simulate Enter focus=False enabled=True time=0.5180
+Simulate Enter focus=False enabled=True time=0.5180
+Simulate Enter focus=False enabled=True time=0.5180
+Received Enter=True current=True
+Received Enter=True current=True
+Received Enter=True current=True
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1260" name="SceneTests" fullname="Type001.Tests.SceneTests" classname="Type001.Tests.SceneTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-17 00:51:21Z" end-time="2026-12-17 00:51:23Z" duration="1.799354" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1261" name="ScheduledPairAndReset" fullname="Type001.Tests.SceneTests.ScheduledPairAndReset" methodname="ScheduledPairAndReset" classname="Type001.Tests.SceneTests" runstate="Runnable" seed="990125490" result="Passed" start-time="2026-12-17 00:51:21Z" end-time="2026-12-17 00:51:23Z" duration="1.797165" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[DSP 0.58199999999988 samples 27936/27936
+DSP 0.58199999999988 samples 27936/27936
+DSP 0.58199999999988 samples 27936/27936
+Saving results to: legacy-639330652930495916.xml
+Saving results to: legacy-639330652930495916.xml
+Saving results to: legacy-639330652930495916.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

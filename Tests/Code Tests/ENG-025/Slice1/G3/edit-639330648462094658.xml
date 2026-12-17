@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="18" result="Passed" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-17 00:40:50Z" end-time="2026-12-17 00:40:51Z" duration="0.7098224">
+  <test-suite type="TestSuite" id="1163" name="My project" fullname="My project" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-17 00:40:50Z" end-time="2026-12-17 00:40:51Z" duration="0.709822" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1185" name="Type001.Edit.dll" fullname="Library/ScriptAssemblies/Type001.Edit.dll" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-17 00:40:50Z" end-time="2026-12-17 00:40:51Z" duration="0.610364" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28044" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1186" name="Type001" fullname="Type001" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-17 00:40:50Z" end-time="2026-12-17 00:40:51Z" duration="0.510469" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1187" name="Tests" fullname="Type001.Tests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-17 00:40:50Z" end-time="2026-12-17 00:40:51Z" duration="0.411207" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1164" name="RulesTests" fullname="Type001.Tests.RulesTests" classname="Type001.Tests.RulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.251754" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1166" name="EarlyHoldAndMiss" fullname="Type001.Tests.RulesTests.EarlyHoldAndMiss" methodname="EarlyHoldAndMiss" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="1613999187" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.001286" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1165" name="Edges" fullname="Type001.Tests.RulesTests.Edges" methodname="Edges" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="1858206132" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.001223" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1171" name="Settings" fullname="Type001.Tests.RulesTests.Settings" methodname="Settings" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="672768437" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.007130" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1170" name="Timeline" fullname="Type001.Tests.RulesTests.Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.139545" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1167" name="Timeline(30,12,Victory,100)" fullname="Type001.Tests.RulesTests.Timeline(30,12,Victory,100)" methodname="Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="104460964" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.010220" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1168" name="Timeline(60,8,Draw,50)" fullname="Type001.Tests.RulesTests.Timeline(60,8,Draw,50)" methodname="Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="264337072" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.011464" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1169" name="Timeline(144,7,Defeat,35)" fullname="Type001.Tests.RulesTests.Timeline(144,7,Defeat,35)" methodname="Timeline" classname="Type001.Tests.RulesTests" runstate="Runnable" seed="866383732" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.027239" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1172" name="Slice1BattleTests" fullname="Type001.Tests.Slice1BattleTests" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.058917" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1173" name="A01_LeadInclusive" fullname="Type001.Tests.Slice1BattleTests.A01_LeadInclusive" methodname="A01_LeadInclusive" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="518589653" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000159" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1174" name="A02_BeforeLeadHeld" fullname="Type001.Tests.Slice1BattleTests.A02_BeforeLeadHeld" methodname="A02_BeforeLeadHeld" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="316475756" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000138" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1175" name="A03_DoubleEdges" fullname="Type001.Tests.Slice1BattleTests.A03_DoubleEdges" methodname="A03_DoubleEdges" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="1564327073" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.003052" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[MODEL target=7.5 inclusive=7.3500000000000005 outside=7.35
+MODEL target=7.5 inclusive=7.3500000000000005 outside=7.35
+MODEL target=7.5 inclusive=7.6499999999999995 outside=7.65
+MODEL target=7.5 inclusive=7.6499999999999995 outside=7.65
+]]></output>
+            </test-case>
+            <test-case id="1176" name="A04_NoRescue" fullname="Type001.Tests.Slice1BattleTests.A04_NoRescue" methodname="A04_NoRescue" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="725954526" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000135" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1177" name="A05_NoRepeat" fullname="Type001.Tests.Slice1BattleTests.A05_NoRepeat" methodname="A05_NoRepeat" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="1514595140" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000098" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1178" name="A06_HeldAcrossApproachAndSeam" fullname="Type001.Tests.Slice1BattleTests.A06_HeldAcrossApproachAndSeam" methodname="A06_HeldAcrossApproachAndSeam" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="139229882" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000224" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1179" name="A07_Gaps" fullname="Type001.Tests.Slice1BattleTests.A07_Gaps" methodname="A07_Gaps" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="398081570" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000140" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1180" name="A08_StrictExpiry" fullname="Type001.Tests.Slice1BattleTests.A08_StrictExpiry" methodname="A08_StrictExpiry" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="1946153897" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000147" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1181" name="A09_TerminalEarly" fullname="Type001.Tests.Slice1BattleTests.A09_TerminalEarly" methodname="A09_TerminalEarly" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="460563014" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000146" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1182" name="A10_SeamOwnership" fullname="Type001.Tests.Slice1BattleTests.A10_SeamOwnership" methodname="A10_SeamOwnership" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="1536862043" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000155" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1183" name="A11_FrameGrids" fullname="Type001.Tests.Slice1BattleTests.A11_FrameGrids" methodname="A11_FrameGrids" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="1990056176" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.001369" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1184" name="A12_Contract" fullname="Type001.Tests.Slice1BattleTests.A12_Contract" methodname="A12_Contract" classname="Type001.Tests.Slice1BattleTests" runstate="Runnable" seed="679204165" result="Passed" start-time="2026-12-17 00:40:51Z" end-time="2026-12-17 00:40:51Z" duration="0.000110" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: edit-639330648462094658.xml
+Saving results to: edit-639330648462094658.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
