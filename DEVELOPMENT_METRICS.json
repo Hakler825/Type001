@@ -1,22 +1,22 @@
 {
   "version": "1.3",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "foundation": "2.0",
-  "overall": 0.2,
+  "overall": 0.4,
   "conceptual_maturity": 60,
   "conceptual_maturity_basis": "Owner baseline; separate from production",
-  "category_weights_status": "Pending owner approval; calculated aggregate unavailable",
+  "category_weights_status": "Owner-approved equal category weighting within each department (weight = 100 / category count)",
   "groups": [
     {
       "name": "Creative & Narrative Development",
       "weight": 20,
-      "score": null,
+      "score": 1,
       "categories": [
         {
           "id": "MDI-1-1",
           "name": "Narrative Development",
           "score": 2,
-          "weight": null,
+          "weight": 25,
           "evidence": [
             "Lore/LORE_IDEAS.md",
             "DEVELOPMENT_PROGRESS_LOG.md"
@@ -28,7 +28,7 @@
           "id": "MDI-1-2",
           "name": "Worldbuilding & Lore",
           "score": 1,
-          "weight": null,
+          "weight": 25,
           "evidence": [
             "Lore/LORE_IDEAS.md",
             "Lore/EXPANDED_IDEAS.md",
@@ -41,7 +41,7 @@
           "id": "MDI-1-3",
           "name": "Branching Narrative & Outcome Architecture",
           "score": 0,
-          "weight": null,
+          "weight": 25,
           "evidence": [],
           "owner_certified": false
         },
@@ -49,7 +49,7 @@
           "id": "MDI-1-4",
           "name": "Game Design & Systems Architecture",
           "score": 1,
-          "weight": null,
+          "weight": 25,
           "evidence": [
             "docs/foundation-v2/UNIFIED_FOUNDATION.md"
           ],
@@ -61,13 +61,13 @@
     {
       "name": "Musical Systems",
       "weight": 30,
-      "score": null,
+      "score": 0.5,
       "categories": [
         {
           "id": "MDI-2-1",
           "name": "Music Composition & Production Engine",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -75,7 +75,7 @@
           "id": "MDI-2-2",
           "name": "Musical Performance Systems",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -83,27 +83,29 @@
           "id": "MDI-2-3",
           "name": "Audience & Venue Intelligence",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
         {
           "id": "MDI-2-4",
           "name": "Competitive Encounters & Legend Systems",
-          "score": 2,
-          "weight": null,
+          "score": 3,
+          "weight": 16.666666666666668,
           "evidence": [
             "Builds/0.0.2/Notes/RETROSPECTIVE.md",
-            "Tests/Dev Tests/BUILD_002_OWNER.md"
+            "Tests/Dev Tests/BUILD_002_OWNER.md",
+            "README.md",
+            "Tests/Code Tests/ENG-025/Slice1/G2/README.md"
           ],
           "owner_certified": false,
-          "score_basis": "Owner-approved early battle prototype progress; acceptance pending"
+          "score_basis": "Owner-approved Slice 1 battle prototype progress"
         },
         {
           "id": "MDI-2-5",
           "name": "Original Soundtrack & Ambient Audio",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -111,7 +113,7 @@
           "id": "MDI-2-6",
           "name": "Music Export & Sharing Systems",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         }
@@ -126,7 +128,7 @@
           "id": "MDI-3-1",
           "name": "Role-Playing & Career Systems",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -134,7 +136,7 @@
           "id": "MDI-3-2",
           "name": "Criminal Underworld & Consequence Systems",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -142,7 +144,7 @@
           "id": "MDI-3-3",
           "name": "Itemization & Equipment Architecture",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -150,7 +152,7 @@
           "id": "MDI-3-4",
           "name": "Economy & Financial Simulation",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -158,7 +160,7 @@
           "id": "MDI-3-5",
           "name": "Progression & Unlock Architecture",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -166,7 +168,7 @@
           "id": "MDI-3-6",
           "name": "Failure, Recovery & Checkpoint Systems",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         }
@@ -181,7 +183,7 @@
           "id": "MDI-4-1",
           "name": "Visual Art & Environmental Design",
           "score": 0,
-          "weight": null,
+          "weight": 25,
           "evidence": [],
           "owner_certified": false
         },
@@ -189,7 +191,7 @@
           "id": "MDI-4-2",
           "name": "Character Creation & Customization",
           "score": 0,
-          "weight": null,
+          "weight": 25,
           "evidence": [],
           "owner_certified": false
         },
@@ -197,7 +199,7 @@
           "id": "MDI-4-3",
           "name": "Animation & Visual Effects",
           "score": 0,
-          "weight": null,
+          "weight": 25,
           "evidence": [],
           "owner_certified": false
         },
@@ -205,7 +207,7 @@
           "id": "MDI-4-4",
           "name": "User Interface & Experience",
           "score": 0,
-          "weight": null,
+          "weight": 25,
           "evidence": [],
           "owner_certified": false
         }
@@ -214,25 +216,27 @@
     {
       "name": "Engineering & Quality",
       "weight": 15,
-      "score": null,
+      "score": 0.3333333333333333,
       "categories": [
         {
           "id": "MDI-5-1",
           "name": "Technical Infrastructure",
-          "score": 1,
-          "weight": null,
+          "score": 2,
+          "weight": 16.666666666666668,
           "evidence": [
             "Builds/0.0.2/Notes/Engineering.md",
-            "Tests/AI Tests/BUILD_002.md"
+            "Tests/AI Tests/BUILD_002.md",
+            "README.md",
+            "Tests/Code Tests/ENG-025/Slice1/G2/README.md"
           ],
           "owner_certified": false,
-          "score_basis": "Owner-approved early technical infrastructure progress; clean import pending"
+          "score_basis": "Owner-approved Unity test infrastructure and repeatable evidence workflow"
         },
         {
           "id": "MDI-5-2",
           "name": "Data Persistence & Integrity",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -240,7 +244,7 @@
           "id": "MDI-5-3",
           "name": "Quality Assurance & Validation",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -248,7 +252,7 @@
           "id": "MDI-5-4",
           "name": "Performance & Optimization",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -256,7 +260,7 @@
           "id": "MDI-5-5",
           "name": "Accessibility & Compatibility",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         },
@@ -264,7 +268,7 @@
           "id": "MDI-5-6",
           "name": "Release & Distribution Readiness",
           "score": 0,
-          "weight": null,
+          "weight": 16.666666666666668,
           "evidence": [],
           "owner_certified": false
         }

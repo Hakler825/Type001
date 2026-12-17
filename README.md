@@ -5,7 +5,7 @@ A story-driven music-career RPG with actual music creation, live competition and
 
 ## Current implementation
 
-Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. ENG-025 Slice 1 source and test evidence merged in [PR #54](https://github.com/Hakler825/Type001/pull/54). **G3 automated checks passed as reported by Codex and cross-checked by Claude. G3 evidence publication and test-diff review are pending. G4 awaits owner authorization.** Candidate packaging and owner G0 are pending.
+Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalidated; [historical source](Unity/README.md), [scope](docs/implementation/FRONT_END_001.md) and [validation](docs/implementation/FRONT_END_001_VALIDATION.md) are retained. 0.0.2 is the original functional prototype; C1 fix-only and presentation source/evidence are merged. Both local archives have been verified by Codex; the owner's exact played artifact is not established. ENG-025 Slice 1 source and test evidence merged in [PR #54](https://github.com/Hakler825/Type001/pull/54). **G3 automated checks passed as reported by Codex and cross-checked by Claude. G3 evidence publication and test-diff review are pending. The owner authorized G4.** Candidate packaging and owner G0 are pending.
 
 ## Latest engineering progress — 2026-12-16
 
@@ -45,7 +45,7 @@ Unity 6.7 LTS remains the initial engine. Build 0.0.1 is superseded and unvalida
 | [G2](Tests/Code%20Tests/ENG-025/Slice1/G2/README.md) | **HOLD.** EditMode 12/12, PlayMode 13/15. `P03_Cues` and `P05_PriorHit` failed the final-edge timing assertion at 88.134 s against an 88.130 s limit. Claude’s measurement-artifact explanation is **MODEL**. The original failing traces are unavailable. |
 | G3 | Corrected PlayMode check 15/15, R3 61/61, R4 45/45. **121/121 executions across 49 distinct cases**, per Codex and Claude’s ACPR-008 review. Publication pending. |
 
-G1, R2b and G2 exercised the same 27-case set across three stages. Published XML supports their counts. G3 covered three Editor window sizes across two aspect ratios. Sampled contrast and flash measurements met the stated limits. A third aspect ratio, candidate ZIP delivery and owner hardware acceptance remain pending. Official project progress is 0.2%.
+G1, R2b and G2 exercised the same 27-case set across three stages. Published XML supports their counts. G3 covered three Editor window sizes across two aspect ratios. Sampled contrast and flash measurements met the stated limits. A third aspect ratio, candidate ZIP delivery and owner hardware acceptance remain pending. Official weighted project completion is 0.40%.
 
 [Current resume order (RO-1 Rev 4)](docs/implementation/ENG-025_RESUME_ORDER_RO-1_REV4_2026-12-16.md) · [Earlier ACPR-007 recovery record](docs/reviews/ACPR-007_ENG-025_INTERIM_STATUS_AND_RESUME_PLAN_2026-12-16.md)
 
@@ -68,15 +68,15 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 
 ## Development completion
 
-**Overall project completion: 0.2% (0.2/100)** · Conceptual maturity: 60/100 · Certified systems: 0/26. Owner-reported completion; weighted calculation pending.
+**Overall project completion: 0.40% (0.40/100)** · Conceptual maturity: 60/100 · Certified systems: 0/26. Calculated using equal category weights within each department.
 
 | Category | Completion |
 |---|---:|
 | Narrative Development | 2/100 |
 | Worldbuilding & Lore | 1/100 |
 | Game Design & Systems Architecture | 1/100 |
-| Competitive Encounters & Legend Systems | 2/100 |
-| Technical Infrastructure | 1/100 |
+| Competitive Encounters & Legend Systems | 3/100 |
+| Technical Infrastructure | 2/100 |
 
 All other 21 categories remain at zero. Updated 2026-12-15.
 

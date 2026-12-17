@@ -3,7 +3,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 
 | Metric | Baseline |
 |---|---:|
-| Total Project Completion (owner estimate) | 0.5/100 |
+| Total Project Completion (weighted) | 0.40/100 |
 | Conceptual Foundation Maturity | 60/100 |
 | Certified complete systems | 0/26 |
 
@@ -76,7 +76,7 @@ Owner approved 2026-12-14. Independent of the [roadmap](ROADMAP.md). Foundation 
 
 ## Governance
 - Production and conceptual maturity are separate; 60 is the owner baseline, not measured implementation.
-- Overall = sum of department scores multiplied by approved department weights / 100. Department scores use approved category weights summing to 100 within each department. Individual weights remain pending; the calculated aggregate remains unavailable; the displayed 0.2/100 is the owner's estimate. No double counting of evidence or summary scores.
+- Overall = sum of department scores multiplied by approved department weights / 100. Department scores use approved category weights summing to 100 within each department. Categories are equally weighted within each department. Each department score is its category mean. The weighted aggregate is 0.40/100. No double counting of evidence or summary scores.
 - Scores may decrease when defects or scope changes arise. Every change records evidence, acceptance criteria, reviewer, date and reason in the log. Only owner certifies 100. For non-code categories, implementation means actual deliverables, not merely plans.
 - New categories require approved scope and weights; retain prior snapshots and disclose denominator changes. Intermediate scores require documented criteria; no fabricated tests. No production authorization implied.
 - Keep [machine-readable metrics](DEVELOPMENT_METRICS.json) and [progress log](DEVELOPMENT_PROGRESS_LOG.md) synchronized in the same PR. GPT and Claude review independently; owner resolves disagreements.
@@ -85,4 +85,4 @@ Owner-approved intermediate scores: MDI-1-1 Narrative Development = 2/100 for pr
 
 ## Engineering evidence checkpoint — 2026-12-16
 
-ENG-025 Slice 1 source is merged. The G3 report records 121 passing automated executions across 49 distinct cases, with publication and test-diff review pending. G4 awaits owner authorization and G0 remains held. Official completion remains **0.2/100 (0.2%)**. See the [root README test evidence](README.md#eng-025-test-evidence).
+ENG-025 Slice 1 source is merged. The G3 report records 121 passing automated executions across 49 distinct cases, with publication and test-diff review pending. The owner authorized G4. G0 remains held. Current weighted completion is **0.40/100 (0.40%)**. Competitive Encounters is 3/100 and Technical Infrastructure is 2/100. See the [root README test evidence](README.md#eng-025-test-evidence).
