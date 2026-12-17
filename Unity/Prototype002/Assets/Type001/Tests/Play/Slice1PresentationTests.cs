@@ -91,13 +91,13 @@ namespace Type001.Tests
         {
             ScreenCapture.CaptureScreenshot(Path.GetFullPath(Folder + name + ".png"));
         }
-        void Sample(StringBuilder log, Stage st)
+        void Sample(StringBuilder log, Stage st, double? time = null, float? position = null)
         {
             var m = st.Match;
             log.AppendLine(System.FormattableString.Invariant(
-                $"{Time.frameCount},{Time.unscaledTimeAsDouble:F7},{st.Audio.Time:F7},{m.Index},{m.Hit},{m.Player},{m.Outcome},{m.LastChange:F7},{st.MeterX:F3},{Active(st)}"));
+                $"{Time.frameCount},{Time.unscaledTimeAsDouble:F7},{(time ?? st.Audio.Time):F7},{m.Index},{m.Hit},{m.Player},{m.Outcome},{m.LastChange:F7},{(position ?? st.MeterX):F3},{Active(st)},{Time.unscaledDeltaTime:F7}"));
         }
-        static StringBuilder Trace() => new StringBuilder("frame,clock,dsp,index,hit,player,outcome,resolved,x,flash\n");
+        static StringBuilder Trace() => new StringBuilder("frame,clock,dsp,index,hit,player,outcome,resolved,x,flash,unscaledDeltaTime\n");
 
         // Resolved markers run on the stored traversal time. Unresolved markers
         // and cues read the live DSP clock. Reject torn samples within this frame.
@@ -140,13 +140,35 @@ namespace Type001.Tests
         [UnityTest] public IEnumerator P01_Early144() => Pulse(144, false);
         [UnityTest] public IEnumerator P02_Hit() => Pulse(60, true);
 
-        IEnumerator Pulse(int fps, bool hit)
+        // Advance the traced iterator here so an assertion in MoveNext also flushes the CSV.
+        IEnumerator Traced(string tag, System.Func<StringBuilder, IEnumerator> create)
+        {
+            var log = Trace();
+            try
+            {
+                var run = create(log);
+                int remaining = 60000;
+                while (run.MoveNext())
+                {
+                    if (--remaining < 0) Assert.Fail("Trace exceeded the case frame budget");
+                    yield return run.Current;
+                }
+            }
+            finally
+            {
+                File.WriteAllText(Folder + tag + ".csv", log.ToString());
+            }
+        }
+
+        IEnumerator Pulse(int fps, bool hit) =>
+            Traced((hit ? "hit" : "early") + fps, log => Pulse(fps, hit, log));
+
+        IEnumerator Pulse(int fps, bool hit, StringBuilder trace)
         {
             yield return Load(fps);
             var st = Current;
             var m = st.Match;
             string tag = (hit ? "hit" : "early") + fps;
-            var trace = Trace();
             while (Waiting(st.Audio.Time < (hit ? 7.45 : 5.8))) yield return null;
             var before = Snapshot(st);
             float x = before.x;
@@ -156,7 +178,6 @@ namespace Type001.Tests
             Input();
             Sample(trace,st);
             Shot(tag);
-            File.WriteAllText(Folder + tag + ".csv", trace.ToString());
             Assert.AreEqual(1, m.Index, "First approach press did not commit");
             Assert.AreEqual(hit, m.Hit);
             Assert.AreEqual(hit ? 55 : 40, m.Player);
@@ -170,7 +191,7 @@ namespace Type001.Tests
             {
                 var frame = Snapshot(st);
                 if (frame.time >= 9.65) break;
-                Sample(trace,st);
+                Sample(trace,st,frame.time,frame.x);
                 double now = Time.unscaledTimeAsDouble;
                 if (!st.Flashing && off < 0)
                 {
@@ -196,7 +217,6 @@ namespace Type001.Tests
                 prev = now;
                 yield return null;
             }
-            File.WriteAllText(Folder + tag + ".csv", trace.ToString());
             Debug.Log($"SIMULATED-INPUT {tag} fps={(Time.frameCount-first)/(Time.unscaledTimeAsDouble-start):F2} pulse={off:F6} label={label:F6}");
             Assert.IsTrue(edge && reset && off > 0 && label > 0);
         }
@@ -206,26 +226,29 @@ namespace Type001.Tests
         [UnityTest, Timeout(125000)] public IEnumerator P05_PriorEarly() => Seam("early");
         [UnityTest, Timeout(125000)] public IEnumerator P05_PriorExpiry() => Seam("expiry");
 
-        IEnumerator Seam(string mode)
+        IEnumerator Seam(string mode) =>
+            Traced("seam-" + mode, log => Seam(mode, log));
+
+        IEnumerator Seam(string mode, StringBuilder log)
         {
             yield return Load(60);
             var st = Current;
             var m = st.Match;
-            var log = Trace();
             int pressed = -1, resets = 0, index = 0;
             bool clear = false, edge = false, sawOpen = false, final = false;
             float previous = 140;
             double last = -1, earlyPress = -1;
             int checkedFrames = 0, left = 0, right = 0;
+            const double finalBoundary = 88.125;
+            int firstBoundaryFrame = -1;
             while (Waiting(m.Outcome == Result.Playing))
             {
                 var frame = Snapshot(st);
                 double t = frame.time;
+                Sample(log, st, t, frame.x);
                 bool open = m.Open(t);
                 if (earlyPress >= 0)
                 {
-                    Sample(log, st);
-                    File.WriteAllText(Folder + "seam-early.csv", log.ToString());
                     Assert.AreEqual(11, m.Index, "Drop 11 must commit on the early press frame");
                     Assert.IsFalse(m.Hit);
                     Assert.AreEqual(90, m.Player);
@@ -271,24 +294,34 @@ namespace Type001.Tests
                 }
                 if (t >= 80)
                 {
-                    Sample(log, st);
+                    if (t >= finalBoundary && firstBoundaryFrame < 0)
+                        firstBoundaryFrame = Time.frameCount;
                     if (frame.x < previous - 1)
                     {
-                        double boundary = resets == 0 ? 84.375 : 88.125;
-                        Assert.LessOrEqual(last, boundary + (resets == 0 ? .005 : t-last+.005));
+                        double boundary = resets == 0 ? 84.375 : finalBoundary;
+                        if (resets == 0) Assert.LessOrEqual(last, boundary + .005);
+                        else
+                        {
+                            Assert.GreaterOrEqual(firstBoundaryFrame, 0);
+                            Assert.LessOrEqual(Time.frameCount, firstBoundaryFrame + 1);
+                        }
                         Assert.GreaterOrEqual(t, boundary - .005);
                         Assert.Greater(previous, 1080);
                         Assert.Less(frame.x, 200);
                         resets++;
                     }
                     if (last < 84.375 && t >= 84.375) Assert.AreEqual(1, resets);
-                    if (t >= 88.125 && frame.x >= 1140) edge = true;
+                    if (t >= finalBoundary && frame.x >= 1140) edge = true;
+                    // Adjacent frames can share a DSP timestamp. Check the deadline
+                    // after detecting a reset so the following frame is inclusive.
+                    if (firstBoundaryFrame >= 0 && resets < 2)
+                        Assert.Less(Time.frameCount, firstBoundaryFrame + 1,
+                            "Final marker did not reset by the frame following the boundary");
                     previous = frame.x;
                     last = t;
                 }
                 yield return null;
             }
-            File.WriteAllText(Folder + "seam-" + mode + ".csv", log.ToString());
             Debug.Log($"SIMULATED-INPUT zone mode={mode} frames={checkedFrames} left={left} right={right}");
             Assert.Greater(left, 0);
             if (mode == "expiry") Assert.Greater(right, 0, "No right-half samples during unplayed drop");
@@ -358,14 +391,16 @@ namespace Type001.Tests
         [UnityTest, Timeout(80000)] public IEnumerator P04_EscapeResult() => Terminal("result");
         [UnityTest, Timeout(80000)] public IEnumerator P04_NoEscapeRetry() => Terminal("retry");
 
-        IEnumerator Terminal(string tag)
+        IEnumerator Terminal(string tag) =>
+            Traced(tag, log => Terminal(tag, log));
+
+        IEnumerator Terminal(string tag, StringBuilder log)
         {
             Application.targetFrameRate = 60;
             yield return SceneManager.LoadSceneAsync("TestingBattle");
             yield return null;
             var st = Current;
             var m = st.Match;
-            var log = Trace();
             int[] prefs = new int[4];
             for (int i=0;i<4;i++) prefs[i]=st.Audio.options[i];
             menus = fights = 0;
@@ -452,7 +487,6 @@ namespace Type001.Tests
             finally
             {
                 InputSystem.onBeforeUpdate -= AtEdge;
-                File.WriteAllText(Folder + tag + ".csv",log.ToString());
             }
             Assert.AreEqual(0,m.Player);
             Assert.AreEqual(5,m.Index);
