@@ -96,7 +96,8 @@
             "Builds/0.0.2/Notes/RETROSPECTIVE.md",
             "Tests/Dev Tests/BUILD_002_OWNER.md",
             "README.md",
-            "Tests/Code Tests/ENG-025/Slice1/G2/README.md"
+            "Tests/Code Tests/ENG-025/Slice1/G2/README.md",
+            "Tests/Code Tests/ENG-025/Slice1/G3/README.md"
           ],
           "owner_certified": false,
           "score_basis": "Owner-approved Slice 1 battle prototype progress"
@@ -227,7 +228,8 @@
             "Builds/0.0.2/Notes/Engineering.md",
             "Tests/AI Tests/BUILD_002.md",
             "README.md",
-            "Tests/Code Tests/ENG-025/Slice1/G2/README.md"
+            "Tests/Code Tests/ENG-025/Slice1/G2/README.md",
+            "Tests/Code Tests/ENG-025/Slice1/G3/README.md"
           ],
           "owner_certified": false,
           "score_basis": "Owner-approved Unity test infrastructure and repeatable evidence workflow. NC-03 remains open. Clean-import reproducibility is pending."

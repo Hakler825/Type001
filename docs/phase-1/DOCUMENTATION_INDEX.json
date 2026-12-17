@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "ENG-025 Slice 1 source merged; G3 local automated results reported passing; evidence publication and G4 owner authorization pending; G0 held",
+  "status": "ENG-025 G3 evidence published; G4 candidate delivered with regression hold; Order 2 complete; owner selected Path A; G0 held",
   "canonical": "docs/foundation-v2/UNIFIED_FOUNDATION.md",
   "active": [
     "README.md",
@@ -149,6 +149,18 @@
     {
       "path": "docs/reviews/EXTERNAL_REVIEW_GROK_2026-12-16.md",
       "status": "external, non-authoritative"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/G3/README.md",
+      "status": "published G3 evidence"
+    },
+    {
+      "path": "Tests/Code Tests/ENG-025/Slice1/Order2/README.md",
+      "status": "Codex Order 2 timing report; HOLD recommendation"
+    },
+    {
+      "path": "docs/reviews/ACPR-009_REV2_ENG-025_G4_ORDER2_FULL_ADMIN_REPORT_AND_ORDER3_DECISION_2026-12-17.md",
+      "status": "current Admin review; supersedes shorter ACPR-009"
     }
   ],
   "draft_and_planning": [

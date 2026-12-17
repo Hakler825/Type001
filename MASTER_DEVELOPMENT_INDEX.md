@@ -86,3 +86,7 @@ Owner-approved intermediate scores: MDI-1-1 Narrative Development = 2/100 for pr
 ## Engineering evidence checkpoint — 2026-12-16
 
 ENG-025 Slice 1 source is merged. The G3 report records 121 passing automated executions across 49 distinct cases, with publication and test-diff review pending. The owner authorized G4. G0 remains held. Current weighted completion is **0.40/100 (0.40%)**. Competitive Encounters is 3/100 and Technical Infrastructure is 2/100. See the [root README test evidence](README.md#eng-025-test-evidence).
+
+## ENG-025 evidence checkpoint — 2026-12-17
+
+[Published G3 evidence](Tests/Code%20Tests/ENG-025/Slice1/G3/README.md), [Order 2 timing report](Tests/Code%20Tests/ENG-025/Slice1/Order2/README.md) and [ACPR-009 Rev 2](docs/reviews/ACPR-009_REV2_ENG-025_G4_ORDER2_FULL_ADMIN_REPORT_AND_ORDER3_DECISION_2026-12-17.md) document the Slice 1 test progression. G4 candidate delivered privately. G4 regression remains held at 60/61 passing executions. The owner selected Path A and signed off on the physical observations recorded in the [progress log](DEVELOPMENT_PROGRESS_LOG.md#eng-025-g4-order-2-and-owner-playtest--2026-12-17). Formal G0 remains held. Weighted completion is **0.40/100 (0.40%)**.
