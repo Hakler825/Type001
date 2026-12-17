@@ -78,7 +78,7 @@ The new Lore folder contains a working brainstorm, not a finished story or blank
 | Competitive Encounters & Legend Systems | 3/100 |
 | Technical Infrastructure | 2/100 |
 
-All other 21 categories remain at zero. Updated 2026-12-15.
+All other 21 categories remain at zero. Updated 2026-12-16.
 
 [Master Development Index](MASTER_DEVELOPMENT_INDEX.md) · [Machine-readable metrics](DEVELOPMENT_METRICS.json) · [Progress log](DEVELOPMENT_PROGRESS_LOG.md). Completion tracking is separate from the roadmap; recording ideas does not certify a completed system.
 
