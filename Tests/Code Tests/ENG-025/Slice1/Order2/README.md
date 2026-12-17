@@ -1,5 +1,5 @@
 # ENG-025 • Order 2 • Slice 1 timing investigation
-17 December 2026 · Owner and Admin review · **HOLD for boundary review**
+17 December 2026 · Codex engineering report · **HOLD recommendation for boundary review**
 
 Unity exposed an exact-edge disagreement at two frame rates. On drop 4 the marker center was 680, exactly the right edge, when the double-precision clock had already expired the opportunity. Both frames were expiries with no A down. All **55/55** fresh presses observed within the open interval scored +5. No fresh eligible press was rejected in the sampled interior. The owner's specific physical miss remains unresolved.
 
